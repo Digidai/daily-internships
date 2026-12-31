@@ -1,17 +1,27 @@
 # Marketing and Communications
 
-Open internships in this category: 34. Newest first. Updated December 31, 2026.
+Open internships in this category: 44. Newest first. Updated December 31, 2026.
 
 [Back to the full list](../README.md)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
 | [Social Media &amp; Athlete Brand Relations Intern](https://www.linkedin.com/jobs/view/social-media-athlete-brand-relations-intern-at-electro-4507340111) | Electro | Atlanta, Georgia, United States | Internship | Dec 30 |
+| [Shopping Editorial Content Intern / Working Student (all genders)](https://www.linkedin.com/jobs/view/shopping-editorial-content-intern-working-student-all-genders-at-highsnobiety-4500033669) | Highsnobiety | Berlin, Germany | Internship | Dec 30 |
+| [Brand marketing Internship](https://www.linkedin.com/jobs/view/brand-marketing-internship-at-mars-4489747740) | Mars | Veghel, North Brabant, Netherlands | Full-time | Dec 30 |
+| [Working Student Regional Brand Management APAC](https://www.linkedin.com/jobs/view/working-student-regional-brand-management-apac-at-sartorius-4507354169) | Sartorius | Shanghai, China | Part-time | Dec 30 |
 | [Content and Social Media Marketing Internship in Ahmedabad](https://www.linkedin.com/jobs/view/content-and-social-media-marketing-internship-in-ahmedabad-at-sedani-digital-ptenote-com-placemeright-com-4507326256) | Sedani Digital ( Ptenote.com PlaceMeRight.com ) | Ahmedabad, Gujarat, India | Internship | Dec 30 |
 | [Public Relations and Content Summer 2027 Internship](https://www.linkedin.com/jobs/view/public-relations-and-content-summer-2027-internship-at-shurtape-technologies-llc-4499480064) | Shurtape Technologies, LLC | Avon, Ohio, United States | Volunteer | Dec 30 |
+| [Social Media &amp; Influencer Marketing Summer 2027 Internship](https://www.linkedin.com/jobs/view/social-media-influencer-marketing-summer-2027-internship-at-shurtape-technologies-llc-4499467458) | Shurtape Technologies, LLC | Avon, Ohio, United States | Volunteer | Dec 30 |
+| [Social Media Intern](https://www.linkedin.com/jobs/view/social-media-intern-at-the-magnum-ice-cream-company-4497907996) | The Magnum Ice Cream Company | Kuala Lumpur, Malaysia | Full-time | Dec 30 |
+| [Internship – Public Relations (Year-Round)](https://www.linkedin.com/jobs/view/internship-%E2%80%93-public-relations-year-round-at-baird-4464559804) | Baird | Milwaukee, Wisconsin, United States | Part-time | Dec 29 |
+| [Intern (Marketing &amp; Communications)](https://www.linkedin.com/jobs/view/intern-marketing-communications-at-bvlgari-4507033445) | Bvlgari | Ho Chi Minh City, Vietnam | Temporary | Dec 29 |
 | [Social Media Content Creator Intern](https://www.linkedin.com/jobs/view/social-media-content-creator-intern-at-chili-4506835837) | Chili | São Paulo, Brazil | Part-time | Dec 29 |
 | [Social Media &amp; Communications Intern](https://www.linkedin.com/jobs/view/social-media-communications-intern-at-city-of-orlando-careers-4505489985) | City of Orlando Careers | Orlando, Florida, United States | Part-time | Dec 29 |
 | [Marketing &amp; Communications College Co-Op](https://www.linkedin.com/jobs/view/marketing-communications-college-co-op-at-dauch-4496868270) | Dauch | Detroit, Michigan, United States | Full-time | Dec 29 |
+| [Social Media Intern](https://www.linkedin.com/jobs/view/social-media-intern-at-fifth-cor-4507065059) | Fifth &amp; Cor | Miami, Florida, United States | Part-time | Dec 29 |
+| [Intern, Social Media](https://www.linkedin.com/jobs/view/intern-social-media-at-goto-foods-4506888062) | GoTo Foods | Atlanta, Georgia, United States | Full-time | Dec 29 |
+| [Marketing Communications Intern](https://www.linkedin.com/jobs/view/marketing-communications-intern-at-mouser-4496488426) | Mouser | Mansfield, Texas, United States | Full-time | Dec 29 |
 | [Social Media Internship](https://www.linkedin.com/jobs/view/social-media-internship-at-the-british-college-of-gav%C3%A0-4429797040) | The British College of Gavà | Barcelona, Catalonia, Spain | Full-time | Dec 29 |
 | [Public Relations Intern](https://www.linkedin.com/jobs/view/public-relations-intern-at-redhill-4504427374) | Redhill | Singapore | Internship | Dec 28 |
 | [Public Relations Internship, Singapore](https://www.linkedin.com/jobs/view/public-relations-internship-singapore-at-the-hoffman-agency-4456485840) | The Hoffman Agency | Singapore | Internship | Dec 28 |

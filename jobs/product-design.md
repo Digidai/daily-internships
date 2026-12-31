@@ -1,6 +1,6 @@
 # Product and Design
 
-Open internships in this category: 30. Newest first. Updated December 31, 2026.
+Open internships in this category: 36. Newest first. Updated December 31, 2026.
 
 [Back to the full list](../README.md)
 
@@ -9,7 +9,13 @@ Open internships in this category: 30. Newest first. Updated December 31, 2026.
 | [UX Interaction Design Co-op - Summer 2027](https://www.linkedin.com/jobs/view/ux-interaction-design-co-op-summer-2027-at-crown-equipment-corporation-4483721139) | Crown Equipment Corporation | New Bremen, Ohio, United States | Full-time | Dec 30 |
 | [Working Student - Brand Designer](https://www.linkedin.com/jobs/view/working-student-brand-designer-at-picnic-technologies-4500043091) | Picnic Technologies | Amsterdam, North Holland, Netherlands | Full-time | Dec 30 |
 | [Intern, UX Design](https://www.linkedin.com/jobs/view/intern-ux-design-at-princess-cruises-4491116365) | Princess Cruises | Fort Lauderdale, Florida, United States | Full-time | Dec 30 |
+| [Internship Programme 2027: Product Designer](https://www.linkedin.com/jobs/view/internship-programme-2027-product-designer-at-revolut-4418824787) | Revolut | Porto, Portugal <sub>+2 more</sub> | Full-time | Dec 30 |
+| [Internship Programme 2027: Product Owner (UX)](https://www.linkedin.com/jobs/view/internship-programme-2027-product-owner-ux-at-revolut-4419088946) | Revolut | United Kingdom <sub>+2 more</sub> | Full-time | Dec 30 |
+| [Product Intern – 2027 Summer Internship](https://www.linkedin.com/jobs/view/product-intern-%E2%80%93-2027-summer-internship-at-advance-ai-4504599402) | ADVANCE.AI | Singapore | Internship | Dec 29 |
+| [Design Intern - Summer 2027 Internship](https://www.linkedin.com/jobs/view/design-intern-summer-2027-internship-at-codal-4506889032) | Codal | Chicago, Illinois, United States | Internship | Dec 29 |
+| [R&amp;D Product Development Engineer Co-Op](https://www.linkedin.com/jobs/view/r-d-product-development-engineer-co-op-at-gaf-4480686729) | GAF | Parsippany, New Jersey, United States | Full-time | Dec 29 |
 | [Assoc UI/UX Designer Intern](https://www.linkedin.com/jobs/view/assoc-ui-ux-designer-intern-at-servicenow-4503416631) | ServiceNow | Santa Clara, California, United States | Volunteer | Dec 29 |
+| [UX/UI Design Intern - Summer 2027](https://www.linkedin.com/jobs/view/ux-ui-design-intern-summer-2027-at-stanley-black-decker-inc-4483324990) | Stanley Black &amp; Decker, Inc. | Towson, Maryland, United States | Full-time | Dec 29 |
 | [UX Designer Intern \[Summer 2027\]](https://www.linkedin.com/jobs/view/ux-designer-intern-summer-2027-at-zoox-4491108028) | Zoox | Foster City, California, United States | Internship | Dec 29 |
 | [Product Design Intern](https://www.linkedin.com/jobs/view/product-design-intern-at-tractian-4472836631) | Tractian | Atlanta, Georgia, United States | Internship | Dec 28 |
 | [Product Development Co-Op](https://www.linkedin.com/jobs/view/product-development-co-op-at-watlow-4490779828) | Watlow | St Louis, Missouri, United States | Full-time | Dec 28 |

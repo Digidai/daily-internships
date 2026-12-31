@@ -1,16 +1,21 @@
 # Hardware and Engineering
 
-Open internships in this category: 18. Newest first. Updated December 31, 2026.
+Open internships in this category: 23. Newest first. Updated December 31, 2026.
 
 [Back to the full list](../README.md)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Electrical Engineer- Co-op](https://www.linkedin.com/jobs/view/electrical-engineer-co-op-at-arconic-4466746060) | Arconic | Davenport, Iowa, United States | Part-time | Dec 30 |
 | [Mechanical Engineer Co-op, Atlas Hardware- Head](https://www.linkedin.com/jobs/view/mechanical-engineer-co-op-atlas-hardware-head-at-boston-dynamics-4499050790) | Boston Dynamics | Waltham, Massachusetts, United States | Internship | Dec 30 |
 | [Manufacturing Engineer Co-Op](https://www.linkedin.com/jobs/view/manufacturing-engineer-co-op-at-gorbel-4490953930) | Gorbel | Victor, New York, United States | Full-time | Dec 30 |
+| [Co-Op - Manufacturing Engineering (Spring 2027)](https://www.linkedin.com/jobs/view/co-op-manufacturing-engineering-spring-2027-at-howmet-aerospace-4497490356) | Howmet Aerospace | Barberton, Ohio, United States | Full-time | Dec 30 |
+| [Intern/Co-op - Site/Civil Engineering (Summer 2027)](https://www.linkedin.com/jobs/view/intern-co-op-site-civil-engineering-summer-2027-at-langan-engineering-environmental-services-4466384696) | Langan Engineering &amp; Environmental Services | Arlington, Virginia, United States <sub>+4 more</sub> | Temporary | Dec 30 |
+| [Engineering Co-op](https://www.linkedin.com/jobs/view/engineering-co-op-at-magna-international-4420413140) | Magna International | Grand Rapids, Michigan, United States | Part-time | Dec 30 |
 | [Working Student Manufacturing](https://www.linkedin.com/jobs/view/working-student-manufacturing-at-red-bull-4499274744) | Red Bull | Elsbethen, Salzburg, Austria | Part-time | Dec 30 |
 | [Chemical Engineering Spring Co-op](https://www.linkedin.com/jobs/view/chemical-engineering-spring-co-op-at-the-chemours-company-4475862573) | The Chemours Company | Humphreys County, Tennessee, United States | Full-time | Dec 30 |
 | [Mechanical Engineer - Co-op](https://www.linkedin.com/jobs/view/mechanical-engineer-co-op-at-arconic-4466750061) | Arconic | Davenport, Iowa, United States | Part-time | Dec 29 |
+| [Electrical Co-op](https://www.linkedin.com/jobs/view/electrical-co-op-at-ausenco-4481930859) | Ausenco | Burlington, Ontario, Canada | Internship | Dec 29 |
 | [Intern/Co-op - Electrical, Mechanical, Chemical Engineering](https://www.linkedin.com/jobs/view/intern-co-op-electrical-mechanical-chemical-engineering-at-domtar-4464537499) | Domtar | Ashdown, Arkansas, United States | Volunteer | Dec 28 |
 | [Co-op: Manufacturing Engineer](https://www.linkedin.com/jobs/view/co-op-manufacturing-engineer-at-eaton-4489322801) | Eaton | Sherman, Texas, United States | Full-time | Dec 28 |
 | [Sustainability &amp; Manufacturing Engineering Co-Op](https://www.linkedin.com/jobs/view/sustainability-manufacturing-engineering-co-op-at-fortifi-food-processing-solutions-4496416309) | Fortifi Food Processing Solutions | Wakeman, Ohio, United States | Part-time | Dec 28 |

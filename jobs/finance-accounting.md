@@ -1,17 +1,25 @@
 # Finance and Accounting
 
-Open internships in this category: 27. Newest first. Updated December 31, 2026.
+Open internships in this category: 35. Newest first. Updated December 31, 2026.
 
 [Back to the full list](../README.md)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
-| [Tax &amp; Financial Reporting Intern](https://www.linkedin.com/jobs/view/tax-financial-reporting-intern-at-abb-4498554539) | ABB | Kraków, Małopolskie, Poland | Part-time | Dec 30 |
+| [Tax &amp; Financial Reporting Intern](https://www.linkedin.com/jobs/view/tax-financial-reporting-intern-at-abb-4498554539) | ABB | Kraków, Małopolskie, Poland <sub>+1 more</sub> | Part-time | Dec 30 |
+| [Co-op or Intern, Financial Reporting &amp; Insights - Kitchener-Waterloo Offices - September 2027](https://www.linkedin.com/jobs/view/co-op-or-intern-financial-reporting-insights-kitchener-waterloo-offices-september-2027-at-bdo-canada-4507534213) | BDO Canada | Brantford, Ontario, Canada | Full-time | Dec 30 |
+| [Financial Governance and Controls Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://www.linkedin.com/jobs/view/financial-governance-and-controls-analyst-summer-2027-co-op-internship-4-months-at-bmo-4507077068) | BMO | Toronto, Ontario, Canada | Full-time | Dec 30 |
 | [Finance Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks](https://www.linkedin.com/jobs/view/finance-analyst-summer-2027-co-op-internship-10-weeks-at-bmo-u-s-4507076100) | BMO U.S. | Chicago, Illinois, United States | Full-time | Dec 30 |
+| [Accounting &amp; Finance Intern - Summer 2027](https://www.linkedin.com/jobs/view/accounting-finance-intern-summer-2027-at-burns-engineering-inc-4491180540) | Burns Engineering, Inc. | Philadelphia, Pennsylvania, United States | Internship | Dec 30 |
+| [Summer 2027 Intern - Accounting &amp; Finance Automation Intern](https://www.linkedin.com/jobs/view/summer-2027-intern-accounting-finance-automation-intern-at-fanatics-4500051169) | Fanatics | Los Angeles, California, United States | Internship | Dec 30 |
+| [Summer 2027 Internship - Accounting &amp; Controllership Intern](https://www.linkedin.com/jobs/view/summer-2027-internship-accounting-controllership-intern-at-fanatics-4500042577) | Fanatics | New York, United States | Internship | Dec 30 |
 | [Intern, Finance (Tax)](https://marinabaysands.wd102.myworkdayjobs.com/en-US/External/job/Centennial-Tower/Intern--Finance--Tax-_JR10000215?source=LinkedIn) | Marina Bay Sands | Singapore | Full-time | Dec 30 |
 | [Global Banking and Markets - Global Analytic Financial Engineering (GAFE) Intern/Co-op - Summer 2027](https://www.linkedin.com/jobs/view/global-banking-and-markets-global-analytic-financial-engineering-gafe-intern-co-op-summer-2027-at-scotiabank-4499000874) | Scotiabank | Toronto, Ontario, Canada | Internship | Dec 30 |
+| [WGL - 2027 Finance &amp; Accounting Intern](https://www.linkedin.com/jobs/view/wgl-2027-finance-accounting-intern-at-washington-gas-4466122547) | Washington Gas | Washington, District of Columbia, United States | Full-time | Dec 30 |
 | [2027 Finance &amp; Accounting Internship](https://www.linkedin.com/jobs/view/2027-finance-accounting-internship-at-nestl%C3%A9-4499478215) | Nestlé | Arlington, Virginia, United States <sub>+1 more</sub> | Internship | Dec 29 |
 | [2027 Capital Markets, Global Investment Banking Summer Associate (MBA, Co-op)](https://www.linkedin.com/jobs/view/2027-capital-markets-global-investment-banking-summer-associate-mba-co-op-at-rbc-4499272429) | RBC | Toronto, Ontario, Canada | Full-time | Dec 29 |
+| [Finance &amp; Accounting Internship (Bachelors, Summer 2027)](https://www.linkedin.com/jobs/view/finance-accounting-internship-bachelors-summer-2027-at-sandisk-4489644504)<br><sub>$29.57/hr</sub> | Sandisk | Milpitas, California, United States | Volunteer | Dec 29 |
+| [Investment Intern](https://www.linkedin.com/jobs/view/investment-intern-at-techconnect-4499215589) | TechConnect | Singapore | Contract | Dec 29 |
 | [Internship - Accounting or Finance](https://www.linkedin.com/jobs/view/internship-accounting-or-finance-at-aia-shared-services-4482727031) | AIA Shared Services | Putrajaya, Putrajaya Federal Territory, Malaysia | Volunteer | Dec 28 |
 | [2027 Brazil Investment Banking Internship Program](https://www.linkedin.com/jobs/view/2027-brazil-investment-banking-internship-program-at-bank-of-america-4436836447) | Bank of America | São Paulo, Brazil | Volunteer | Dec 27 |
 | [Investment Banking intern - YTP program](https://www.linkedin.com/jobs/view/investment-banking-intern-ytp-program-at-deutsche-bank-4473933311) | Deutsche Bank | Singapore | Internship | Dec 27 |

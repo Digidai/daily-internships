@@ -1,15 +1,24 @@
 # Research and Science
 
-Open internships in this category: 26. Newest first. Updated December 31, 2026.
+Open internships in this category: 35. Newest first. Updated December 31, 2026.
 
 [Back to the full list](../README.md)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
 | [Computational Chemistry/Biophysics Internship](https://www.linkedin.com/jobs/view/computational-chemistry-biophysics-internship-at-boehringer-ingelheim-4490136251) | Boehringer Ingelheim | Ridgefield, Connecticut, United States | Full-time | Dec 30 |
+| [R&amp;D Process Research Co-Op (Spring-Summer 2027)](https://www.linkedin.com/jobs/view/r-d-process-research-co-op-spring-summer-2027-at-cytiva-4499488568) | Cytiva | Pensacola, Florida, United States | Full-time | Dec 30 |
 | [Research &amp; Development Engineering Co-Op - Spring 2027](https://www.linkedin.com/jobs/view/research-development-engineering-co-op-spring-2027-at-emerson-4466407595) | Emerson | Pittsburgh, Pennsylvania, United States | Full-time | Dec 30 |
+| [Wetland Scientist Intern](https://www.linkedin.com/jobs/view/wetland-scientist-intern-at-hdr-4490910999) | HDR | Woodcliff Lake, New Jersey, United States | Full-time | Dec 30 |
 | [Analytical Chemistry Intern for Food Research](https://www.linkedin.com/jobs/view/analytical-chemistry-intern-for-food-research-at-nestl%C3%A9-4507334015) | Nestlé | Lausanne, Vaud, Switzerland | Internship | Dec 30 |
+| [Laboratory Testing Intern(Chemical)](https://www.linkedin.com/jobs/view/laboratory-testing-intern-chemical-at-qima-4438895379) | QIMA | Dongguan, Guangdong, China | Internship | Dec 30 |
+| [Clinical Internship](https://www.linkedin.com/jobs/view/clinical-internship-at-sandstone-care-4507317088) | Sandstone Care | Richmond, Virginia, United States | Internship | Dec 30 |
 | [Research Scientist Intern (Quantum Chemistry, Seed-AI for Science) - 2027 Start (PhD)](https://www.linkedin.com/jobs/view/research-scientist-intern-quantum-chemistry-seed-ai-for-science-2027-start-phd-at-bytedance-4475056523) | ByteDance | San Jose, California, United States | Internship | Dec 29 |
+| [Intern, Data Scientist](https://www.linkedin.com/jobs/view/intern-data-scientist-at-martin-marietta-4491202238) | Martin Marietta | Raleigh, North Carolina, United States | Full-time | Dec 29 |
+| [Research Scientist Intern, Feed Recommendations (PhD)](https://www.linkedin.com/jobs/view/research-scientist-intern-feed-recommendations-phd-at-meta-4481053265) | Meta | Menlo Park, California, United States | Full-time | Dec 29 |
+| [Laboratory Testing Intern](https://www.linkedin.com/jobs/view/laboratory-testing-intern-at-qima-4390308231) | QIMA | Dongguan, Guangdong, China | Internship | Dec 29 |
+| [Clinical Intern](https://www.linkedin.com/jobs/view/clinical-intern-at-recovery-centers-of-america-4491242356) | Recovery Centers of America | Devon, Pennsylvania, United States | Full-time | Dec 29 |
+| [Intern - Research](https://www.linkedin.com/jobs/view/intern-research-at-sierra-pacific-company-4506808884) | Sierra Pacific Company | Anderson, California, United States | Temporary | Dec 29 |
 | [Laboratory Technician Co-Op/Internship](https://www.linkedin.com/jobs/view/laboratory-technician-co-op-internship-at-socotec-us-4506885261) | SOCOTEC US | Hamptonburgh, New York, United States | Full-time | Dec 29 |
 | [Research &amp; Development Co-Op (Fall 2027)](https://www.linkedin.com/jobs/view/research-development-co-op-fall-2027-at-hendrickson-4474522568) | Hendrickson | Canton, Ohio, United States | Full-time | Dec 28 |
 | [Research &amp; Development Co-Op (Fall 2027)](https://www.linkedin.com/jobs/view/research-development-co-op-fall-2027-at-ssab-4466000960) | SSAB | Montpelier, Iowa, United States | Full-time | Dec 28 |

@@ -1,13 +1,22 @@
 # More Internships
 
-Open internships in this category: 16. Newest first. Updated December 31, 2026.
+Open internships in this category: 25. Newest first. Updated December 31, 2026.
 
 [Back to the full list](../README.md)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Quality Co-Op](https://www.linkedin.com/jobs/view/quality-co-op-at-eaton-4464204080) | Eaton | Bajos de Haina, San Cristóbal, Dominican Republic | Full-time | Dec 30 |
+| [Intern/Co-op - HES&amp;S Environmental (Fall 2027)](https://www.linkedin.com/jobs/view/intern-co-op-hes-s-environmental-fall-2027-at-marathon-petroleum-corporation-4467036312) | Marathon Petroleum Corporation | Anacortes, Washington, United States | Full-time | Dec 30 |
+| [Intern/Co-op - HES&amp;S Environmental (Spring 2027)](https://www.linkedin.com/jobs/view/intern-co-op-hes-s-environmental-spring-2027-at-marathon-petroleum-corporation-4467026300) | Marathon Petroleum Corporation | Anacortes, Washington, United States | Full-time | Dec 30 |
+| [Engineering Co-op](https://www.linkedin.com/jobs/view/engineering-co-op-at-molex-4496832199) | Molex | Rochester Hills, Michigan, United States | Full-time | Dec 30 |
+| [Student Co-op - Engineering](https://www.linkedin.com/jobs/view/student-co-op-engineering-at-mubea-4496491375) | Mubea | Florence, Kentucky, United States | Full-time | Dec 30 |
 | [Intern/Co-op (Continuous Improvement)](https://www.linkedin.com/jobs/view/intern-co-op-continuous-improvement-at-bombardier-4438555210) | Bombardier | Red Oak, Texas, United States | Internship | Dec 29 |
 | [Working Student Engineering](https://www.linkedin.com/jobs/view/working-student-engineering-at-daiichi-sankyo-europe-gmbh-4498414997) | Daiichi Sankyo Europe GmbH | Pfaffenhofen an der Ilm, Bavaria, Germany | Full-time | Dec 29 |
+| [Engineering Co-Op](https://www.linkedin.com/jobs/view/engineering-co-op-at-freudenberg-sealing-technologies-4466423460) | Freudenberg Sealing Technologies | Plymouth, Michigan, United States | Full-time | Dec 29 |
+| [Working Student / Internship (f/m/d) – Service Engineering](https://www.linkedin.com/jobs/view/working-student-internship-f-m-d-%E2%80%93-service-engineering-at-ge-vernova-4498499757) | GE Vernova | Berlin, Germany | Internship | Dec 29 |
+| [Logistics Co-op](https://www.linkedin.com/jobs/view/logistics-co-op-at-l3harris-technologies-4466705044) | L3Harris Technologies | Waterdown, Ontario, Canada | Full-time | Dec 29 |
+| [Summer Co-op](https://www.linkedin.com/jobs/view/summer-co-op-at-miller-bros-const-inc-4483120838) | Miller Bros. Const., Inc. | Archbold, Ohio, United States | Internship | Dec 29 |
 | [Intern/Co-op - Environmental (Summer 2027)](https://www.linkedin.com/jobs/view/intern-co-op-environmental-summer-2027-at-langan-engineering-environmental-services-4466010986) | Langan Engineering &amp; Environmental Services | Arlington, Virginia, United States <sub>+1 more</sub> | Temporary | Dec 28 |
 | [Field Co-op Intern](https://www.linkedin.com/jobs/view/field-co-op-intern-at-res-4455601172) | RES | Palmer, Texas, United States <sub>+1 more</sub> | Full-time | Dec 28 |
 | [Engineer Co-op or Internship](https://www.linkedin.com/jobs/view/engineer-co-op-or-internship-at-crane-currency-4491003516) | Crane Currency | Nashua, New Hampshire, United States | Internship | Dec 27 |

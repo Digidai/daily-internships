@@ -1,18 +1,28 @@
 # Software Engineering
 
-Open internships in this category: 26. Newest first. Updated December 31, 2026.
+Open internships in this category: 36. Newest first. Updated December 31, 2026.
 
 [Back to the full list](../README.md)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Sales Intern - Cybersecurity / IT Services](https://www.linkedin.com/jobs/view/sales-intern-cybersecurity-it-services-at-amazure-technologies-pvt-ltd-4507358234) | Amazure Technologies Pvt Ltd | Pune, Maharashtra, India | Full-time | Dec 30 |
 | [Full Stack Software Engineering Intern](https://www.linkedin.com/jobs/view/full-stack-software-engineering-intern-at-amperesand-4499071563) | Amperesand | Singapore | Volunteer | Dec 30 |
 | [Working Student - Software Quality Assurance](https://www.linkedin.com/jobs/view/working-student-software-quality-assurance-at-brainlab-4502790646) | Brainlab | Munich, Bavaria, Germany | Full-time | Dec 30 |
+| [2027 Summer/Fall Software Engineering Undergraduate Intern/Co-op (R20380)](https://www.linkedin.com/jobs/view/2027-summer-fall-software-engineering-undergraduate-intern-co-op-r20380-at-mks-inc-4498664036)<br><sub>$25-$29/hr</sub> | MKS Inc. | Rochester, New York, United States | Internship | Dec 30 |
+| [2027 Summer/Fall Software Engineering Undergraduate Intern/Co-op (R20381)](https://www.linkedin.com/jobs/view/2027-summer-fall-software-engineering-undergraduate-intern-co-op-r20381-at-mks-inc-4498653497)<br><sub>$25-$29/hr</sub> | MKS Inc. | Rochester, New York, United States | Internship | Dec 30 |
 | [IT Co-op - Spring ‘27](https://www.linkedin.com/jobs/view/it-co-op-spring-%E2%80%9827-at-peak-nano-4497346063)<br><sub>$21-$25/hr</sub> | Peak Nano | Cleveland, United States | Full-time | Dec 30 |
 | [Full Stack Software Engineer Intern - Summer 2027 Internship](https://www.linkedin.com/jobs/view/full-stack-software-engineer-intern-summer-2027-internship-at-codal-4506876396) | Codal | Chicago, Illinois, United States | Volunteer | Dec 29 |
+| [Software Engineering Co-op (Jun-Dec 2027)](https://www.linkedin.com/jobs/view/software-engineering-co-op-jun-dec-2027-at-emerson-4466030713) | Emerson | Eden Prairie, Minnesota, United States | Full-time | Dec 29 |
 | [Internship - Mobile Software Developer (M/F)](https://www.linkedin.com/jobs/view/internship-mobile-software-developer-m-f-at-idemia-public-security-4499278734) | IDEMIA Public Security | Casablanca, Casablanca-Settat, Morocco | Volunteer | Dec 29 |
+| [Internship - Mobile Software Development (M/F)](https://www.linkedin.com/jobs/view/internship-mobile-software-development-m-f-at-idemia-public-security-4499286537) | IDEMIA Public Security | Casablanca, Casablanca-Settat, Morocco | Volunteer | Dec 29 |
+| [Internship - Full Stack Application Development](https://www.linkedin.com/jobs/view/internship-full-stack-application-development-at-infineon-technologies-4507040054) | Infineon Technologies | Singapore | Full-time | Dec 29 |
+| [Software Engineer Intern, Frontend (Summer 2027)](https://www.linkedin.com/jobs/view/software-engineer-intern-frontend-summer-2027-at-lyft-4466349429) | Lyft | Mexico City, Mexico | Volunteer | Dec 29 |
 | [\[2027 Internship\] Full Stack Software Engineer Intern](https://www.linkedin.com/jobs/view/2027-internship-full-stack-software-engineer-intern-at-mediatek-4456229641) | MediaTek | Singapore | Full-time | Dec 29 |
+| [Software Developer Intern](https://www.linkedin.com/jobs/view/software-developer-intern-at-odoo-4507034000) | Odoo | Ramillies, Wallonia, Belgium | Full-time | Dec 29 |
 | [Full Stack Software Engineer Intern](https://www.linkedin.com/jobs/view/full-stack-software-engineer-intern-at-paypal-4491292346) | PayPal | Singapore | Full-time | Dec 29 |
+| [Software Engineer Intern - Backend](https://www.linkedin.com/jobs/view/software-engineer-intern-backend-at-paypal-4491298025) | PayPal | Singapore | Full-time | Dec 29 |
+| [Cybersecurity Intern](https://www.linkedin.com/jobs/view/cybersecurity-intern-at-proterra-4498632091) | Proterra | Greer, South Carolina, United States | Full-time | Dec 29 |
 | [June 2027 Co-Op - Software Engineer Intern](https://www.linkedin.com/jobs/view/june-2027-co-op-software-engineer-intern-at-shield-4490791950)<br><sub>$35-$95/hr</sub> | Shield | Dallas, Texas, United States | Volunteer | Dec 28 |
 | [Simulation Platform Developer Co-op](https://www.linkedin.com/jobs/view/simulation-platform-developer-co-op-at-hammond-power-solutions-4496132409) | Hammond Power Solutions | Guelph, Ontario, Canada | Full-time | Dec 27 |
 | [IT/OT CyberSecurity Intern](https://www.linkedin.com/jobs/view/it-ot-cybersecurity-intern-at-oceaneering-4474355810) | Oceaneering | Houston, Texas, United States | Full-time | Dec 27 |

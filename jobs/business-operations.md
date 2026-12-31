@@ -1,14 +1,21 @@
 # Business, Sales and Operations
 
-Open internships in this category: 25. Newest first. Updated December 31, 2026.
+Open internships in this category: 32. Newest first. Updated December 31, 2026.
 
 [Back to the full list](../README.md)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Construction Project Manager Intern or Co-op (2027)](https://www.linkedin.com/jobs/view/construction-project-manager-intern-or-co-op-2027-at-arco-a-family-of-construction-companies-4490690604) | ARCO a Family of Construction Companies | Raleigh, North Carolina, United States <sub>+3 more</sub> | Internship | Dec 30 |
 | [Supply Chain Intern](https://www.linkedin.com/jobs/view/supply-chain-intern-at-dycom-industries-inc-4507521010) | Dycom Industries, Inc | West Palm Beach, Florida, United States | Volunteer | Dec 30 |
 | [Supply Chain Intern](https://www.linkedin.com/jobs/view/supply-chain-intern-at-parker-hannifin-4475081044) | Parker Hannifin | Kearney, Nebraska, United States | Full-time | Dec 30 |
+| [Project Engineer Co-Op/Intern (Spring 2027)](https://www.linkedin.com/jobs/view/project-engineer-co-op-intern-spring-2027-at-precision-castparts-4500088844) | Precision Castparts | Los Angeles, California, United States | Internship | Dec 30 |
+| [Working Student (f/m/d) – Business AI Strategy &amp; Advisory MEE](https://www.linkedin.com/jobs/view/working-student-f-m-d-%E2%80%93-business-ai-strategy-advisory-mee-at-sap-4490111324) | SAP | Ratingen, North Rhine-Westphalia, Germany | Part-time | Dec 30 |
 | [2027 Supply Chain Co-op](https://www.linkedin.com/jobs/view/2027-supply-chain-co-op-at-sub-zero-group-inc-4456667335) | Sub-Zero Group, Inc. | Madison, Wisconsin, United States | Full-time | Dec 30 |
+| [Summer Intern (Penang) Supply Chain](https://www.linkedin.com/jobs/view/summer-intern-penang-supply-chain-at-zebra-technologies-4500212435) | Zebra Technologies | Taman Pulau Pinang, Penang, Malaysia | Full-time | Dec 30 |
+| [Construction Project Manager Intern or Co-Op (Summer 2027)](https://www.linkedin.com/jobs/view/construction-project-manager-intern-or-co-op-summer-2027-at-arco-a-family-of-construction-companies-4490692625) | ARCO a Family of Construction Companies | Salt Lake City, Utah, United States | Volunteer | Dec 29 |
+| [Man Supply Chain Intern](https://www.linkedin.com/jobs/view/man-supply-chain-intern-at-christian-dior-couture-4507039160) | Christian Dior Couture | Fossò, Veneto, Italy | Full-time | Dec 29 |
+| [Internship - Supply Chain - Summer 2027](https://www.linkedin.com/jobs/view/internship-supply-chain-summer-2027-at-firefly-aerospace-4496817032) | Firefly Aerospace | Cedar Park, Texas, United States | Full-time | Dec 29 |
 | [Intern, Supply Chain](https://www.linkedin.com/jobs/view/intern-supply-chain-at-goto-foods-4506886079) | GoTo Foods | Atlanta, Georgia, United States | Full-time | Dec 29 |
 | [Intern, Supply Chain](https://marinabaysands.wd102.myworkdayjobs.com/en-US/External/job/Marina-Bay-Sands-Singapore/Intern--Supply-Chain_JR10000206?source=LinkedIn) | Marina Bay Sands | Singapore | Full-time | Dec 29 |
 | [Supply Chain / Intern](https://www.linkedin.com/jobs/view/supply-chain-intern-at-gea-group-4490781962) | GEA Group | Bogota, Capital District, Colombia | Full-time | Dec 28 |

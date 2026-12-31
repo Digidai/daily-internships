@@ -4,16 +4,19 @@
 [![CI](https://github.com/Digidai/daily-internships/actions/workflows/ci.yml/badge.svg)](https://github.com/Digidai/daily-internships/actions/workflows/ci.yml)
 [![Open roles](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FDigidai%2Fdaily-internships%2Fmain%2Fdata%2Fstats.json&query=%24.open_roles&label=open%20roles&color=5b54ef)](data/jobs.json)
 [![Last updated](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FDigidai%2Fdaily-internships%2Fmain%2Fdata%2Fstats.json&query=%24.updated&label=updated&color=0a7d68)](data/stats.json)
+[![Data by Metix AI](https://img.shields.io/badge/data%20by-Metix%20AI-5b54ef)](https://metix.ai/?utm_source=github&utm_medium=readme&utm_campaign=daily-internships)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 A list of internships and co-op roles from around the world, refreshed every day by a GitHub Action. Software, data and AI, hardware, product and design, marketing, finance, business, people, research and legal internships, each linking straight to the original posting.
 
+Job data by [Metix AI](https://metix.ai/?utm_source=github&utm_medium=readme&utm_campaign=daily-internships), the AI recruiter for interview-ready candidates. The same jobs API is open to developers, so you can [run a list of your own](#run-your-own-list).
+
 <!-- BEGIN:summary -->
 **Last updated:** December 31, 2026 · **386** open roles · **386** added in the latest update · **314** companies · **37** countries
 <!-- END:summary -->
 
-[Browse by category](#browse-by-category) · [Latest roles](#latest-roles) · [How it works](#how-it-works) · [Use the data](#use-the-data) · [Run your own list](#run-your-own-list)
+[Browse by category](#browse-by-category) · [Latest roles](#latest-roles) · [How it works](#how-it-works) · [Use the data](#use-the-data) · [Run your own list](#run-your-own-list) · [More from Metix AI](#more-from-metix-ai)
 
 ## Browse by category
 
@@ -219,14 +222,15 @@ flowchart LR
     D --> F[jobs/*.md]
     D --> G[data/jobs.csv]
     D --> H[archive/]
+    D --> I[feed.xml]
 ```
 
-1. **Search.** For every category in [`config/topic.toml`](config/topic.toml) the action asks the [Metix AI](https://platform.metix.ai) jobs API for postings from the last 2 days.
+1. **Search.** For every category in [`config/topic.toml`](config/topic.toml) the action asks the [Metix AI](https://platform.metix.ai/?utm_source=github&utm_medium=readme&utm_campaign=daily-internships) jobs API for postings from the last 2 days.
 2. **Filter.** A posting is kept only when its title names an internship, a co-op or a working student role. The same role posted in several places is listed once, with the extra locations noted. No company gets more than 2 new roles per update or 6 in the list, so one employer cannot crowd out the rest.
-3. **Publish.** The action rewrites this README, one page per category in [`jobs/`](jobs), the data files in [`data/`](data), and a dated snapshot in [`archive/`](archive), then commits the result.
+3. **Publish.** The action rewrites this README, one page per category in [`jobs/`](jobs), the data files in [`data/`](data), the feed in [`feed.xml`](feed.xml), and a dated snapshot in [`archive/`](archive), then commits the result.
 4. **Expire.** A role leaves the list 21 days after it was posted.
 
-Every row links to the original posting. Descriptions are not copied here. The engine is about 1,300 lines of Python with no dependencies outside the standard library, and it is described in [docs/how-it-works.md](docs/how-it-works.md).
+Every row links to the original posting. Descriptions are not copied here. The engine is about 1,500 lines of Python with no dependencies outside the standard library, and it is described in [docs/how-it-works.md](docs/how-it-works.md).
 
 ## Use the data
 
@@ -237,6 +241,8 @@ The list is also published as plain files you can read from a script. They chang
 | [`data/jobs.json`](data/jobs.json) | Every listed role, newest first |
 | [`data/jobs.csv`](data/jobs.csv) | The same roles as a spreadsheet |
 | [`data/stats.json`](data/stats.json) | Counts per category and the last update day |
+| [`data/history.json`](data/history.json) | One row of counts per day, for charts and trend reports |
+| [`feed.xml`](feed.xml) | Atom feed of the roles added most recently |
 
 ```bash
 curl -s https://raw.githubusercontent.com/Digidai/daily-internships/main/data/jobs.json \
@@ -245,16 +251,22 @@ curl -s https://raw.githubusercontent.com/Digidai/daily-internships/main/data/jo
 
 Field by field documentation is in [docs/data.md](docs/data.md).
 
-**Follow updates.** Watch this repository, or subscribe to the commit feed at `https://github.com/Digidai/daily-internships/commits/main.atom` in any feed reader.
+**Follow updates.** Add the feed to any feed reader to get new roles as they are listed, or watch this repository.
+
+```text
+https://raw.githubusercontent.com/Digidai/daily-internships/main/feed.xml
+```
+
+If you publish something built on this data, please credit Metix AI and link back to this repository.
 
 ## Run your own list
 
-Everything that makes this a list of internships lives in one file. Fork the repository and you can publish a list for a different niche in a few minutes.
+Everything that makes this a list of internships lives in one file. Copy the repository and you can publish a list for a different niche in a few minutes.
 
-1. Fork this repository.
-2. Create a key at [platform.metix.ai](https://platform.metix.ai/api-keys) and save it as a repository secret named `METIX_KEY`.
+1. Click [**Use this template**](https://github.com/Digidai/daily-internships/generate) to create your own copy.
+2. Create a key at [platform.metix.ai](https://platform.metix.ai/api-keys?utm_source=github&utm_medium=readme&utm_campaign=daily-internships) and save it as a repository secret named `METIX_KEY`.
 3. Edit [`config/topic.toml`](config/topic.toml): the name, the categories, and the title keywords each category searches for.
-4. Enable workflows in the Actions tab of your fork and run **Daily update** once by hand.
+4. Open the Actions tab of your copy and run **Daily update** once by hand. After that it runs every day.
 
 ```bash
 python -m jobboard validate   # check the topic file and print the worst case cost
@@ -275,6 +287,16 @@ Four lists share this engine. Each one updates daily.
 | [Daily HR Jobs](https://github.com/Digidai/daily-hr-jobs) | Recruiting, HR business partner, people operations and total rewards roles |
 | [Daily AI Jobs](https://github.com/Digidai/daily-ai-jobs) | AI research, machine learning engineering, generative AI and data science roles |
 
+## More from Metix AI
+
+The job data in this list comes from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=readme&utm_campaign=daily-internships), an AI recruiter. A hiring team describes a role, and Metix AI puts interview-ready candidates on their calendar. Some of what it publishes is useful when you are the one looking:
+
+| Resource | What it is |
+| --- | --- |
+| [Company Talent Intelligence](https://talent-intelligence.metix.ai/?utm_source=github&utm_medium=readme&utm_campaign=daily-internships) | Is a company worth joining? Headcount, retention, tenure and role mix, side by side |
+| [Tech Hiring Radar](https://radar.metix.ai/hot-jobs-index?utm_source=github&utm_medium=readme&utm_campaign=daily-internships) | Who is hiring in tech right now, ranked from company career boards |
+| [Talent Reports](https://metix.ai/reports?utm_source=github&utm_medium=readme&utm_campaign=daily-internships) | Maps of who works where across AI labs, quant firms and banks, and where people move |
+
 ## Contributing
 
 Corrections, new categories, better keywords and engine improvements are all welcome. Please do not edit the job tables by hand: they are regenerated every day. Start with [CONTRIBUTING.md](CONTRIBUTING.md).
@@ -293,4 +315,4 @@ Corrections, new categories, better keywords and engine improvements are all wel
 
 The code is released under the [MIT License](LICENSE). Job postings remain the property of the employers and platforms that published them. This repository stores only the facts needed to find a posting: title, company, location and a link.
 
-Job data comes from the [Metix AI](https://metix.ai) API. Maintained by [Gene Dai](https://github.com/Digidai).
+Job data comes from the [Metix AI](https://metix.ai/?utm_source=github&utm_medium=readme&utm_campaign=daily-internships) API. Maintained by [Gene Dai](https://github.com/Digidai).

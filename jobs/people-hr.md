@@ -2,7 +2,7 @@
 
 Open internships in this category: 40. Newest first. Updated December 31, 2026.
 
-[Back to the full list](../README.md)
+[Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
@@ -46,3 +46,5 @@ Open internships in this category: 40. Newest first. Updated December 31, 2026.
 | [Human Resources - People &amp; Talent Off-Cycle Internship (Jul - Dec 27)](https://www.linkedin.com/jobs/view/human-resources-people-talent-off-cycle-internship-jul-dec-27-at-pwc-singapore-4496638263) | PwC Singapore | Singapore | Full-time | Dec 24 |
 | [Human Resources (HR) Internship in Delhi](https://www.linkedin.com/jobs/view/human-resources-hr-internship-in-delhi-at-team-computers-4505995982) | Team Computers | Delhi, India | Internship | Dec 24 |
 | [Human Resources Intern](https://www.linkedin.com/jobs/view/human-resources-intern-at-teck-resources-limited-4491972075) | Teck Resources Limited | Ak, United States | Full-time | Dec 24 |
+
+<sub>Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships), the AI recruiter for interview-ready candidates. Build a list like this one with the [Metix AI API](https://platform.metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships).</sub>

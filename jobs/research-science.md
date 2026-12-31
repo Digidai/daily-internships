@@ -2,7 +2,7 @@
 
 Open internships in this category: 35. Newest first. Updated December 31, 2026.
 
-[Back to the full list](../README.md)
+[Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
@@ -41,3 +41,5 @@ Open internships in this category: 35. Newest first. Updated December 31, 2026.
 | [Summer Research Intern - Analytical Chemistry (Mass Spectrometry)](https://www.linkedin.com/jobs/view/summer-research-intern-analytical-chemistry-mass-spectrometry-at-genentech-4505970298) | Genentech | South San Francisco, California, United States | Full-time | Dec 24 |
 | [Research Intern - Surgery - Clinical](https://www.linkedin.com/jobs/view/research-intern-surgery-clinical-at-ut-md-anderson-4505972067) | UT MD Anderson | Houston, Texas, United States | Volunteer | Dec 24 |
 | [Spring Co-op Undergrad — Engineering, Operations &amp; Chemistry](https://www.linkedin.com/jobs/view/spring-co-op-undergrad-%E2%80%94-engineering-operations-chemistry-at-vistra-corp-4487804843) | Vistra Corp. | Oak Harbor, Ohio, United States | Part-time | Dec 24 |
+
+<sub>Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships), the AI recruiter for interview-ready candidates. Build a list like this one with the [Metix AI API](https://platform.metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships).</sub>

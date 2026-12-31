@@ -2,7 +2,7 @@
 
 Open internships in this category: 36. Newest first. Updated December 31, 2026.
 
-[Back to the full list](../README.md)
+[Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
@@ -42,3 +42,5 @@ Open internships in this category: 36. Newest first. Updated December 31, 2026.
 | [Software Developer, Co-op](https://www.linkedin.com/jobs/view/software-developer-co-op-at-clio-4475486079) | Clio | Vancouver, British Columbia, Canada <sub>+2 more</sub> | Full-time | Dec 24 |
 | [Co-op Full Stack Engineer](https://www.linkedin.com/jobs/view/co-op-full-stack-engineer-at-ejadah-management-consultancy-4506160040) | Ejadah Management Consultancy | Riyadh, Saudi Arabia | Internship | Dec 24 |
 | [Co-op Student, Cybersecurity &amp; Digital Enablement](https://www.linkedin.com/jobs/view/co-op-student-cybersecurity-digital-enablement-at-ontario-energy-board-4499014127) | Ontario Energy Board | Toronto, Ontario, Canada | Full-time | Dec 24 |
+
+<sub>Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships), the AI recruiter for interview-ready candidates. Build a list like this one with the [Metix AI API](https://platform.metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships).</sub>

@@ -2,7 +2,7 @@
 
 Open internships in this category: 35. Newest first. Updated December 31, 2026.
 
-[Back to the full list](../README.md)
+[Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
@@ -41,3 +41,5 @@ Open internships in this category: 35. Newest first. Updated December 31, 2026.
 | [Working Student - Accounting](https://www.linkedin.com/jobs/view/working-student-accounting-at-constellr-4505976214) | constellr | Munich, Bavaria, Germany | Internship | Dec 24 |
 | [Finance &amp; Accounting Intern](https://www.linkedin.com/jobs/view/finance-accounting-intern-at-ge-aerospace-4506153743) | GE Aerospace | Shah Alam, Selangor, Malaysia | Full-time | Dec 24 |
 | [Co-Op, Finance](https://www.linkedin.com/jobs/view/co-op-finance-at-precision-castparts-4497606264) | Precision Castparts | Irvine, California, United States | Internship | Dec 24 |
+
+<sub>Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships), the AI recruiter for interview-ready candidates. Build a list like this one with the [Metix AI API](https://platform.metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships).</sub>

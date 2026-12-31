@@ -2,7 +2,7 @@
 
 Open internships in this category: 36. Newest first. Updated December 31, 2026.
 
-[Back to the full list](../README.md)
+[Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
@@ -42,3 +42,5 @@ Open internships in this category: 36. Newest first. Updated December 31, 2026.
 | [Product Design Intern](https://www.linkedin.com/jobs/view/product-design-intern-at-stripe-4505986958) | Stripe | New York, United States <sub>+2 more</sub> | Volunteer | Dec 24 |
 | [Working Student Product Controlling](https://www.linkedin.com/jobs/view/working-student-product-controlling-at-undelucram-ro-4504932329) | Undelucram.ro | Blaj, Alba, Romania | Full-time | Dec 24 |
 | [Internship: Product Design](https://www.linkedin.com/jobs/view/internship-product-design-at-versuni-4497049136) | Versuni | Amsterdam, Netherlands | Volunteer | Dec 24 |
+
+<sub>Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships), the AI recruiter for interview-ready candidates. Build a list like this one with the [Metix AI API](https://platform.metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships).</sub>

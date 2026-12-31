@@ -2,7 +2,7 @@
 
 Open internships in this category: 23. Newest first. Updated December 31, 2026.
 
-[Back to the full list](../README.md)
+[Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
@@ -29,3 +29,5 @@ Open internships in this category: 23. Newest first. Updated December 31, 2026.
 | [Working Student – Mechanical Engineering](https://www.linkedin.com/jobs/view/working-student-%E2%80%93-mechanical-engineering-at-bird-control-group-4504991241) | Bird Control Group | Delft, South Holland, Netherlands | Volunteer | Dec 24 |
 | [Mechanical Design Engineering Co-op](https://www.linkedin.com/jobs/view/mechanical-design-engineering-co-op-at-gpd-group-4466104514) | GPD Group | Houston, Texas, United States | Full-time | Dec 24 |
 | [Manufacturing Engineering Co-op](https://www.linkedin.com/jobs/view/manufacturing-engineering-co-op-at-modexus-solutions-4479727943) | Modexus Solutions | Jefferson City, Missouri, United States | Full-time | Dec 24 |
+
+<sub>Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships), the AI recruiter for interview-ready candidates. Build a list like this one with the [Metix AI API](https://platform.metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships).</sub>

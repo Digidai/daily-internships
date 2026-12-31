@@ -2,7 +2,7 @@
 
 Open internships in this category: 32. Newest first. Updated December 31, 2026.
 
-[Back to the full list](../README.md)
+[Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
@@ -38,3 +38,5 @@ Open internships in this category: 32. Newest first. Updated December 31, 2026.
 | [Innovative Supply Chain Internship](https://www.linkedin.com/jobs/view/innovative-supply-chain-internship-at-procter-gamble-4495177698) | Procter &amp; Gamble | Athens, Attiki, Greece | Volunteer | Dec 24 |
 | [Intern - Supply Chain](https://www.linkedin.com/jobs/view/intern-supply-chain-at-sbm-offshore-4487995861) | SBM Offshore | Kuala Lumpur, Malaysia | Full-time | Dec 24 |
 | [Intern, Supply Chain](https://www.linkedin.com/jobs/view/intern-supply-chain-at-sc-johnson-4478907411) | SC Johnson | Kuala Lumpur, Malaysia | Full-time | Dec 24 |
+
+<sub>Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships), the AI recruiter for interview-ready candidates. Build a list like this one with the [Metix AI API](https://platform.metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships).</sub>

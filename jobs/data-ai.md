@@ -2,7 +2,7 @@
 
 Open internships in this category: 42. Newest first. Updated December 31, 2026.
 
-[Back to the full list](../README.md)
+[Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
@@ -48,3 +48,5 @@ Open internships in this category: 42. Newest first. Updated December 31, 2026.
 | [Data Analytics Intern](https://www.linkedin.com/jobs/view/data-analytics-intern-at-national-heritage-academies-4505988226) | National Heritage Academies | Grand Rapids, Michigan, United States | Full-time | Dec 24 |
 | [Machine Learning Engineer Intern, AI &amp; Robotics](https://www.linkedin.com/jobs/view/machine-learning-engineer-intern-ai-robotics-at-roboforce-4486528868)<br><sub>$5,000-$6,500/mo</sub> | RoboForce | Milpitas, California, United States | Full-time | Dec 24 |
 | [Data Analytics Intern](https://www.linkedin.com/jobs/view/data-analytics-intern-at-south-jersey-industries-4473025912) | South Jersey Industries | Folsom, New Jersey, United States | Full-time | Dec 24 |
+
+<sub>Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships), the AI recruiter for interview-ready candidates. Build a list like this one with the [Metix AI API](https://platform.metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships).</sub>

@@ -2,7 +2,7 @@
 
 Open internships in this category: 25. Newest first. Updated December 31, 2026.
 
-[Back to the full list](../README.md)
+[Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
@@ -31,3 +31,5 @@ Open internships in this category: 25. Newest first. Updated December 31, 2026.
 | [Musanadah - QHSE Intern (Co-op Program)](https://www.linkedin.com/jobs/view/musanadah-qhse-intern-co-op-program-at-alturki-holding-4504988295) | Alturki Holding | Dammam, Eastern Province, Saudi Arabia | Internship | Dec 24 |
 | [Co-op](https://www.linkedin.com/jobs/view/co-op-at-sto-building-group-4481793247) | STO Building Group | Boston, Massachusetts, United States | Full-time | Dec 24 |
 | [Co-op](https://www.linkedin.com/jobs/view/co-op-at-structure-tone-4481793891) | Structure Tone | Boston, Massachusetts, United States | Full-time | Dec 24 |
+
+<sub>Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships), the AI recruiter for interview-ready candidates. Build a list like this one with the [Metix AI API](https://platform.metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships).</sub>

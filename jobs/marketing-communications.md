@@ -2,7 +2,7 @@
 
 Open internships in this category: 44. Newest first. Updated December 31, 2026.
 
-[Back to the full list](../README.md)
+[Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
@@ -50,3 +50,5 @@ Open internships in this category: 44. Newest first. Updated December 31, 2026.
 | [Communications Intern (Social media)](https://www.linkedin.com/jobs/view/communications-intern-social-media-at-toprankers-4504954388) | Toprankers | Bhopal, Madhya Pradesh, India | Full-time | Dec 24 |
 | [Social Media And Content Intern](https://www.linkedin.com/jobs/view/social-media-and-content-intern-at-transforming-lives-4504952610) | Transforming Lives | Singapore | Internship | Dec 24 |
 | [Social Media Marketing Internship in Mumbai](https://www.linkedin.com/jobs/view/social-media-marketing-internship-in-mumbai-at-traya-4506107693) | Traya | Mumbai, India | Internship | Dec 24 |
+
+<sub>Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships), the AI recruiter for interview-ready candidates. Build a list like this one with the [Metix AI API](https://platform.metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships).</sub>

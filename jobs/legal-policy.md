@@ -1,0 +1,36 @@
+# Legal and Policy
+
+Open internships in this category: 28. Newest first. Updated December 31, 2026.
+
+[Back to the full list](../README.md)
+
+| Role | Company | Location | Type | Posted |
+| --- | --- | --- | --- | --- |
+| [Legal and Compliance Intern](https://www.linkedin.com/jobs/view/legal-and-compliance-intern-at-ab-inbev-4499892731) | AB InBev | Prague, Czechia | Volunteer | Dec 30 |
+| [Internship - US Legal &amp; Compliance](https://www.linkedin.com/jobs/view/internship-us-legal-compliance-at-asml-4499463799) | ASML | Chandler, Arizona, United States | Full-time | Dec 30 |
+| [Public Policy Intern](https://www.linkedin.com/jobs/view/public-policy-intern-at-cancer-nation-4507514240) | Cancer Nation | Myersville, Maryland, United States | Full-time | Dec 30 |
+| [Working Student Product Compliance &amp; Sustainability (PPWR &amp; EUDR)](https://www.linkedin.com/jobs/view/working-student-product-compliance-sustainability-ppwr-eudr-at-erasmustalent-4507363023) | ErasmusTalent | Warmond, South Holland, Netherlands | Part-time | Dec 30 |
+| [Summer 2027 Internship - Legal Intern](https://www.linkedin.com/jobs/view/summer-2027-internship-legal-intern-at-fanatics-4500042568) | Fanatics | New York, United States | Internship | Dec 30 |
+| [Legal Intern](https://www.linkedin.com/jobs/view/legal-intern-at-federal-home-loan-bank-of-indianapolis-fhlbi-4481811660) | Federal Home Loan Bank of Indianapolis (FHLBI) | Indianapolis, Indiana, United States | Full-time | Dec 30 |
+| [Policy &amp; Innovation Intern](https://www.linkedin.com/jobs/view/policy-innovation-intern-at-harris-county-4507073229) | Harris County | Houston, Texas, United States | Internship | Dec 30 |
+| [Internship Legal](https://www.linkedin.com/jobs/view/internship-legal-at-mediamarkt-benelux-4491162245) | MediaMarkt Benelux | Rotterdam, South Holland, Netherlands | Volunteer | Dec 30 |
+| [Legal Intern](https://www.linkedin.com/jobs/view/legal-intern-at-troon-4496488792) | Troon | Scottsdale, Arizona, United States | Full-time | Dec 30 |
+| [Legal Working Student (gn)](https://www.linkedin.com/jobs/view/legal-working-student-gn-at-wandelbots-4482860301) | Wandelbots | Dresden, Saxony, Germany | Internship | Dec 30 |
+| [Legal Intern](https://www.linkedin.com/jobs/view/legal-intern-at-borgwarner-4490947819) | BorgWarner | Auburn Hills, Michigan, United States | Full-time | Dec 29 |
+| [Legal &amp; Compliance Intern – Legal Operations (Summer 2027)](https://www.linkedin.com/jobs/view/legal-compliance-intern-%E2%80%93-legal-operations-summer-2027-at-elanco-4502578239) | Elanco | Indianapolis, Indiana, United States | Full-time | Dec 29 |
+| [Legal &amp; Compliance Intern](https://www.linkedin.com/jobs/view/legal-compliance-intern-at-modexus-solutions-4506698237) | Modexus Solutions | Pocenia, Friuli-Venezia Giulia, Italy | Internship | Dec 28 |
+| [Policy Intern](https://www.linkedin.com/jobs/view/policy-intern-at-coinbase-4473929789) | Coinbase | New York, United States | Full-time | Dec 27 |
+| [Legal (Compliance &amp; Risk Management) Intern](https://www.linkedin.com/jobs/view/legal-compliance-risk-management-intern-at-american-industrial-transport-aitx-4496102228)<br><sub>$23/hr</sub> | American Industrial Transport - AITX | St Charles, Missouri, United States | Internship | Dec 26 |
+| [Legal Internship](https://www.linkedin.com/jobs/view/legal-internship-at-axa-4464356538) | AXA | Madrid, Community of Madrid, Spain | Full-time | Dec 26 |
+| [Law Clerk Internship](https://www.linkedin.com/jobs/view/law-clerk-internship-at-colorado-judicial-branch-4473563331) | Colorado Judicial Branch | Centennial, Colorado, United States <sub>+1 more</sub> | Volunteer | Dec 26 |
+| [Working Student Legal Project Management](https://www.linkedin.com/jobs/view/working-student-legal-project-management-at-publicis-sapient-4488504647) | Publicis Sapient | Munich, Bavaria, Germany | Temporary | Dec 26 |
+| [Legal Intern](https://www.linkedin.com/jobs/view/legal-intern-at-verda-4498235679) | Verda | Helsinki, Uusimaa, Finland | Internship | Dec 26 |
+| [Legal Intern](https://www.linkedin.com/jobs/view/legal-intern-at-totalenergies-4481525578) | TotalEnergies | Singapore | Volunteer | Dec 25 |
+| [Legal Intern](https://www.linkedin.com/jobs/view/legal-intern-at-alo-4481500304) | ALO | Los Angeles, California, United States | Full-time | Dec 24 |
+| [2027 Summer Internship - Law Clerk Intern](https://www.linkedin.com/jobs/view/2027-summer-internship-law-clerk-intern-at-asics-america-corporation-4506104778) | ASICS America Corporation | United States | Part-time | Dec 24 |
+| [Legal Internship](https://www.linkedin.com/jobs/view/legal-internship-at-entry-level-jobs-in-kenya-campusbiz-co-ke-4504945889) | Entry-level Jobs in Kenya - campusbiz.co.ke | Nairobi, Nairobi County, Kenya | Internship | Dec 24 |
+| [Legal Compliance Intern](https://www.linkedin.com/jobs/view/legal-compliance-intern-at-guardant-health-4504974801) | Guardant Health | Palo Alto, California, United States | Full-time | Dec 24 |
+| [Legal Intern](https://www.linkedin.com/jobs/view/legal-intern-at-loodos-4505954469) | Loodos | Istanbul, Turkey | Internship | Dec 24 |
+| [Law Student Intern](https://www.linkedin.com/jobs/view/law-student-intern-at-los-angeles-county-department-of-human-resources-4504918616) | Los Angeles County Department of Human Resources | Los Angeles, California, United States | Internship | Dec 24 |
+| [Legal Intern](https://www.linkedin.com/jobs/view/legal-intern-at-new-york-state-division-of-housing-and-community-renewal-4504932876) | New York State Division of Housing and Community Renewal | New York, United States | Part-time | Dec 24 |
+| [Legal Intern](https://www.linkedin.com/jobs/view/legal-intern-at-omterra-4497138225) | Omterra | Rijswijk, South Holland, Netherlands | Full-time | Dec 24 |

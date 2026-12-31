@@ -1,0 +1,34 @@
+# Software Engineering
+
+Open internships in this category: 26. Newest first. Updated December 31, 2026.
+
+[Back to the full list](../README.md)
+
+| Role | Company | Location | Type | Posted |
+| --- | --- | --- | --- | --- |
+| [Full Stack Software Engineering Intern](https://www.linkedin.com/jobs/view/full-stack-software-engineering-intern-at-amperesand-4499071563) | Amperesand | Singapore | Volunteer | Dec 30 |
+| [Working Student - Software Quality Assurance](https://www.linkedin.com/jobs/view/working-student-software-quality-assurance-at-brainlab-4502790646) | Brainlab | Munich, Bavaria, Germany | Full-time | Dec 30 |
+| [IT Co-op - Spring ‘27](https://www.linkedin.com/jobs/view/it-co-op-spring-%E2%80%9827-at-peak-nano-4497346063)<br><sub>$21-$25/hr</sub> | Peak Nano | Cleveland, United States | Full-time | Dec 30 |
+| [Full Stack Software Engineer Intern - Summer 2027 Internship](https://www.linkedin.com/jobs/view/full-stack-software-engineer-intern-summer-2027-internship-at-codal-4506876396) | Codal | Chicago, Illinois, United States | Volunteer | Dec 29 |
+| [Internship - Mobile Software Developer (M/F)](https://www.linkedin.com/jobs/view/internship-mobile-software-developer-m-f-at-idemia-public-security-4499278734) | IDEMIA Public Security | Casablanca, Casablanca-Settat, Morocco | Volunteer | Dec 29 |
+| [\[2027 Internship\] Full Stack Software Engineer Intern](https://www.linkedin.com/jobs/view/2027-internship-full-stack-software-engineer-intern-at-mediatek-4456229641) | MediaTek | Singapore | Full-time | Dec 29 |
+| [Full Stack Software Engineer Intern](https://www.linkedin.com/jobs/view/full-stack-software-engineer-intern-at-paypal-4491292346) | PayPal | Singapore | Full-time | Dec 29 |
+| [June 2027 Co-Op - Software Engineer Intern](https://www.linkedin.com/jobs/view/june-2027-co-op-software-engineer-intern-at-shield-4490791950)<br><sub>$35-$95/hr</sub> | Shield | Dallas, Texas, United States | Volunteer | Dec 28 |
+| [Simulation Platform Developer Co-op](https://www.linkedin.com/jobs/view/simulation-platform-developer-co-op-at-hammond-power-solutions-4496132409) | Hammond Power Solutions | Guelph, Ontario, Canada | Full-time | Dec 27 |
+| [IT/OT CyberSecurity Intern](https://www.linkedin.com/jobs/view/it-ot-cybersecurity-intern-at-oceaneering-4474355810) | Oceaneering | Houston, Texas, United States | Full-time | Dec 27 |
+| [IT Co-Op/Intern - Filer](https://www.linkedin.com/jobs/view/it-co-op-intern-filer-at-packaging-corporation-of-america-4456773124) | Packaging Corporation of America | Manistee, Michigan, United States | Full-time | Dec 27 |
+| [Frontend Software Engineer Intern](https://www.linkedin.com/jobs/view/frontend-software-engineer-intern-at-skydio-4482797779) | Skydio | San Mateo, California, United States | Internship | Dec 27 |
+| [Working Student Software Engineering Frontend (all genders)](https://jobs.ashbyhq.com/avelios-medical/552a1679-3f51-4e4a-ba87-0b59be996dfc/application?utm_source=7Z3RonWbQp) | Avelios Medical | Munich, Bavaria, Germany | Full-time | Dec 26 |
+| [Working Student Product Management — Full-Stack Developer (m/f/d) Milwaukee®](https://www.linkedin.com/jobs/view/working-student-product-management-%E2%80%94-full-stack-developer-m-f-d-milwaukee%C2%AE-at-milwaukee-tool-emea-4498153682) | Milwaukee Tool EMEA | Winnenden, Baden-Württemberg, Germany | Part-time | Dec 26 |
+| [IT Support Intern (Co-Op)](https://www.linkedin.com/jobs/view/it-support-intern-co-op-at-precision-castparts-4498236200) | Precision Castparts | Los Angeles, California, United States | Internship | Dec 26 |
+| [Spring 2027 Software Engineering Internship/Co-op](https://www.linkedin.com/jobs/view/spring-2027-software-engineering-internship-co-op-at-spacex-4497692289) | SpaceX | Any-Martin-Rieux, Hauts-de-France, France | Full-time | Dec 26 |
+| [Summer 2027 Software Engineering Internship/Co-op](https://www.linkedin.com/jobs/view/summer-2027-software-engineering-internship-co-op-at-spacex-4497698169) | SpaceX | Any-Martin-Rieux, Hauts-de-France, France | Full-time | Dec 26 |
+| [Full Stack Developer Intern](https://www.linkedin.com/jobs/view/full-stack-developer-intern-at-stackular-4489554891) | Stackular | Hyderabad, Telangana, India | Internship | Dec 26 |
+| [Software Engineer Co-Op](https://www.linkedin.com/jobs/view/software-engineer-co-op-at-thomson-reuters-4464804440) | Thomson Reuters | Rochester, New York, United States | Full-time | Dec 26 |
+| [Software Engineering Co-Op](https://www.linkedin.com/jobs/view/software-engineering-co-op-at-johnson-controls-4488285349) | Johnson Controls | Burlington, Massachusetts, United States | Full-time | Dec 25 |
+| [Working Student Software Engineering Backend (all genders)](https://jobs.ashbyhq.com/avelios-medical/e431caf8-df9e-486f-927d-d5bccef77f75/application?utm_source=7Z3RonWbQp) | Avelios Medical | Munich, Bavaria, Germany | Full-time | Dec 24 |
+| [Co-op or Intern, Cybersecurity - May 2027](https://www.linkedin.com/jobs/view/co-op-or-intern-cybersecurity-may-2027-at-bdo-canada-4505980262) | BDO Canada | Toronto, Ontario, Canada | Full-time | Dec 24 |
+| [Co-op or Intern, Technical Consulting (Data Engineering, DevOps Engineering, Full Stack Development) - May 2027](https://www.linkedin.com/jobs/view/co-op-or-intern-technical-consulting-data-engineering-devops-engineering-full-stack-development-may-2027-at-bdo-canada-4505978260) | BDO Canada | Calgary, Alberta, Canada <sub>+5 more</sub> | Full-time | Dec 24 |
+| [Software Developer, Co-op](https://www.linkedin.com/jobs/view/software-developer-co-op-at-clio-4475486079) | Clio | Vancouver, British Columbia, Canada <sub>+2 more</sub> | Full-time | Dec 24 |
+| [Co-op Full Stack Engineer](https://www.linkedin.com/jobs/view/co-op-full-stack-engineer-at-ejadah-management-consultancy-4506160040) | Ejadah Management Consultancy | Riyadh, Saudi Arabia | Internship | Dec 24 |
+| [Co-op Student, Cybersecurity &amp; Digital Enablement](https://www.linkedin.com/jobs/view/co-op-student-cybersecurity-digital-enablement-at-ontario-energy-board-4499014127) | Ontario Energy Board | Toronto, Ontario, Canada | Full-time | Dec 24 |

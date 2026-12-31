@@ -1,0 +1,34 @@
+# Research and Science
+
+Open internships in this category: 26. Newest first. Updated December 31, 2026.
+
+[Back to the full list](../README.md)
+
+| Role | Company | Location | Type | Posted |
+| --- | --- | --- | --- | --- |
+| [Computational Chemistry/Biophysics Internship](https://www.linkedin.com/jobs/view/computational-chemistry-biophysics-internship-at-boehringer-ingelheim-4490136251) | Boehringer Ingelheim | Ridgefield, Connecticut, United States | Full-time | Dec 30 |
+| [Research &amp; Development Engineering Co-Op - Spring 2027](https://www.linkedin.com/jobs/view/research-development-engineering-co-op-spring-2027-at-emerson-4466407595) | Emerson | Pittsburgh, Pennsylvania, United States | Full-time | Dec 30 |
+| [Analytical Chemistry Intern for Food Research](https://www.linkedin.com/jobs/view/analytical-chemistry-intern-for-food-research-at-nestl%C3%A9-4507334015) | Nestlé | Lausanne, Vaud, Switzerland | Internship | Dec 30 |
+| [Research Scientist Intern (Quantum Chemistry, Seed-AI for Science) - 2027 Start (PhD)](https://www.linkedin.com/jobs/view/research-scientist-intern-quantum-chemistry-seed-ai-for-science-2027-start-phd-at-bytedance-4475056523) | ByteDance | San Jose, California, United States | Internship | Dec 29 |
+| [Laboratory Technician Co-Op/Internship](https://www.linkedin.com/jobs/view/laboratory-technician-co-op-internship-at-socotec-us-4506885261) | SOCOTEC US | Hamptonburgh, New York, United States | Full-time | Dec 29 |
+| [Research &amp; Development Co-Op (Fall 2027)](https://www.linkedin.com/jobs/view/research-development-co-op-fall-2027-at-hendrickson-4474522568) | Hendrickson | Canton, Ohio, United States | Full-time | Dec 28 |
+| [Research &amp; Development Co-Op (Fall 2027)](https://www.linkedin.com/jobs/view/research-development-co-op-fall-2027-at-ssab-4466000960) | SSAB | Montpelier, Iowa, United States | Full-time | Dec 28 |
+| [Local College Co-op: Research &amp; Development](https://www.linkedin.com/jobs/view/local-college-co-op-research-development-at-dow-4496145453) | Dow | Freeport, Texas, United States | Part-time | Dec 27 |
+| [Clinical Research Intern](https://www.linkedin.com/jobs/view/clinical-research-intern-at-intuitive-4490784029)<br><sub>$35-$60/hr</sub> | Intuitive | Sunnyvale, California, United States | Contract | Dec 27 |
+| [Research &amp; Development Co-Op (Spring 2027)](https://www.linkedin.com/jobs/view/research-development-co-op-spring-2027-at-ssab-4465848628) | SSAB | Montpelier, Iowa, United States | Full-time | Dec 27 |
+| [2027 Intern - Research Scientist](https://www.linkedin.com/jobs/view/2027-intern-research-scientist-at-adobe-4489572265) | Adobe | London, England, United Kingdom | Volunteer | Dec 26 |
+| [Intern, Research Scientist, AI](https://www.linkedin.com/jobs/view/intern-research-scientist-ai-at-arm-4489298069) | Arm | Seattle, Washington, United States | Full-time | Dec 26 |
+| [Applied Research Intern, Proactive Intelligence &amp; Customer World Models (PhD / Graduate Co-op)](https://www.linkedin.com/jobs/view/applied-research-intern-proactive-intelligence-customer-world-models-phd-graduate-co-op-at-block-4426560529) | Block | San Francisco, California, United States | Volunteer | Dec 26 |
+| [Research Scientist Intern, Agents (PhD)](https://www.linkedin.com/jobs/view/research-scientist-intern-agents-phd-at-meta-4480654005) | Meta | Menlo Park, California, United States | Full-time | Dec 26 |
+| [R&amp;D Co-Op Engineer or Scientist](https://www.linkedin.com/jobs/view/r-d-co-op-engineer-or-scientist-at-crane-currency-4497686476) | Crane Currency | Alpharetta, Georgia, United States | Internship | Dec 25 |
+| [Research Scientist Intern, AI Alignment](https://www.linkedin.com/jobs/view/research-scientist-intern-ai-alignment-at-meta-4480632962) | Meta | New York, United States <sub>+4 more</sub> | Full-time | Dec 25 |
+| [Research Scientist Intern - 2027](https://www.linkedin.com/jobs/view/research-scientist-intern-2027-at-nvidia-4497116570) | NVIDIA | Zürich, Switzerland | Full-time | Dec 25 |
+| [Medical Laboratory Scientist Intern - Laboratory - PT - Variable](https://www.linkedin.com/jobs/view/medical-laboratory-scientist-intern-laboratory-pt-variable-at-stormont-vail-health-4425764142) | Stormont Vail Health | Topeka, Kansas, United States | Part-time | Dec 25 |
+| [Chemistry Intern](https://www.linkedin.com/jobs/view/chemistry-intern-at-10x-genomics-4505994438)<br><sub>$40-$60/hr</sub> | 10x Genomics | Pleasanton, California, United States | Internship | Dec 24 |
+| [Intern, Clinical Bioinformatics Scientist](https://www.linkedin.com/jobs/view/intern-clinical-bioinformatics-scientist-at-10x-genomics-4506106120)<br><sub>$54-$66/hr</sub> | 10x Genomics | Pleasanton, California, United States | Internship | Dec 24 |
+| [Working Student (m/f/d) – Mechanical Testing Laboratory](https://www.linkedin.com/jobs/view/working-student-m-f-d-%E2%80%93-mechanical-testing-laboratory-at-abb-4503724600) | ABB | Ratingen, North Rhine-Westphalia, Germany | Part-time | Dec 24 |
+| [Research Scientist Intern](https://www.linkedin.com/jobs/view/research-scientist-intern-at-abridge-4506138038) | Abridge | New York, United States | Volunteer | Dec 24 |
+| [Intern Clinical Pharmacy – research into](https://www.linkedin.com/jobs/view/intern-clinical-pharmacy-%E2%80%93-research-into-at-erasmus-mc-klinische-chemie-4505992692) | Erasmus MC-Klinische Chemie | Rotterdam, South Holland, Netherlands | Full-time | Dec 24 |
+| [Summer Research Intern - Analytical Chemistry (Mass Spectrometry)](https://www.linkedin.com/jobs/view/summer-research-intern-analytical-chemistry-mass-spectrometry-at-genentech-4505970298) | Genentech | South San Francisco, California, United States | Full-time | Dec 24 |
+| [Research Intern - Surgery - Clinical](https://www.linkedin.com/jobs/view/research-intern-surgery-clinical-at-ut-md-anderson-4505972067) | UT MD Anderson | Houston, Texas, United States | Volunteer | Dec 24 |
+| [Spring Co-op Undergrad — Engineering, Operations &amp; Chemistry](https://www.linkedin.com/jobs/view/spring-co-op-undergrad-%E2%80%94-engineering-operations-chemistry-at-vistra-corp-4487804843) | Vistra Corp. | Oak Harbor, Ohio, United States | Part-time | Dec 24 |

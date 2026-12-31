@@ -1,0 +1,42 @@
+# Marketing and Communications
+
+Open internships in this category: 34. Newest first. Updated December 31, 2026.
+
+[Back to the full list](../README.md)
+
+| Role | Company | Location | Type | Posted |
+| --- | --- | --- | --- | --- |
+| [Social Media &amp; Athlete Brand Relations Intern](https://www.linkedin.com/jobs/view/social-media-athlete-brand-relations-intern-at-electro-4507340111) | Electro | Atlanta, Georgia, United States | Internship | Dec 30 |
+| [Content and Social Media Marketing Internship in Ahmedabad](https://www.linkedin.com/jobs/view/content-and-social-media-marketing-internship-in-ahmedabad-at-sedani-digital-ptenote-com-placemeright-com-4507326256) | Sedani Digital ( Ptenote.com PlaceMeRight.com ) | Ahmedabad, Gujarat, India | Internship | Dec 30 |
+| [Public Relations and Content Summer 2027 Internship](https://www.linkedin.com/jobs/view/public-relations-and-content-summer-2027-internship-at-shurtape-technologies-llc-4499480064) | Shurtape Technologies, LLC | Avon, Ohio, United States | Volunteer | Dec 30 |
+| [Social Media Content Creator Intern](https://www.linkedin.com/jobs/view/social-media-content-creator-intern-at-chili-4506835837) | Chili | São Paulo, Brazil | Part-time | Dec 29 |
+| [Social Media &amp; Communications Intern](https://www.linkedin.com/jobs/view/social-media-communications-intern-at-city-of-orlando-careers-4505489985) | City of Orlando Careers | Orlando, Florida, United States | Part-time | Dec 29 |
+| [Marketing &amp; Communications College Co-Op](https://www.linkedin.com/jobs/view/marketing-communications-college-co-op-at-dauch-4496868270) | Dauch | Detroit, Michigan, United States | Full-time | Dec 29 |
+| [Social Media Internship](https://www.linkedin.com/jobs/view/social-media-internship-at-the-british-college-of-gav%C3%A0-4429797040) | The British College of Gavà | Barcelona, Catalonia, Spain | Full-time | Dec 29 |
+| [Public Relations Intern](https://www.linkedin.com/jobs/view/public-relations-intern-at-redhill-4504427374) | Redhill | Singapore | Internship | Dec 28 |
+| [Public Relations Internship, Singapore](https://www.linkedin.com/jobs/view/public-relations-internship-singapore-at-the-hoffman-agency-4456485840) | The Hoffman Agency | Singapore | Internship | Dec 28 |
+| [Social Media Marketing Internship](https://www.linkedin.com/jobs/view/social-media-marketing-internship-at-the-untitled-magazine-4500417183) | The Untitled Magazine | New York City, New York, United States | Internship | Dec 28 |
+| [Social Media Marketing Internship in Jaipur](https://www.linkedin.com/jobs/view/social-media-marketing-internship-in-jaipur-at-emiac-technologies-4506614750) | EMIAC Technologies | Jaipur, Rajasthan, India | Internship | Dec 27 |
+| [Corporate Communications Co-Op](https://www.linkedin.com/jobs/view/corporate-communications-co-op-at-hill-s-pet-nutrition-4472323019) | Hill's Pet Nutrition | Overland Park, Kansas, United States | Full-time | Dec 27 |
+| [Foundation Communications Social Media Intern](https://www.linkedin.com/jobs/view/foundation-communications-social-media-intern-at-rutgers-university-foundation-4472350203) | Rutgers University Foundation | New Brunswick, New Jersey, United States | Part-time | Dec 27 |
+| [Co-op Brand Marketing Coordinator](https://www.linkedin.com/jobs/view/co-op-brand-marketing-coordinator-at-techtronic-industries-canada-inc-tti-canada-4434588027) | Techtronic Industries Canada Inc. - TTI Canada | Toronto, Ontario, Canada | Full-time | Dec 27 |
+| [Social Media Marketing Internship in Jaipur](https://www.linkedin.com/jobs/view/social-media-marketing-internship-in-jaipur-at-viralchilly-create-grow-learn-4506622544) | ViralChilly: Create \| Grow \| Learn | Jaipur, Rajasthan, India | Internship | Dec 27 |
+| [Social Media Marketing Intern](https://www.linkedin.com/jobs/view/social-media-marketing-intern-at-4-pillars-learning-4505277265) | 4 Pillars Learning | Subang Jaya, Selangor, Malaysia | Full-time | Dec 26 |
+| [Working Student Marketing &amp; Communications / Werkstudent:in Marketing &amp; Communications (no internship)](https://www.linkedin.com/jobs/view/working-student-marketing-communications-werkstudent-in-marketing-communications-no-internship-at-asml-4498515574) | ASML | Berlin, Germany | Part-time | Dec 26 |
+| [Internship/Co-op, Marketing](https://www.linkedin.com/jobs/view/internship-co-op-marketing-at-mcgough-4473027263) | McGough | Roseville, Minnesota, United States | Full-time | Dec 26 |
+| [Working Student Content Creator](https://www.linkedin.com/jobs/view/working-student-content-creator-at-picnic-technologies-4490000022) | Picnic Technologies | Amsterdam, North Holland, Netherlands | Full-time | Dec 26 |
+| [Social Media Content Intern](https://www.linkedin.com/jobs/view/social-media-content-intern-at-youtrip-4490069915) | YouTrip | Singapore | Temporary | Dec 26 |
+| [Public Relations Intern](https://www.linkedin.com/jobs/view/public-relations-intern-at-en-serio-b-corp-4506180753) | En Serio \| B Corp | Amsterdam, North Holland, Netherlands | Full-time | Dec 25 |
+| [Digital Marketing Intern – Content &amp; Social Media](https://www.linkedin.com/jobs/view/digital-marketing-intern-%E2%80%93-content-social-media-at-fawrit-technologies-4505246555) | Fawrit Technologies | Kochi, Kerala, India | Internship | Dec 25 |
+| [Marketing Co-op](https://www.linkedin.com/jobs/view/marketing-co-op-at-midmark-corporation-4488644407) | Midmark Corporation | Versailles, Ohio, United States | Full-time | Dec 25 |
+| [Brand &amp; Social Media Intern](https://www.linkedin.com/jobs/view/brand-social-media-intern-at-moomoo-my-4495776619) | Moomoo MY | Kuala Lumpur, Malaysia | Full-time | Dec 25 |
+| [Musanadah - Marketing Intern (Co-op Program)](https://www.linkedin.com/jobs/view/musanadah-marketing-intern-co-op-program-at-alturki-holding-4504970950) | Alturki Holding | Riyadh, Saudi Arabia | Internship | Dec 24 |
+| [Social Media Intern, Communications](https://www.linkedin.com/jobs/view/social-media-intern-communications-at-ascension-4506812998) | Ascension | Exton, Pennsylvania, United States | Internship | Dec 24 |
+| [Working Student - Brand Communications](https://www.linkedin.com/jobs/view/working-student-brand-communications-at-clo-virtual-fashion-4395968756) | CLO Virtual Fashion | Munich, Bavaria, Germany | Internship | Dec 24 |
+| [Content and Social Media Marketing Internship in Noida](https://www.linkedin.com/jobs/view/content-and-social-media-marketing-internship-in-noida-at-gigde-global-4506109541) | Gigde Global | Noida, Uttar Pradesh, India | Internship | Dec 24 |
+| [Internship/Co-op, Communications](https://www.linkedin.com/jobs/view/internship-co-op-communications-at-mcgough-4473016611) | McGough | Roseville, Minnesota, United States | Full-time | Dec 24 |
+| [Social Media &amp; Content Intern](https://www.linkedin.com/jobs/view/social-media-content-intern-at-skillovilla-4505936928) | SkilloVilla | Bengaluru, India | Internship | Dec 24 |
+| [Marketing Communications Internship](https://www.linkedin.com/jobs/view/marketing-communications-internship-at-socomec-group-4495139687) | Socomec Group | Singapore | Full-time | Dec 24 |
+| [Communications Intern (Social media)](https://www.linkedin.com/jobs/view/communications-intern-social-media-at-toprankers-4504954388) | Toprankers | Bhopal, Madhya Pradesh, India | Full-time | Dec 24 |
+| [Social Media And Content Intern](https://www.linkedin.com/jobs/view/social-media-and-content-intern-at-transforming-lives-4504952610) | Transforming Lives | Singapore | Internship | Dec 24 |
+| [Social Media Marketing Internship in Mumbai](https://www.linkedin.com/jobs/view/social-media-marketing-internship-in-mumbai-at-traya-4506107693) | Traya | Mumbai, India | Internship | Dec 24 |

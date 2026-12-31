@@ -1,0 +1,108 @@
+# Topic definition for Daily Internships.
+#
+# This file is the only thing that differs between the sister projects, so a
+# fork can become a list for another kind of job by editing it.
+# Check it with:  python -m jobboard validate
+# Field names and operators: https://platform.metix.ai/docs/api/jobs
+
+[topic]
+name = "Daily Internships"
+repo = "Digidai/daily-internships"
+noun = "internships"
+tagline = "A list of internships and co-op roles from around the world, refreshed every day."
+readme_rows_per_category = 8
+
+[window]
+# Postings from the last N days are searched on every run.
+lookback_days = 2
+# Internships stay open for a while, so roles are kept for three weeks.
+retention_days = 21
+
+[budget]
+# One API Credit buys 25 ids from a search or 5 records from a detail call.
+page_size = 25
+max_pages = 2
+details_per_category = 10
+target_per_category = 7
+max_details_per_run = 110
+
+[quality]
+# At most this many roles per company in one run, and in the list overall.
+company_cap_per_run = 2
+company_cap_total = 6
+# A company that fills this many results in one run is left out of searches
+# for throttle_days, so one bulk poster cannot crowd out everyone else.
+throttle_threshold = 5
+throttle_days = 3
+# The title itself has to say the role is an internship.
+title_require = '(?i)\binterns?\b|\binternships?\b|\bco-?op\b|working student|\bwerkstudent|\bpraktik|\bstagiaire\b'
+title_reject = '(?i)\bunpaid\b|\bvolunteer\b|co-?op(erative)? (bank|housing|credit)|\bintern(ship)? (coordinator|program manager|supervisor)\b'
+exclude_companies = []
+
+# Conditions every category search shares: the title names an internship.
+[[base]]
+any = [
+  { field = "title", match = "intern" },
+  { field = "title", match = "internship" },
+  { field = "title", match = "co-op" },
+  { field = "title", match = "working student" },
+]
+
+# Categories are searched in this order and a role lands in the first one that
+# finds it, so narrower categories come first.
+
+[[category]]
+name = "Data and AI"
+slug = "data-ai"
+title_any = ["data", "machine learning", "AI", "analytics", "artificial intelligence"]
+
+[[category]]
+name = "Software Engineering"
+slug = "software-engineering"
+title_any = ["software", "developer", "frontend", "backend", "full stack", "web", "mobile", "devops", "cybersecurity", "IT"]
+
+[[category]]
+name = "Hardware and Engineering"
+slug = "hardware-engineering"
+title_any = ["mechanical", "electrical", "hardware", "civil", "manufacturing", "aerospace", "chemical", "engineer", "engineering"]
+
+[[category]]
+name = "Product and Design"
+slug = "product-design"
+title_any = ["product", "design", "designer", "UX"]
+
+[[category]]
+name = "Marketing and Communications"
+slug = "marketing-communications"
+title_any = ["marketing", "social media", "content", "communications", "brand", "public relations"]
+
+[[category]]
+name = "Finance and Accounting"
+slug = "finance-accounting"
+title_any = ["finance", "accounting", "investment", "audit", "tax", "banking", "financial"]
+
+[[category]]
+name = "Business, Sales and Operations"
+slug = "business-operations"
+title_any = ["business", "sales", "operations", "strategy", "consulting", "supply chain", "project"]
+
+[[category]]
+name = "People and HR"
+slug = "people-hr"
+title_any = ["human resources", "HR", "recruiting", "talent", "people"]
+
+[[category]]
+name = "Research and Science"
+slug = "research-science"
+title_any = ["research", "scientist", "laboratory", "biology", "chemistry", "clinical"]
+
+[[category]]
+name = "Legal and Policy"
+slug = "legal-policy"
+title_any = ["legal", "law", "policy", "compliance"]
+
+# No title_any: this search uses the base conditions alone and picks up
+# internships the categories above did not claim.
+[[category]]
+name = "More Internships"
+slug = "more-internships"

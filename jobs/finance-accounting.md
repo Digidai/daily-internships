@@ -1,11 +1,21 @@
 # Finance and Accounting
 
-Open internships in this category: 35. Newest first. Updated December 31, 2026.
+Open internships in this category: 45. Newest first. Updated January 1, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Tax Analyst, Global Investment &amp; Innovation Incentives (Gi3) - Co-op/Intern 2027 - Vancouver](https://www.linkedin.com/jobs/view/tax-analyst-global-investment-innovation-incentives-gi3-co-op-intern-2027-vancouver-at-deloitte-4498717316) | Deloitte | Vancouver, British Columbia, Canada | Full-time | Dec 31 |
+| [Finance &amp; Accounting Intern](https://www.linkedin.com/jobs/view/finance-accounting-intern-at-echostar-corporation-4506553360) | EchoStar Corporation | Englewood, Colorado, United States | Internship | Dec 31 |
+| [Finance/Accounting Intern](https://www.linkedin.com/jobs/view/finance-accounting-intern-at-freudenberg-performance-materials-4505448499) | Freudenberg Performance Materials | Durham, North Carolina, United States | Full-time | Dec 31 |
+| [Intern, Finance &amp; Accounting](https://www.linkedin.com/jobs/view/intern-finance-accounting-at-hillphoenix-4482268864) | Hillphoenix | Conyers, Georgia, United States | Volunteer | Dec 31 |
+| [Tax &amp; Accounting Intern](https://www.linkedin.com/jobs/view/tax-accounting-intern-at-kruckeberg-company-llc-4506573587) | Kruckeberg &amp; Company, LLC | Amarillo, Texas, United States | Full-time | Dec 31 |
+| [Co-op Student, Finance](https://www.linkedin.com/jobs/view/co-op-student-finance-at-ontario-energy-board-4499626063) | Ontario Energy Board | Toronto, Ontario, Canada | Full-time | Dec 31 |
+| [Finance &amp; Accounting Manager Internship](https://www.linkedin.com/jobs/view/finance-accounting-manager-internship-at-procter-gamble-4458154773) | Procter &amp; Gamble | Cincinnati, Ohio, United States | Full-time | Dec 31 |
+| [Finance Accounting Intern](https://www.linkedin.com/jobs/view/finance-accounting-intern-at-afed-holdings-4506501793) | AFED Holdings | Cyberjaya, Selangor, Malaysia | Internship | Dec 30 |
+| [Finance Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://www.linkedin.com/jobs/view/finance-analyst-summer-2027-co-op-internship-4-months-at-bmo-4507058941) | BMO | Toronto, Ontario, Canada | Full-time | Dec 30 |
+| [Accounting &amp; Finance Intern](https://www.linkedin.com/jobs/view/accounting-finance-intern-at-omterra-4499309608) | Omterra | Ho Chi Minh City, Vietnam | Full-time | Dec 30 |
 | [Tax &amp; Financial Reporting Intern](https://www.linkedin.com/jobs/view/tax-financial-reporting-intern-at-abb-4498554539) | ABB | Kraków, Małopolskie, Poland <sub>+1 more</sub> | Part-time | Dec 30 |
 | [Co-op or Intern, Financial Reporting &amp; Insights - Kitchener-Waterloo Offices - September 2027](https://www.linkedin.com/jobs/view/co-op-or-intern-financial-reporting-insights-kitchener-waterloo-offices-september-2027-at-bdo-canada-4507534213) | BDO Canada | Brantford, Ontario, Canada | Full-time | Dec 30 |
 | [Financial Governance and Controls Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://www.linkedin.com/jobs/view/financial-governance-and-controls-analyst-summer-2027-co-op-internship-4-months-at-bmo-4507077068) | BMO | Toronto, Ontario, Canada | Full-time | Dec 30 |

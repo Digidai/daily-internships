@@ -1,11 +1,21 @@
 # Marketing and Communications
 
-Open internships in this category: 44. Newest first. Updated December 31, 2026.
+Open internships in this category: 54. Newest first. Updated January 1, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Marketing Working Student Germany](https://www.linkedin.com/jobs/view/marketing-working-student-germany-at-allego-4497472010) | Allego | Berlin, Germany | Part-time | Dec 31 |
+| [Public Relations Intern](https://www.linkedin.com/jobs/view/public-relations-intern-at-atlantic-health-4506577804)<br><sub>$18.50-$28.88/hr</sub> | Atlantic Health | Morristown, New Jersey, United States | Volunteer | Dec 31 |
+| [Working Student (f/m/d) Marketing and Communications](https://www.linkedin.com/jobs/view/working-student-f-m-d-marketing-and-communications-at-nxp-semiconductors-4491195003) | NXP Semiconductors | Hamburg, Germany | Part-time | Dec 31 |
+| [Social Media Marketing Intern](https://www.linkedin.com/jobs/view/social-media-marketing-intern-at-pim-brands-4500489764) | PIM Brands | Park Ridge, New Jersey, United States | Volunteer | Dec 31 |
+| [Social Media Content Intern](https://www.linkedin.com/jobs/view/social-media-content-intern-at-recruitbots-ai-4506523967) | RecruitBots AI | India | Internship | Dec 31 |
+| [Social Media &amp; Community Marketing Intern](https://www.linkedin.com/jobs/view/social-media-community-marketing-intern-at-acadium-4497195970) | Acadium | Brazil | Internship | Dec 30 |
+| [Social Media Marketing Internship in Pune](https://www.linkedin.com/jobs/view/social-media-marketing-internship-in-pune-at-farmdidi-4507320416) | FarmDidi | Pune, Maharashtra, India | Internship | Dec 30 |
+| [Social Media Marketing Intern](https://www.linkedin.com/jobs/view/social-media-marketing-intern-at-smart-clicks-4506537072) | Smart Clicks | Lucknow, Uttar Pradesh, India | Internship | Dec 30 |
+| [Social Media Marketing Intern](https://www.linkedin.com/jobs/view/social-media-marketing-intern-at-thecrackteam-4506535496) | TheCrackTeam | Mohali, India | Full-time | Dec 30 |
+| [Social Media Marketing Intern](https://www.linkedin.com/jobs/view/social-media-marketing-intern-at-thepeachers-4506522278) | ThePeachers | Jaipur, Rajasthan, India | Internship | Dec 30 |
 | [Social Media &amp; Athlete Brand Relations Intern](https://www.linkedin.com/jobs/view/social-media-athlete-brand-relations-intern-at-electro-4507340111) | Electro | Atlanta, Georgia, United States | Internship | Dec 30 |
 | [Shopping Editorial Content Intern / Working Student (all genders)](https://www.linkedin.com/jobs/view/shopping-editorial-content-intern-working-student-all-genders-at-highsnobiety-4500033669) | Highsnobiety | Berlin, Germany | Internship | Dec 30 |
 | [Brand marketing Internship](https://www.linkedin.com/jobs/view/brand-marketing-internship-at-mars-4489747740) | Mars | Veghel, North Brabant, Netherlands | Full-time | Dec 30 |

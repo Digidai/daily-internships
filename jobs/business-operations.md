@@ -1,11 +1,20 @@
 # Business, Sales and Operations
 
-Open internships in this category: 32. Newest first. Updated December 31, 2026.
+Open internships in this category: 41. Newest first. Updated January 1, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Supply Chain (Distribution) Internship](https://www.linkedin.com/jobs/view/supply-chain-distribution-internship-at-atlantic-health-4506575850)<br><sub>$18.50-$28.88/hr</sub> | Atlantic Health | Summit, New Jersey, United States | Volunteer | Dec 31 |
+| [Intern - Supply Chain](https://www.linkedin.com/jobs/view/intern-supply-chain-at-coherent-corp-4476162356) | Coherent Corp. | Singapore | Full-time | Dec 31 |
+| [Technology Strategy - Winter 2027 Co-op/Intern](https://www.linkedin.com/jobs/view/technology-strategy-winter-2027-co-op-intern-at-definity-financial-4492211274) | Definity Financial | Toronto, Ontario, Canada | Full-time | Dec 31 |
+| [Supply Chain Internship](https://www.linkedin.com/jobs/view/supply-chain-internship-at-luxasia-4491810182) | LUXASIA | Kuala Lumpur, Malaysia | Full-time | Dec 31 |
+| [Working Student Sales Partner](https://www.linkedin.com/jobs/view/working-student-sales-partner-at-rhives-technologies-4506575750) | Rhives Technologies | Karnataka, India | Contract | Dec 31 |
+| [Working Student - Sales](https://www.linkedin.com/jobs/view/working-student-sales-at-suntory-global-spirits-4500421965) | Suntory Global Spirits | Frankfurt, Hesse, Germany | Full-time | Dec 31 |
+| [Supply Chain Intern](https://www.linkedin.com/jobs/view/supply-chain-intern-at-cowboy-space-corporation-4507310919) | Cowboy Space Corporation | Kent, Washington, United States | Full-time | Dec 30 |
+| [Intern, Supply Chain &amp; Operations - Brecksville, OH](https://www.linkedin.com/jobs/view/intern-supply-chain-operations-brecksville-oh-at-curtiss-wright-corporation-4497455553) | Curtiss-Wright Corporation | Cleveland, United States | Full-time | Dec 30 |
+| [Intern, Supply Chain Management (Co-op)](https://www.linkedin.com/jobs/view/intern-supply-chain-management-co-op-at-heron-power-4496099958) | Heron Power | Scotts Valley, California, United States | Internship | Dec 30 |
 | [Construction Project Manager Intern or Co-op (2027)](https://www.linkedin.com/jobs/view/construction-project-manager-intern-or-co-op-2027-at-arco-a-family-of-construction-companies-4490690604) | ARCO a Family of Construction Companies | Raleigh, North Carolina, United States <sub>+3 more</sub> | Internship | Dec 30 |
 | [Supply Chain Intern](https://www.linkedin.com/jobs/view/supply-chain-intern-at-dycom-industries-inc-4507521010) | Dycom Industries, Inc | West Palm Beach, Florida, United States | Volunteer | Dec 30 |
 | [Supply Chain Intern](https://www.linkedin.com/jobs/view/supply-chain-intern-at-parker-hannifin-4475081044) | Parker Hannifin | Kearney, Nebraska, United States | Full-time | Dec 30 |

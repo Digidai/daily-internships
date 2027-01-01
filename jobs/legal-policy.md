@@ -1,11 +1,20 @@
 # Legal and Policy
 
-Open internships in this category: 38. Newest first. Updated December 31, 2026.
+Open internships in this category: 47. Newest first. Updated January 1, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Legal Intern](https://www.linkedin.com/jobs/view/legal-intern-at-fellowes-brands-4503221519) | Fellowes Brands | Itasca, Illinois, United States | Other | Dec 31 |
+| [Legal &amp; Compliance Intern (f/m/x)](https://www.linkedin.com/jobs/view/legal-compliance-intern-f-m-x-at-hellofresh-4471633281) | HelloFresh | Amsterdam, North Holland, Netherlands | Full-time | Dec 31 |
+| [Intern, Legal](https://www.linkedin.com/jobs/view/intern-legal-at-intuitive-machines-4500494087) | Intuitive Machines | Palo Alto, California, United States | Full-time | Dec 31 |
+| [Legal Intern](https://www.linkedin.com/jobs/view/legal-intern-at-minitab-4491795315) | Minitab | State College, Pennsylvania, United States | Internship | Dec 31 |
+| [Internship- Legal](https://www.linkedin.com/jobs/view/internship-legal-at-park-national-bank-4483271210) | Park National Bank | Newark, Ohio, United States | Part-time | Dec 31 |
+| [Legal &amp; Compliance Intern](https://www.linkedin.com/jobs/view/legal-compliance-intern-at-roche-4500663188) | Roche | Shanghai, China | Full-time | Dec 31 |
+| [Working Student (f/m/d) - SAP iXp Intern - Compliance Learning](https://www.linkedin.com/jobs/view/working-student-f-m-d-sap-ixp-intern-compliance-learning-at-sap-4499347135) | SAP | Walldorf, Baden-Württemberg, Germany | Part-time | Dec 31 |
+| [Legal Advisor Litigation Intern Legal Research Intern Legal Assistant Law Intern Junior Legal Associate](https://www.linkedin.com/jobs/view/legal-advisor-%0Alitigation-intern%0Alegal-research-intern%0Alegal-assistant%0Alaw-intern%0Ajunior-legal-associate-at-earners-comminity-4506531669) | Earners comminity | Motihari, Bihar, India | Full-time | Dec 30 |
+| [Intern - Legal](https://www.linkedin.com/jobs/view/intern-legal-at-gm-financial-4506549036) | GM Financial | Fort Worth, Texas, United States | Full-time | Dec 30 |
 | [Legal and Compliance Intern](https://www.linkedin.com/jobs/view/legal-and-compliance-intern-at-ab-inbev-4499892731) | AB InBev | Prague, Czechia | Volunteer | Dec 30 |
 | [Internship - US Legal &amp; Compliance](https://www.linkedin.com/jobs/view/internship-us-legal-compliance-at-asml-4499463799) | ASML | Chandler, Arizona, United States | Full-time | Dec 30 |
 | [Public Policy Intern](https://www.linkedin.com/jobs/view/public-policy-intern-at-cancer-nation-4507514240) | Cancer Nation | Myersville, Maryland, United States | Full-time | Dec 30 |

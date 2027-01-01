@@ -1,11 +1,21 @@
 # Product and Design
 
-Open internships in this category: 36. Newest first. Updated December 31, 2026.
+Open internships in this category: 46. Newest first. Updated January 1, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Design Engineer Co-op](https://www.linkedin.com/jobs/view/design-engineer-co-op-at-crane-chempharma-energy-4506563974) | Crane ChemPharma &amp; Energy | Spartanburg, South Carolina, United States | Full-time | Dec 31 |
+| [UX Design Intern](https://www.linkedin.com/jobs/view/ux-design-intern-at-imperative-care-4506569487) | Imperative Care | Campbell, California, United States | Internship | Dec 31 |
+| [UI/UX Design Internship (Curricular)](https://www.linkedin.com/jobs/view/ui-ux-design-internship-curricular-at-liablix-4506586042) | Liablix | Bologna, Emilia-Romagna, Italy | Volunteer | Dec 31 |
+| [UX Design Internship - Engineering Development Group](https://www.linkedin.com/jobs/view/ux-design-internship-engineering-development-group-at-mathworks-4474407858) | MathWorks | Cambridge, England, United Kingdom | Temporary | Dec 31 |
+| [UI/UX Design Intern](https://www.linkedin.com/jobs/view/ui-ux-design-intern-at-papigen-4506537142)<br><sub>₹10,000/mo</sub> | Papigen | India | Internship | Dec 31 |
+| [UI/UX Design Internship](https://www.linkedin.com/jobs/view/ui-ux-design-internship-at-trip-com-group-4506569758) | Trip.com Group | London, United Kingdom | Full-time | Dec 31 |
+| [Product Designer Intern](https://www.linkedin.com/jobs/view/product-designer-intern-at-garmin-4491754026) | Garmin | Olathe, Kansas, United States | Internship | Dec 30 |
+| [Product Designer Intern](https://www.linkedin.com/jobs/view/product-designer-intern-at-moveax-4506546014) | moveax | Rome, Latium, Italy | Internship | Dec 30 |
+| [UI/UX Designer Intern](https://www.linkedin.com/jobs/view/ui-ux-designer-intern-at-n2p-systems-4506511456) | N2P Systems | Kolkata, West Bengal, India | Internship | Dec 30 |
+| [CRO &amp; UI/UX Design Intern](https://www.linkedin.com/jobs/view/cro-ui-ux-design-intern-at-prism%2B-4506500878) | PRISM+ | Bukit Jalil, Kuala Lumpur, Malaysia | Internship | Dec 30 |
 | [UX Interaction Design Co-op - Summer 2027](https://www.linkedin.com/jobs/view/ux-interaction-design-co-op-summer-2027-at-crown-equipment-corporation-4483721139) | Crown Equipment Corporation | New Bremen, Ohio, United States | Full-time | Dec 30 |
 | [Working Student - Brand Designer](https://www.linkedin.com/jobs/view/working-student-brand-designer-at-picnic-technologies-4500043091) | Picnic Technologies | Amsterdam, North Holland, Netherlands | Full-time | Dec 30 |
 | [Intern, UX Design](https://www.linkedin.com/jobs/view/intern-ux-design-at-princess-cruises-4491116365) | Princess Cruises | Fort Lauderdale, Florida, United States | Full-time | Dec 30 |

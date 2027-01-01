@@ -1,11 +1,21 @@
 # More Internships
 
-Open internships in this category: 25. Newest first. Updated December 31, 2026.
+Open internships in this category: 35. Newest first. Updated January 1, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Co-op intern](https://www.linkedin.com/jobs/view/co-op-intern-at-apex-group-ltd-4455887764) | Apex Group Ltd | Riyadh, Saudi Arabia | Full-time | Dec 31 |
+| [Student Co-op or Intern](https://www.linkedin.com/jobs/view/student-co-op-or-intern-at-crown-equipment-corporation-4491599948) | Crown Equipment Corporation | Newnan, Georgia, United States | Full-time | Dec 31 |
+| [Working Student](https://www.linkedin.com/jobs/view/working-student-at-dla-piper-4447519646) | DLA Piper | Amsterdam, North Holland, Netherlands | Part-time | Dec 31 |
+| [Co-op/intern - Environmental Engineer](https://www.linkedin.com/jobs/view/co-op-intern-environmental-engineer-at-gerdau-north-america-4474409869) | Gerdau North America | Selkirk, Manitoba, Canada | Volunteer | Dec 31 |
+| [Food Safety &amp; Quality 2027 Intern/Co-Op](https://www.linkedin.com/jobs/view/food-safety-quality-2027-intern-co-op-at-hp-hood-llc-4491316535) | HP Hood LLC | Wilmington, Massachusetts, United States | Volunteer | Dec 31 |
+| [Architectural Co-op](https://www.linkedin.com/jobs/view/architectural-co-op-at-kzf-design-4491561150) | KZF Design | Cincinnati, Ohio, United States | Internship | Dec 31 |
+| [Process Engineering Co-op/Intern](https://www.linkedin.com/jobs/view/process-engineering-co-op-intern-at-lsb-industries-inc-4483240349) | LSB Industries, Inc. | Oklahoma City, Oklahoma, United States | Volunteer | Dec 31 |
+| [Summer 2027 Internship/Co-Op (Engineering) - 518918](https://www.linkedin.com/jobs/view/summer-2027-internship-co-op-engineering-518918-at-tennessee-valley-authority-4474245851) | Tennessee Valley Authority | Chattanooga, Tennessee, United States | Temporary | Dec 31 |
+| [Internship - Optical Engineer (Co-op)](https://www.linkedin.com/jobs/view/internship-optical-engineer-co-op-at-asml-4490161866) | ASML | Wilton Center, Connecticut, United States | Full-time | Dec 30 |
+| [Architectural Co-Op](https://www.linkedin.com/jobs/view/architectural-co-op-at-burgess-niple-4507063938) | Burgess &amp; Niple | Cincinnati, Ohio, United States | Full-time | Dec 30 |
 | [Quality Co-Op](https://www.linkedin.com/jobs/view/quality-co-op-at-eaton-4464204080) | Eaton | Bajos de Haina, San Cristóbal, Dominican Republic | Full-time | Dec 30 |
 | [Intern/Co-op - HES&amp;S Environmental (Fall 2027)](https://www.linkedin.com/jobs/view/intern-co-op-hes-s-environmental-fall-2027-at-marathon-petroleum-corporation-4467036312) | Marathon Petroleum Corporation | Anacortes, Washington, United States | Full-time | Dec 30 |
 | [Intern/Co-op - HES&amp;S Environmental (Spring 2027)](https://www.linkedin.com/jobs/view/intern-co-op-hes-s-environmental-spring-2027-at-marathon-petroleum-corporation-4467026300) | Marathon Petroleum Corporation | Anacortes, Washington, United States | Full-time | Dec 30 |

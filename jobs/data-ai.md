@@ -1,11 +1,21 @@
 # Data and AI
 
-Open internships in this category: 42. Newest first. Updated December 31, 2026.
+Open internships in this category: 52. Newest first. Updated January 1, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Data Science Co-Op (NLP &amp; GenAI)](https://www.linkedin.com/jobs/view/data-science-co-op-nlp-genai-at-bose-corporation-4491783189) | Bose Corporation | Lisbon, Portugal | Full-time | Dec 31 |
+| [Data Analytics Intern](https://www.linkedin.com/jobs/view/data-analytics-intern-at-intuitive-machines-4499635562) | Intuitive Machines | Phoenix, Arizona, United States | Internship | Dec 31 |
+| [Artificial Intelligence Governance Summer Intern](https://www.linkedin.com/jobs/view/artificial-intelligence-governance-summer-intern-at-new-york-state-department-of-financial-services-4499388350) | New York State Department of Financial Services | New York, United States | Full-time | Dec 31 |
+| [2026 Intern-Machine Learning/AI Engineer](https://careers.qualcomm.com/careers/job/446717251723?hl=en-US&utm_source=linkedin&domain=qualcomm.com&source=APPLICANT_SOURCE-6-2) | Qualcomm | Beijing, China | Full-time | Dec 31 |
+| [Data Analytics Intern (TPPD)](https://www.linkedin.com/jobs/view/data-analytics-intern-tppd-at-skills-workforce-development-agency-swda-4497966388) | Skills &amp; Workforce Development Agency (SWDA) | Singapore | Internship | Dec 31 |
+| [HBO Internship Quality Systems &amp; Data Analytics Intern (BESS)](https://www.linkedin.com/jobs/view/hbo-internship-quality-systems-data-analytics-intern-bess-at-alfen-4489758336) | Alfen | Almere, Flevoland, Netherlands | Internship | Dec 30 |
+| [2027 Machine Learning Engineer Intern](https://www.linkedin.com/jobs/view/2027-machine-learning-engineer-intern-at-anduril-industries-4491769232) | Anduril Industries | Santa Ana, California, United States | Volunteer | Dec 30 |
+| [Data Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://www.linkedin.com/jobs/view/data-analyst-summer-2027-co-op-internship-4-months-at-bmo-4507059991) | BMO | Toronto, Ontario, Canada | Full-time | Dec 30 |
+| [Machine Learning Intern 2027 (Dublin)](https://www.linkedin.com/jobs/view/machine-learning-intern-2027-dublin-at-pinterest-4475832754) | Pinterest | Dublin, Ireland | Volunteer | Dec 30 |
+| [Qualcomm Government Technologies (QGOV) Machine Learning &amp; Artificial Intelligence (ML/AI)Internship – Summer 2027 (San Diego or Boulder) \|…](https://www.linkedin.com/jobs/view/qualcomm-government-technologies-qgov-machine-learning-artificial-intelligence-ml-ai-internship-%E2%80%93-summer-2027-san-diego-or-boulder-us-citizenship-required-at-qualcomm-4506554034) | Qualcomm | San Diego, California, United States | Full-time | Dec 30 |
 | [Data Analytics Internship in Gwalior West](https://www.linkedin.com/jobs/view/data-analytics-internship-in-gwalior-west-at-adex-media-hub-4507330085) | Adex Media Hub | Gwalior West, India | Internship | Dec 30 |
 | [Machine Learning Co-Op](https://www.linkedin.com/jobs/view/machine-learning-co-op-at-biom%C3%A9rieux-4489799250) | bioMérieux | Durham, North Carolina, United States | Full-time | Dec 30 |
 | [Regulatory Data Analyst - Summer 2027 (Co-op/Internship) - 10 Weeks](https://www.linkedin.com/jobs/view/regulatory-data-analyst-summer-2027-co-op-internship-10-weeks-at-bmo-u-s-4507073203) | BMO U.S. | Chicago, Illinois, United States | Full-time | Dec 30 |

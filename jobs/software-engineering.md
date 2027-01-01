@@ -1,11 +1,17 @@
 # Software Engineering
 
-Open internships in this category: 36. Newest first. Updated December 31, 2026.
+Open internships in this category: 42. Newest first. Updated January 1, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Software Development Engineer Intern/Co-Op, ROBOTICS - 2027](https://www.linkedin.com/jobs/view/software-development-engineer-intern-co-op-robotics-2027-at-amazon-4463351089) | Amazon | Austin, Texas, United States <sub>+4 more</sub> | Full-time | Dec 31 |
+| [Backend Developer Intern](https://www.linkedin.com/jobs/view/backend-developer-intern-at-eulerity-4459902149) | Eulerity | New York City, New York, United States | Volunteer | Dec 31 |
+| [Working Student IT-On-Site Support Germany](https://www.linkedin.com/jobs/view/working-student-it-on-site-support-germany-at-lixil-4500681870) | LIXIL | Düsseldorf, North Rhine-Westphalia, Germany | Part-time | Dec 31 |
+| [SAP iXp Intern - Full-Stack AI Developer](https://www.linkedin.com/jobs/view/sap-ixp-intern-full-stack-ai-developer-at-sap-4491193544) | SAP | Palo Alto, California, United States | Full-time | Dec 31 |
+| [Software Developer Intern](https://www.linkedin.com/jobs/view/software-developer-intern-at-ovhcloud-4506502872) | OVHcloud | Wrocław, Poland | Full-time | Dec 30 |
+| [Working Student Software Engineering (all genders)](https://www.linkedin.com/jobs/view/working-student-software-engineering-all-genders-at-revel8-4453073916) | revel8 | Munich, Bavaria, Germany | Internship | Dec 30 |
 | [Sales Intern - Cybersecurity / IT Services](https://www.linkedin.com/jobs/view/sales-intern-cybersecurity-it-services-at-amazure-technologies-pvt-ltd-4507358234) | Amazure Technologies Pvt Ltd | Pune, Maharashtra, India | Full-time | Dec 30 |
 | [Full Stack Software Engineering Intern](https://www.linkedin.com/jobs/view/full-stack-software-engineering-intern-at-amperesand-4499071563) | Amperesand | Singapore | Volunteer | Dec 30 |
 | [Working Student - Software Quality Assurance](https://www.linkedin.com/jobs/view/working-student-software-quality-assurance-at-brainlab-4502790646) | Brainlab | Munich, Bavaria, Germany | Full-time | Dec 30 |

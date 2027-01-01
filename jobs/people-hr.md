@@ -1,13 +1,22 @@
 # People and HR
 
-Open internships in this category: 40. Newest first. Updated December 31, 2026.
+Open internships in this category: 49. Newest first. Updated January 1, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Corporate Intern - Human Resources - Talent Management](https://www.linkedin.com/jobs/view/corporate-intern-human-resources-talent-management-at-border-states-4490953651) | Border States | Fargo, North Dakota, United States | Volunteer | Dec 31 |
+| [Human Resources Internship](https://www.linkedin.com/jobs/view/human-resources-internship-at-molex-4498329546) | Molex | Lisle, Illinois, United States | Full-time | Dec 31 |
+| [Human Resources Intern](https://www.linkedin.com/jobs/view/human-resources-intern-at-oesl-automotive-4498712536) | OESL-Automotive | Delicias, Chihuahua, Mexico | Full-time | Dec 31 |
+| [Intern- Human Resources](https://www.linkedin.com/jobs/view/intern-human-resources-at-the-ritz-carlton-hotel-company-l-l-c-4506581401) | The Ritz-Carlton Hotel Company, L.L.C. | Abu Dhabi, United Arab Emirates | Full-time | Dec 31 |
+| [Human Resources Intern](https://www.linkedin.com/jobs/view/human-resources-intern-at-wuxi-xdc-4506585687) | WuXi XDC | Tuas, West Region, Singapore | Internship | Dec 31 |
+| [Talent Acquisition Co-op](https://www.linkedin.com/jobs/view/talent-acquisition-co-op-at-dana-incorporated-4499898814) | Dana Incorporated | Novi, Michigan, United States | Full-time | Dec 30 |
+| [Human Resources Intern](https://www.linkedin.com/jobs/view/human-resources-intern-at-motion-education-pvt-ltd-4506530344) | Motion Education Pvt Ltd | Kota, Rajasthan, India | Full-time | Dec 30 |
+| [Human Resources (HR) Internship in Mumbai](https://www.linkedin.com/jobs/view/human-resources-hr-internship-in-mumbai-at-reflex-realty-llp-4507317595) | Reflex Realty LLP | Mumbai, India | Internship | Dec 30 |
+| [Human Resources (HR) Internship in Kolkata](https://www.linkedin.com/jobs/view/human-resources-hr-internship-in-kolkata-at-simtrak-solutions-4507315712) | Simtrak Solutions | Kolkata, India | Internship | Dec 30 |
 | [Intern, Human Resources](https://www.linkedin.com/jobs/view/intern-human-resources-at-affirmedrx-a-public-benefit-corporation-4507536078) | AffirmedRx, a Public Benefit Corporation | Nashville, Tennessee, United States | Internship | Dec 30 |
-| [HR/Recruiting Intern](https://www.linkedin.com/jobs/view/hr-recruiting-intern-at-boston-consulting-group-bcg-4498613183) | Boston Consulting Group (BCG) | Lima, Peru | Volunteer | Dec 30 |
+| [HR/Recruiting Intern](https://www.linkedin.com/jobs/view/hr-recruiting-intern-at-boston-consulting-group-bcg-4498613183) | Boston Consulting Group (BCG) | Lima, Peru <sub>+1 more</sub> | Volunteer | Dec 30 |
 | [Human Resources Intern](https://www.linkedin.com/jobs/view/human-resources-intern-at-ceva-sante-animale-4496816395) | CEVA SANTE ANIMALE | Lenexa, Kansas, United States | Volunteer | Dec 30 |
 | [Human Resources Intern](https://www.linkedin.com/jobs/view/human-resources-intern-at-contemporary-amperex-technology-kentucky-llc-4507396037) | Contemporary Amperex Technology Kentucky LLC | Marshall, Michigan, United States | Internship | Dec 30 |
 | [Intern - Human Resources](https://www.linkedin.com/jobs/view/intern-human-resources-at-dksh-4489701835) | DKSH | Kuala Lumpur, Malaysia | Internship | Dec 30 |

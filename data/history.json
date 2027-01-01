@@ -67,6 +67,71 @@
           "market_postings": 3216
         }
       }
+    },
+    {
+      "date": "2027-01-01",
+      "open_roles": 480,
+      "added": 94,
+      "companies": 386,
+      "countries": 39,
+      "lookback_days": 2,
+      "categories": {
+        "data-ai": {
+          "open_roles": 52,
+          "added": 10,
+          "market_postings": 310
+        },
+        "software-engineering": {
+          "open_roles": 42,
+          "added": 6,
+          "market_postings": 281
+        },
+        "hardware-engineering": {
+          "open_roles": 28,
+          "added": 5,
+          "market_postings": 954
+        },
+        "product-design": {
+          "open_roles": 46,
+          "added": 10,
+          "market_postings": 191
+        },
+        "marketing-communications": {
+          "open_roles": 54,
+          "added": 10,
+          "market_postings": 210
+        },
+        "finance-accounting": {
+          "open_roles": 45,
+          "added": 10,
+          "market_postings": 293
+        },
+        "business-operations": {
+          "open_roles": 41,
+          "added": 9,
+          "market_postings": 716
+        },
+        "people-hr": {
+          "open_roles": 49,
+          "added": 9,
+          "market_postings": 115
+        },
+        "research-science": {
+          "open_roles": 41,
+          "added": 6,
+          "market_postings": 140
+        },
+        "legal-policy": {
+          "open_roles": 47,
+          "added": 9,
+          "market_postings": 71
+        },
+        "more-internships": {
+          "open_roles": 35,
+          "added": 10,
+          "market_postings": 7759
+        }
+      }
     }
   ]
 }

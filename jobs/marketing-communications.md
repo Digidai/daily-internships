@@ -1,11 +1,21 @@
 # Marketing and Communications
 
-Open internships in this category: 54. Newest first. Updated January 1, 2027.
+Open internships in this category: 64. Newest first. Updated January 2, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Working Student for Quality Communications (d/f/m)](https://www.linkedin.com/jobs/view/working-student-for-quality-communications-d-f-m-at-airbus-defence-and-space-4497971380) | Airbus Defence and Space | Munich, Bavaria, Germany | Volunteer | Dec 31 |
+| [Social Media Manager (Intern)](https://www.linkedin.com/jobs/view/social-media-manager-intern-at-avant%C3%A9-4506550157) | AVANTÉ | United States | Other | Dec 31 |
+| [Social Media Creative Intern](https://www.linkedin.com/jobs/view/social-media-creative-intern-at-carousell-group-4492131537) | Carousell Group | Singapore | Internship | Dec 31 |
+| [INTERNSHIP JANUARY 2027 - DIGITAL/SOCIAL MEDIA INTERN (F/M)](https://www.linkedin.com/jobs/view/internship-january-2027-digital-social-media-intern-f-m-at-cartier-4491410348) | Cartier | Paris, Île-de-France, France | Full-time | Dec 31 |
+| [Marketing/Program Management Co-Op - Spring](https://www.linkedin.com/jobs/view/marketing-program-management-co-op-spring-at-hendrickson-4491754638) | Hendrickson | North Canton, Ohio, United States | Full-time | Dec 31 |
+| [Business Development, Marketing &amp; Communications Internship](https://www.linkedin.com/jobs/view/business-development-marketing-communications-internship-at-jitiba-4507819012) | JiTiBa | Arnhem, Gelderland, Netherlands | Internship | Dec 31 |
+| [Working Student (m/f/d) Content &amp; Channel Management](https://www.linkedin.com/jobs/view/working-student-m-f-d-content-channel-management-at-kws-group-4500407540) | KWS Group | Einbeck, Lower Saxony, Germany | Temporary | Dec 31 |
+| [Internship Communications](https://www.linkedin.com/jobs/view/internship-communications-at-legend-biotech-4481868831) | Legend Biotech | Ghent, Flemish Region, Belgium | Internship | Dec 31 |
+| [Administrative Intern Health Care Social Media Strategy &amp; Content Creation](https://www.linkedin.com/jobs/view/administrative-intern-health-care-social-media-strategy-content-creation-at-stormont-vail-health-4490809544) | Stormont Vail Health | Topeka, Kansas, United States | Full-time | Dec 31 |
+| [Social Media Videographer / Editor / Content Creator Intern](https://www.linkedin.com/jobs/view/social-media-videographer-editor-content-creator-intern-at-zertopia-4507570376) | Zertopia | Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia | Internship | Dec 31 |
 | [Marketing Working Student Germany](https://www.linkedin.com/jobs/view/marketing-working-student-germany-at-allego-4497472010) | Allego | Berlin, Germany | Part-time | Dec 31 |
 | [Public Relations Intern](https://www.linkedin.com/jobs/view/public-relations-intern-at-atlantic-health-4506577804)<br><sub>$18.50-$28.88/hr</sub> | Atlantic Health | Morristown, New Jersey, United States | Volunteer | Dec 31 |
 | [Working Student (f/m/d) Marketing and Communications](https://www.linkedin.com/jobs/view/working-student-f-m-d-marketing-and-communications-at-nxp-semiconductors-4491195003) | NXP Semiconductors | Hamburg, Germany | Part-time | Dec 31 |

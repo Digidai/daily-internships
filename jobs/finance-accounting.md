@@ -1,11 +1,18 @@
 # Finance and Accounting
 
-Open internships in this category: 45. Newest first. Updated January 1, 2027.
+Open internships in this category: 52. Newest first. Updated January 2, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Long-term Internship - Tax Accounting](https://www.linkedin.com/jobs/view/long-term-internship-tax-accounting-at-airbus-aircraft-4497958858) | Airbus Aircraft | Herndon, Virginia, United States | Volunteer | Dec 31 |
+| [Finance &amp; Accounting Operations Intern](https://www.linkedin.com/jobs/view/finance-accounting-operations-intern-at-dalio-family-office-4507547105) | Dalio Family Office | Westport, Connecticut, United States | Volunteer | Dec 31 |
+| [Internship (Finance): EU Logistics Finance Intern](https://www.linkedin.com/jobs/view/internship-finance-eu-logistics-finance-intern-at-danone-4500265941) | Danone | Hoofddorp, North Holland, Netherlands | Full-time | Dec 31 |
+| [Analyst - Internal Audit, Assurance - Co-op/Intern - Fall 2027 - Toronto](https://www.linkedin.com/jobs/view/analyst-internal-audit-assurance-co-op-intern-fall-2027-toronto-at-deloitte-4498399946) | Deloitte | Toronto, Ontario, Canada | Full-time | Dec 31 |
+| [Finance and Accounting Internship - Summer 2027](https://www.linkedin.com/jobs/view/finance-and-accounting-internship-summer-2027-at-genuine-parts-company-4490124461) | Genuine Parts Company | Atlanta, Georgia, United States | Full-time | Dec 31 |
+| [Audit &amp; Tax Intern - Busy Season 2028](https://www.linkedin.com/jobs/view/audit-tax-intern-busy-season-2028-at-meaden-moore-4506559963)<br><sub>$30-$32/hr</sub> | Meaden &amp; Moore | Wooster, Ohio, United States <sub>+2 more</sub> | Internship | Dec 31 |
+| [Accounting Paid Internship](https://www.linkedin.com/jobs/view/accounting-paid-internship-at-ohio-cat-4413628132) | Ohio Cat | Broadview Heights, Ohio, United States | Internship | Dec 31 |
 | [Tax Analyst, Global Investment &amp; Innovation Incentives (Gi3) - Co-op/Intern 2027 - Vancouver](https://www.linkedin.com/jobs/view/tax-analyst-global-investment-innovation-incentives-gi3-co-op-intern-2027-vancouver-at-deloitte-4498717316) | Deloitte | Vancouver, British Columbia, Canada | Full-time | Dec 31 |
 | [Finance &amp; Accounting Intern](https://www.linkedin.com/jobs/view/finance-accounting-intern-at-echostar-corporation-4506553360) | EchoStar Corporation | Englewood, Colorado, United States | Internship | Dec 31 |
 | [Finance/Accounting Intern](https://www.linkedin.com/jobs/view/finance-accounting-intern-at-freudenberg-performance-materials-4505448499) | Freudenberg Performance Materials | Durham, North Carolina, United States | Full-time | Dec 31 |

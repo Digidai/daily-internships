@@ -1,11 +1,21 @@
 # Product and Design
 
-Open internships in this category: 46. Newest first. Updated January 1, 2027.
+Open internships in this category: 56. Newest first. Updated January 2, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Design Internship](https://www.linkedin.com/jobs/view/design-internship-at-atelier-arielle-4507524107) | Atelier Arielle | New York City, New York, United States | Internship | Dec 31 |
+| [Working Student (m/f/d) in Media and Graphic Design](https://www.linkedin.com/jobs/view/working-student-m-f-d-in-media-and-graphic-design-at-atlas-copco-group-4499009905) | Atlas Copco Group | Essen, North Rhine-Westphalia, Germany | Full-time | Dec 31 |
+| [Working Student – Variant Management &amp; Product Portfolio Optimization (f/m/d)](https://www.linkedin.com/jobs/view/working-student-%E2%80%93-variant-management-product-portfolio-optimization-f-m-d-at-eagleburgmann-4505444817) | EagleBurgmann | Wolfratshausen, Bavaria, Germany | Full-time | Dec 31 |
+| [Intern, Product Design](https://www.linkedin.com/jobs/view/intern-product-design-at-molex-4497913759) | Molex | Shijie, Guangdong, China | Full-time | Dec 31 |
+| [Working Student / Intern (f/m/d) Technical Product Validation of Transceivers](https://www.linkedin.com/jobs/view/working-student-intern-f-m-d-technical-product-validation-of-transceivers-at-nxp-semiconductors-4499342967) | NXP Semiconductors | Hamburg, Germany | Part-time | Dec 31 |
+| [Intern, Product Design](https://www.linkedin.com/jobs/view/intern-product-design-at-open-government-products-4500236674) | Open Government Products | Singapore | Internship | Dec 31 |
+| [Graphic Design (Internship)](https://www.linkedin.com/jobs/view/graphic-design-internship-at-pt-bank-digital-bca-bca-digital-4506558858) | PT Bank Digital BCA (BCA Digital) | Jakarta, Indonesia | Volunteer | Dec 31 |
+| [Spring 2027: Industrial Design Co-op (January through June)](https://www.linkedin.com/jobs/view/spring-2027-industrial-design-co-op-january-through-june-at-sharkninja-4484458013) | SharkNinja | Needham, Massachusetts, United States | Volunteer | Dec 31 |
+| [Product Design Graduate Intern (Summer 2027)](https://www.linkedin.com/jobs/view/product-design-graduate-intern-summer-2027-at-sigma-4492279334) | Sigma | San Francisco, California, United States | Volunteer | Dec 31 |
+| [Power Amplifier IC Design Co-Op (Winter/Spring 2027)](https://www.linkedin.com/jobs/view/power-amplifier-ic-design-co-op-winter-spring-2027-at-skyworks-solutions-inc-4459890236) | Skyworks Solutions, Inc. | Irvine, California, United States | Full-time | Dec 31 |
 | [Design Engineer Co-op](https://www.linkedin.com/jobs/view/design-engineer-co-op-at-crane-chempharma-energy-4506563974) | Crane ChemPharma &amp; Energy | Spartanburg, South Carolina, United States | Full-time | Dec 31 |
 | [UX Design Intern](https://www.linkedin.com/jobs/view/ux-design-intern-at-imperative-care-4506569487) | Imperative Care | Campbell, California, United States | Internship | Dec 31 |
 | [UI/UX Design Internship (Curricular)](https://www.linkedin.com/jobs/view/ui-ux-design-internship-curricular-at-liablix-4506586042) | Liablix | Bologna, Emilia-Romagna, Italy | Volunteer | Dec 31 |

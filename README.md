@@ -13,7 +13,7 @@ A list of internships and co-op roles from around the world, refreshed every day
 Job data by [Metix AI](https://metix.ai/?utm_source=github&utm_medium=readme&utm_campaign=daily-internships), the AI recruiter for interview-ready candidates. The same jobs API is open to developers, so you can [run a list of your own](#run-your-own-list).
 
 <!-- BEGIN:summary -->
-**Last updated:** January 1, 2027 · **480** open roles · **94** added in the latest update · **386** companies · **39** countries
+**Last updated:** January 2, 2027 · **576** open roles · **96** added in the latest update · **451** companies · **41** countries
 <!-- END:summary -->
 
 [Browse by category](#browse-by-category) · [Latest roles](#latest-roles) · [How it works](#how-it-works) · [Use the data](#use-the-data) · [Run your own list](#run-your-own-list) · [More from Metix AI](#more-from-metix-ai)
@@ -23,17 +23,17 @@ Job data by [Metix AI](https://metix.ai/?utm_source=github&utm_medium=readme&utm
 <!-- BEGIN:categories -->
 | Category | Open roles | Added in latest update | New postings seen (2 days) |
 | --- | ---: | ---: | ---: |
-| [Data and AI](jobs/data-ai.md) | 52 | 10 | 310 |
-| [Software Engineering](jobs/software-engineering.md) | 42 | 6 | 281 |
-| [Hardware and Engineering](jobs/hardware-engineering.md) | 28 | 5 | 954 |
-| [Product and Design](jobs/product-design.md) | 46 | 10 | 191 |
-| [Marketing and Communications](jobs/marketing-communications.md) | 54 | 10 | 210 |
-| [Finance and Accounting](jobs/finance-accounting.md) | 45 | 10 | 293 |
-| [Business, Sales and Operations](jobs/business-operations.md) | 41 | 9 | 716 |
-| [People and HR](jobs/people-hr.md) | 49 | 9 | 115 |
-| [Research and Science](jobs/research-science.md) | 41 | 6 | 140 |
-| [Legal and Policy](jobs/legal-policy.md) | 47 | 9 | 71 |
-| [More Internships](jobs/more-internships.md) | 35 | 10 | 7,759 |
+| [Data and AI](jobs/data-ai.md) | 59 | 7 | 142 |
+| [Software Engineering](jobs/software-engineering.md) | 51 | 9 | 134 |
+| [Hardware and Engineering](jobs/hardware-engineering.md) | 36 | 8 | 496 |
+| [Product and Design](jobs/product-design.md) | 56 | 10 | 90 |
+| [Marketing and Communications](jobs/marketing-communications.md) | 64 | 10 | 104 |
+| [Finance and Accounting](jobs/finance-accounting.md) | 52 | 7 | 154 |
+| [Business, Sales and Operations](jobs/business-operations.md) | 51 | 10 | 374 |
+| [People and HR](jobs/people-hr.md) | 59 | 10 | 54 |
+| [Research and Science](jobs/research-science.md) | 48 | 7 | 78 |
+| [Legal and Policy](jobs/legal-policy.md) | 57 | 10 | 38 |
+| [More Internships](jobs/more-internships.md) | 43 | 8 | 4,337 |
 <!-- END:categories -->
 
 "New postings seen" is the number of postings the source matched for that category in the search window. The list keeps a sample of them, chosen as described in [How it works](#how-it-works).
@@ -47,166 +47,166 @@ The newest roles in each category. Open a category page for the full list.
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
-| [Data Science Co-Op (NLP &amp; GenAI)](https://www.linkedin.com/jobs/view/data-science-co-op-nlp-genai-at-bose-corporation-4491783189) | Bose Corporation | Lisbon, Portugal | Full-time | Dec 31 |
-| [Data Analytics Intern](https://www.linkedin.com/jobs/view/data-analytics-intern-at-intuitive-machines-4499635562) | Intuitive Machines | Phoenix, Arizona, United States | Internship | Dec 31 |
-| [Artificial Intelligence Governance Summer Intern](https://www.linkedin.com/jobs/view/artificial-intelligence-governance-summer-intern-at-new-york-state-department-of-financial-services-4499388350) | New York State Department of Financial Services | New York, United States | Full-time | Dec 31 |
-| [2026 Intern-Machine Learning/AI Engineer](https://careers.qualcomm.com/careers/job/446717251723?hl=en-US&utm_source=linkedin&domain=qualcomm.com&source=APPLICANT_SOURCE-6-2) | Qualcomm | Beijing, China | Full-time | Dec 31 |
-| [Data Analytics Intern (TPPD)](https://www.linkedin.com/jobs/view/data-analytics-intern-tppd-at-skills-workforce-development-agency-swda-4497966388) | Skills &amp; Workforce Development Agency (SWDA) | Singapore | Internship | Dec 31 |
-| [HBO Internship Quality Systems &amp; Data Analytics Intern (BESS)](https://www.linkedin.com/jobs/view/hbo-internship-quality-systems-data-analytics-intern-bess-at-alfen-4489758336) | Alfen | Almere, Flevoland, Netherlands | Internship | Dec 30 |
-| [2027 Machine Learning Engineer Intern](https://www.linkedin.com/jobs/view/2027-machine-learning-engineer-intern-at-anduril-industries-4491769232) | Anduril Industries | Santa Ana, California, United States | Volunteer | Dec 30 |
-| [Data Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://www.linkedin.com/jobs/view/data-analyst-summer-2027-co-op-internship-4-months-at-bmo-4507059991) | BMO | Toronto, Ontario, Canada | Full-time | Dec 30 |
+| [Audio Machine Learning Research Intern \| Summer 2027](https://www.linkedin.com/jobs/view/audio-machine-learning-research-intern-summer-2027-at-bose-corporation-4500499096) | Bose Corporation | Framingham, Massachusetts, United States | Full-time | Dec 31 |
+| [Software Development Intern, Analytics &amp; AI](https://www.linkedin.com/jobs/view/software-development-intern-analytics-ai-at-keyfactor-4501270699) | Keyfactor | United States | Internship | Dec 31 |
+| [Co-Op (Engineering, Data, &amp; Well Servicing)](https://www.linkedin.com/jobs/view/co-op-engineering-data-well-servicing-at-oxy-4491372310) | Oxy | Platteville, Colorado, United States | Part-time | Dec 31 |
+| [Data &amp; AI Engineering Internship](https://www.linkedin.com/jobs/view/data-ai-engineering-internship-at-procter-gamble-4456530061) | Procter &amp; Gamble | Cincinnati, Ohio, United States | Volunteer | Dec 31 |
+| [IT Data &amp; Analytics Engineering Internship - Interlomas](https://www.linkedin.com/jobs/view/it-data-analytics-engineering-internship-interlomas-at-procter-gamble-4449911720) | Procter &amp; Gamble | Huixquilucan, Mexico | Volunteer | Dec 31 |
+| [Working Student (f/m/d) – Retail Market Development &amp; AI](https://www.linkedin.com/jobs/view/working-student-f-m-d-%E2%80%93-retail-market-development-ai-at-sap-4498729277) | SAP | St. Ingbert, Saarland, Germany | Part-time | Dec 31 |
+| [Business Data Analytics Intern (WSD)](https://www.linkedin.com/jobs/view/business-data-analytics-intern-wsd-at-skills-workforce-development-agency-swda-4498372536) | Skills &amp; Workforce Development Agency (SWDA) | Singapore | Internship | Dec 31 |
+| [Data Science Co-Op (NLP &amp; GenAI)](https://www.linkedin.com/jobs/view/data-science-co-op-nlp-genai-at-bose-corporation-4491783189) | Bose Corporation | Lisbon, Portugal <sub>+1 more</sub> | Full-time | Dec 31 |
 
-[See all 52 roles in Data and AI](jobs/data-ai.md)
+[See all 59 roles in Data and AI](jobs/data-ai.md)
 
 ### Software Engineering
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
-| [Software Development Engineer Intern/Co-Op, ROBOTICS - 2027](https://www.linkedin.com/jobs/view/software-development-engineer-intern-co-op-robotics-2027-at-amazon-4463351089) | Amazon | Austin, Texas, United States <sub>+4 more</sub> | Full-time | Dec 31 |
-| [Backend Developer Intern](https://www.linkedin.com/jobs/view/backend-developer-intern-at-eulerity-4459902149) | Eulerity | New York City, New York, United States | Volunteer | Dec 31 |
-| [Working Student IT-On-Site Support Germany](https://www.linkedin.com/jobs/view/working-student-it-on-site-support-germany-at-lixil-4500681870) | LIXIL | Düsseldorf, North Rhine-Westphalia, Germany | Part-time | Dec 31 |
-| [SAP iXp Intern - Full-Stack AI Developer](https://www.linkedin.com/jobs/view/sap-ixp-intern-full-stack-ai-developer-at-sap-4491193544) | SAP | Palo Alto, California, United States | Full-time | Dec 31 |
-| [Software Developer Intern](https://www.linkedin.com/jobs/view/software-developer-intern-at-ovhcloud-4506502872) | OVHcloud | Wrocław, Poland | Full-time | Dec 30 |
-| [Working Student Software Engineering (all genders)](https://www.linkedin.com/jobs/view/working-student-software-engineering-all-genders-at-revel8-4453073916) | revel8 | Munich, Bavaria, Germany | Internship | Dec 30 |
-| [Sales Intern - Cybersecurity / IT Services](https://www.linkedin.com/jobs/view/sales-intern-cybersecurity-it-services-at-amazure-technologies-pvt-ltd-4507358234) | Amazure Technologies Pvt Ltd | Pune, Maharashtra, India | Full-time | Dec 30 |
-| [Full Stack Software Engineering Intern](https://www.linkedin.com/jobs/view/full-stack-software-engineering-intern-at-amperesand-4499071563) | Amperesand | Singapore | Volunteer | Dec 30 |
+| [Working Student Software Engineer m/f/d](https://www.linkedin.com/jobs/view/working-student-software-engineer-m-f-d-at-atoss-software-se-4491185738) | ATOSS Software SE | Hamburg, Germany | Full-time | Dec 31 |
+| [Intern, DevOps - Stagiaire, DevOps](https://www.linkedin.com/jobs/view/intern-devops-stagiaire-devops-at-autodesk-4492853361) | Autodesk | Montreal, Quebec, Canada | Full-time | Dec 31 |
+| [Software Engineering Co-Op (Jan-Aug 2027)](https://www.linkedin.com/jobs/view/software-engineering-co-op-jan-aug-2027-at-emerson-4467099830) | Emerson | Eden Prairie, Minnesota, United States | Full-time | Dec 31 |
+| [Internship - Software Developer (f/m/x)](https://www.linkedin.com/jobs/view/internship-software-developer-f-m-x-at-ibm-4473654506) | IBM | Ehningen, Baden-Württemberg, Germany | Full-time | Dec 31 |
+| [Summer 2027: Software Engineering Intern - Cybersecurity](https://www.linkedin.com/jobs/view/summer-2027-software-engineering-intern-cybersecurity-at-intuit-4467715984) | Intuit | Mountain View, California, United States | Volunteer | Dec 31 |
+| [Summer 2027: Software Engineering Intern - Full Stack](https://www.linkedin.com/jobs/view/summer-2027-software-engineering-intern-full-stack-at-intuit-4467725071) | Intuit | Atlanta, Georgia, United States | Volunteer | Dec 31 |
+| [Backend Engineering Internship](https://www.linkedin.com/jobs/view/backend-engineering-internship-at-liablix-4506584095) | Liablix | Bologna, Emilia-Romagna, Italy | Volunteer | Dec 31 |
+| [Intern - Software Engineer, DevOps (NTD)](https://www.linkedin.com/jobs/view/intern-software-engineer-devops-ntd-at-nintendo-4484756950) | Nintendo | Redmond, Washington, United States | Internship | Dec 31 |
 
-[See all 42 roles in Software Engineering](jobs/software-engineering.md)
+[See all 51 roles in Software Engineering](jobs/software-engineering.md)
 
 ### Hardware and Engineering
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
-| [Engineering Intern/Co-Op](https://www.linkedin.com/jobs/view/engineering-intern-co-op-at-bw-papersystems-4467219608) | BW Papersystems | Phillips, Wisconsin, United States | Full-time | Dec 31 |
-| [2027 Co-Op - Civil Engineering](https://www.linkedin.com/jobs/view/2027-co-op-civil-engineering-at-ceso-inc-4467230208) | CESO, INC. | Orlando, Florida, United States <sub>+3 more</sub> | Internship | Dec 31 |
-| [Manufacturing Engineering Co-op](https://www.linkedin.com/jobs/view/manufacturing-engineering-co-op-at-crane-chempharma-energy-4506586092) | Crane ChemPharma &amp; Energy | Spartanburg, South Carolina, United States | Full-time | Dec 31 |
-| [Manufacturing Engineer Co-op](https://www.linkedin.com/jobs/view/manufacturing-engineer-co-op-at-eaton-4497950573) | Eaton | Rumford, Rhode Island, United States | Full-time | Dec 31 |
-| [Hardware Engineering Co-Op](https://www.linkedin.com/jobs/view/hardware-engineering-co-op-at-kratos-defense-and-security-solutions-4491536775) | Kratos Defense and Security Solutions | Fort Walton Beach, Florida, United States | Internship | Dec 31 |
-| [Electrical Engineer- Co-op](https://www.linkedin.com/jobs/view/electrical-engineer-co-op-at-arconic-4466746060) | Arconic | Davenport, Iowa, United States | Part-time | Dec 30 |
-| [Mechanical Engineer Co-op, Atlas Hardware- Head](https://www.linkedin.com/jobs/view/mechanical-engineer-co-op-atlas-hardware-head-at-boston-dynamics-4499050790) | Boston Dynamics | Waltham, Massachusetts, United States | Internship | Dec 30 |
-| [Manufacturing Engineer Co-Op](https://www.linkedin.com/jobs/view/manufacturing-engineer-co-op-at-gorbel-4490953930) | Gorbel | Victor, New York, United States <sub>+1 more</sub> | Full-time | Dec 30 |
+| [Spring 2027 Mechanical Engineering Co-op](https://www.linkedin.com/jobs/view/spring-2027-mechanical-engineering-co-op-at-berkshire-grey-4506577600) | Berkshire Grey | Bedford, Massachusetts, United States | Internship | Dec 31 |
+| [Manufacturing Quality Engineer Co-op](https://www.linkedin.com/jobs/view/manufacturing-quality-engineer-co-op-at-eaton-4497947767) | Eaton | Rumford, Rhode Island, United States | Full-time | Dec 31 |
+| [Civil or Mechanical Engineering Telecom Co-Op (Jan – Aug 2027)](https://www.linkedin.com/jobs/view/civil-or-mechanical-engineering-telecom-co-op-jan-%E2%80%93-aug-2027-at-farnsworth-group-inc-4475409875) | Farnsworth Group, Inc. | St Louis, Missouri, United States <sub>+1 more</sub> | Full-time | Dec 31 |
+| [2027 Co-op – Mechanical Engineer](https://www.linkedin.com/jobs/view/2027-co-op-%E2%80%93-mechanical-engineer-at-general-motors-4500480749) | General Motors | Buffalo, New York, United States <sub>+1 more</sub> | Full-time | Dec 31 |
+| [Electrical Engineering Co-op: Energy](https://www.linkedin.com/jobs/view/electrical-engineering-co-op-energy-at-gpd-group-4466148326) | GPD Group | Akron, Ohio, United States | Full-time | Dec 31 |
+| [Chemical Engineering Intern](https://www.linkedin.com/jobs/view/chemical-engineering-intern-at-imerys-4500612056) | Imerys | Johns Creek, Georgia, United States | Part-time | Dec 31 |
+| [2027 Summer Mechanical Engineering/Development Intern/Co-op (R24914)](https://www.linkedin.com/jobs/view/2027-summer-mechanical-engineering-development-intern-co-op-r24914-at-mks-inc-4499366855)<br><sub>$25/hr</sub> | MKS Inc. | Richmond, California, United States | Volunteer | Dec 31 |
+| [2027 Spring Co-Op, Surgical Development Engineer (Hardware/Electrical Engineering Focus)](https://www.linkedin.com/jobs/view/2027-spring-co-op-surgical-development-engineer-hardware-electrical-engineering-focus-at-zimmer-biomet-4499057545) | Zimmer Biomet | Broadview Heights, Ohio, United States | Full-time | Dec 31 |
 
-[See all 28 roles in Hardware and Engineering](jobs/hardware-engineering.md)
+[See all 36 roles in Hardware and Engineering](jobs/hardware-engineering.md)
 
 ### Product and Design
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
-| [Design Engineer Co-op](https://www.linkedin.com/jobs/view/design-engineer-co-op-at-crane-chempharma-energy-4506563974) | Crane ChemPharma &amp; Energy | Spartanburg, South Carolina, United States | Full-time | Dec 31 |
-| [UX Design Intern](https://www.linkedin.com/jobs/view/ux-design-intern-at-imperative-care-4506569487) | Imperative Care | Campbell, California, United States | Internship | Dec 31 |
-| [UI/UX Design Internship (Curricular)](https://www.linkedin.com/jobs/view/ui-ux-design-internship-curricular-at-liablix-4506586042) | Liablix | Bologna, Emilia-Romagna, Italy | Volunteer | Dec 31 |
-| [UX Design Internship - Engineering Development Group](https://www.linkedin.com/jobs/view/ux-design-internship-engineering-development-group-at-mathworks-4474407858) | MathWorks | Cambridge, England, United Kingdom | Temporary | Dec 31 |
-| [UI/UX Design Intern](https://www.linkedin.com/jobs/view/ui-ux-design-intern-at-papigen-4506537142)<br><sub>₹10,000/mo</sub> | Papigen | India | Internship | Dec 31 |
-| [UI/UX Design Internship](https://www.linkedin.com/jobs/view/ui-ux-design-internship-at-trip-com-group-4506569758) | Trip.com Group | London, United Kingdom | Full-time | Dec 31 |
-| [Product Designer Intern](https://www.linkedin.com/jobs/view/product-designer-intern-at-garmin-4491754026) | Garmin | Olathe, Kansas, United States | Internship | Dec 30 |
-| [Product Designer Intern](https://www.linkedin.com/jobs/view/product-designer-intern-at-moveax-4506546014) | moveax | Rome, Latium, Italy | Internship | Dec 30 |
+| [Design Internship](https://www.linkedin.com/jobs/view/design-internship-at-atelier-arielle-4507524107) | Atelier Arielle | New York City, New York, United States | Internship | Dec 31 |
+| [Working Student (m/f/d) in Media and Graphic Design](https://www.linkedin.com/jobs/view/working-student-m-f-d-in-media-and-graphic-design-at-atlas-copco-group-4499009905) | Atlas Copco Group | Essen, North Rhine-Westphalia, Germany | Full-time | Dec 31 |
+| [Working Student – Variant Management &amp; Product Portfolio Optimization (f/m/d)](https://www.linkedin.com/jobs/view/working-student-%E2%80%93-variant-management-product-portfolio-optimization-f-m-d-at-eagleburgmann-4505444817) | EagleBurgmann | Wolfratshausen, Bavaria, Germany | Full-time | Dec 31 |
+| [Intern, Product Design](https://www.linkedin.com/jobs/view/intern-product-design-at-molex-4497913759) | Molex | Shijie, Guangdong, China | Full-time | Dec 31 |
+| [Working Student / Intern (f/m/d) Technical Product Validation of Transceivers](https://www.linkedin.com/jobs/view/working-student-intern-f-m-d-technical-product-validation-of-transceivers-at-nxp-semiconductors-4499342967) | NXP Semiconductors | Hamburg, Germany | Part-time | Dec 31 |
+| [Intern, Product Design](https://www.linkedin.com/jobs/view/intern-product-design-at-open-government-products-4500236674) | Open Government Products | Singapore | Internship | Dec 31 |
+| [Graphic Design (Internship)](https://www.linkedin.com/jobs/view/graphic-design-internship-at-pt-bank-digital-bca-bca-digital-4506558858) | PT Bank Digital BCA (BCA Digital) | Jakarta, Indonesia | Volunteer | Dec 31 |
+| [Spring 2027: Industrial Design Co-op (January through June)](https://www.linkedin.com/jobs/view/spring-2027-industrial-design-co-op-january-through-june-at-sharkninja-4484458013) | SharkNinja | Needham, Massachusetts, United States | Volunteer | Dec 31 |
 
-[See all 46 roles in Product and Design](jobs/product-design.md)
+[See all 56 roles in Product and Design](jobs/product-design.md)
 
 ### Marketing and Communications
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
-| [Marketing Working Student Germany](https://www.linkedin.com/jobs/view/marketing-working-student-germany-at-allego-4497472010) | Allego | Berlin, Germany | Part-time | Dec 31 |
-| [Public Relations Intern](https://www.linkedin.com/jobs/view/public-relations-intern-at-atlantic-health-4506577804)<br><sub>$18.50-$28.88/hr</sub> | Atlantic Health | Morristown, New Jersey, United States | Volunteer | Dec 31 |
-| [Working Student (f/m/d) Marketing and Communications](https://www.linkedin.com/jobs/view/working-student-f-m-d-marketing-and-communications-at-nxp-semiconductors-4491195003) | NXP Semiconductors | Hamburg, Germany | Part-time | Dec 31 |
-| [Social Media Marketing Intern](https://www.linkedin.com/jobs/view/social-media-marketing-intern-at-pim-brands-4500489764) | PIM Brands | Park Ridge, New Jersey, United States | Volunteer | Dec 31 |
-| [Social Media Content Intern](https://www.linkedin.com/jobs/view/social-media-content-intern-at-recruitbots-ai-4506523967) | RecruitBots AI | India | Internship | Dec 31 |
-| [Social Media &amp; Community Marketing Intern](https://www.linkedin.com/jobs/view/social-media-community-marketing-intern-at-acadium-4497195970) | Acadium | Brazil | Internship | Dec 30 |
-| [Social Media Marketing Internship in Pune](https://www.linkedin.com/jobs/view/social-media-marketing-internship-in-pune-at-farmdidi-4507320416) | FarmDidi | Pune, Maharashtra, India | Internship | Dec 30 |
-| [Social Media Marketing Intern](https://www.linkedin.com/jobs/view/social-media-marketing-intern-at-smart-clicks-4506537072) | Smart Clicks | Lucknow, Uttar Pradesh, India | Internship | Dec 30 |
+| [Working Student for Quality Communications (d/f/m)](https://www.linkedin.com/jobs/view/working-student-for-quality-communications-d-f-m-at-airbus-defence-and-space-4497971380) | Airbus Defence and Space | Munich, Bavaria, Germany | Volunteer | Dec 31 |
+| [Social Media Manager (Intern)](https://www.linkedin.com/jobs/view/social-media-manager-intern-at-avant%C3%A9-4506550157) | AVANTÉ | United States | Other | Dec 31 |
+| [Social Media Creative Intern](https://www.linkedin.com/jobs/view/social-media-creative-intern-at-carousell-group-4492131537) | Carousell Group | Singapore | Internship | Dec 31 |
+| [INTERNSHIP JANUARY 2027 - DIGITAL/SOCIAL MEDIA INTERN (F/M)](https://www.linkedin.com/jobs/view/internship-january-2027-digital-social-media-intern-f-m-at-cartier-4491410348) | Cartier | Paris, Île-de-France, France | Full-time | Dec 31 |
+| [Marketing/Program Management Co-Op - Spring](https://www.linkedin.com/jobs/view/marketing-program-management-co-op-spring-at-hendrickson-4491754638) | Hendrickson | North Canton, Ohio, United States | Full-time | Dec 31 |
+| [Business Development, Marketing &amp; Communications Internship](https://www.linkedin.com/jobs/view/business-development-marketing-communications-internship-at-jitiba-4507819012) | JiTiBa | Arnhem, Gelderland, Netherlands | Internship | Dec 31 |
+| [Working Student (m/f/d) Content &amp; Channel Management](https://www.linkedin.com/jobs/view/working-student-m-f-d-content-channel-management-at-kws-group-4500407540) | KWS Group | Einbeck, Lower Saxony, Germany | Temporary | Dec 31 |
+| [Internship Communications](https://www.linkedin.com/jobs/view/internship-communications-at-legend-biotech-4481868831) | Legend Biotech | Ghent, Flemish Region, Belgium | Internship | Dec 31 |
 
-[See all 54 roles in Marketing and Communications](jobs/marketing-communications.md)
+[See all 64 roles in Marketing and Communications](jobs/marketing-communications.md)
 
 ### Finance and Accounting
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Long-term Internship - Tax Accounting](https://www.linkedin.com/jobs/view/long-term-internship-tax-accounting-at-airbus-aircraft-4497958858) | Airbus Aircraft | Herndon, Virginia, United States | Volunteer | Dec 31 |
+| [Finance &amp; Accounting Operations Intern](https://www.linkedin.com/jobs/view/finance-accounting-operations-intern-at-dalio-family-office-4507547105) | Dalio Family Office | Westport, Connecticut, United States | Volunteer | Dec 31 |
+| [Internship (Finance): EU Logistics Finance Intern](https://www.linkedin.com/jobs/view/internship-finance-eu-logistics-finance-intern-at-danone-4500265941) | Danone | Hoofddorp, North Holland, Netherlands | Full-time | Dec 31 |
+| [Analyst - Internal Audit, Assurance - Co-op/Intern - Fall 2027 - Toronto](https://www.linkedin.com/jobs/view/analyst-internal-audit-assurance-co-op-intern-fall-2027-toronto-at-deloitte-4498399946) | Deloitte | Toronto, Ontario, Canada | Full-time | Dec 31 |
+| [Finance and Accounting Internship - Summer 2027](https://www.linkedin.com/jobs/view/finance-and-accounting-internship-summer-2027-at-genuine-parts-company-4490124461) | Genuine Parts Company | Atlanta, Georgia, United States | Full-time | Dec 31 |
+| [Audit &amp; Tax Intern - Busy Season 2028](https://www.linkedin.com/jobs/view/audit-tax-intern-busy-season-2028-at-meaden-moore-4506559963)<br><sub>$30-$32/hr</sub> | Meaden &amp; Moore | Wooster, Ohio, United States <sub>+2 more</sub> | Internship | Dec 31 |
+| [Accounting Paid Internship](https://www.linkedin.com/jobs/view/accounting-paid-internship-at-ohio-cat-4413628132) | Ohio Cat | Broadview Heights, Ohio, United States | Internship | Dec 31 |
 | [Tax Analyst, Global Investment &amp; Innovation Incentives (Gi3) - Co-op/Intern 2027 - Vancouver](https://www.linkedin.com/jobs/view/tax-analyst-global-investment-innovation-incentives-gi3-co-op-intern-2027-vancouver-at-deloitte-4498717316) | Deloitte | Vancouver, British Columbia, Canada | Full-time | Dec 31 |
-| [Finance &amp; Accounting Intern](https://www.linkedin.com/jobs/view/finance-accounting-intern-at-echostar-corporation-4506553360) | EchoStar Corporation | Englewood, Colorado, United States | Internship | Dec 31 |
-| [Finance/Accounting Intern](https://www.linkedin.com/jobs/view/finance-accounting-intern-at-freudenberg-performance-materials-4505448499) | Freudenberg Performance Materials | Durham, North Carolina, United States | Full-time | Dec 31 |
-| [Intern, Finance &amp; Accounting](https://www.linkedin.com/jobs/view/intern-finance-accounting-at-hillphoenix-4482268864) | Hillphoenix | Conyers, Georgia, United States | Volunteer | Dec 31 |
-| [Tax &amp; Accounting Intern](https://www.linkedin.com/jobs/view/tax-accounting-intern-at-kruckeberg-company-llc-4506573587) | Kruckeberg &amp; Company, LLC | Amarillo, Texas, United States | Full-time | Dec 31 |
-| [Co-op Student, Finance](https://www.linkedin.com/jobs/view/co-op-student-finance-at-ontario-energy-board-4499626063) | Ontario Energy Board | Toronto, Ontario, Canada | Full-time | Dec 31 |
-| [Finance &amp; Accounting Manager Internship](https://www.linkedin.com/jobs/view/finance-accounting-manager-internship-at-procter-gamble-4458154773) | Procter &amp; Gamble | Cincinnati, Ohio, United States | Full-time | Dec 31 |
-| [Finance Accounting Intern](https://www.linkedin.com/jobs/view/finance-accounting-intern-at-afed-holdings-4506501793) | AFED Holdings | Cyberjaya, Selangor, Malaysia | Internship | Dec 30 |
 
-[See all 45 roles in Finance and Accounting](jobs/finance-accounting.md)
+[See all 52 roles in Finance and Accounting](jobs/finance-accounting.md)
 
 ### Business, Sales and Operations
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
-| [Supply Chain (Distribution) Internship](https://www.linkedin.com/jobs/view/supply-chain-distribution-internship-at-atlantic-health-4506575850)<br><sub>$18.50-$28.88/hr</sub> | Atlantic Health | Summit, New Jersey, United States | Volunteer | Dec 31 |
-| [Intern - Supply Chain](https://www.linkedin.com/jobs/view/intern-supply-chain-at-coherent-corp-4476162356) | Coherent Corp. | Singapore | Full-time | Dec 31 |
-| [Technology Strategy - Winter 2027 Co-op/Intern](https://www.linkedin.com/jobs/view/technology-strategy-winter-2027-co-op-intern-at-definity-financial-4492211274) | Definity Financial | Toronto, Ontario, Canada | Full-time | Dec 31 |
-| [Supply Chain Internship](https://www.linkedin.com/jobs/view/supply-chain-internship-at-luxasia-4491810182) | LUXASIA | Kuala Lumpur, Malaysia | Full-time | Dec 31 |
-| [Working Student Sales Partner](https://www.linkedin.com/jobs/view/working-student-sales-partner-at-rhives-technologies-4506575750) | Rhives Technologies | Karnataka, India | Contract | Dec 31 |
-| [Working Student - Sales](https://www.linkedin.com/jobs/view/working-student-sales-at-suntory-global-spirits-4500421965) | Suntory Global Spirits | Frankfurt, Hesse, Germany | Full-time | Dec 31 |
-| [Supply Chain Intern](https://www.linkedin.com/jobs/view/supply-chain-intern-at-cowboy-space-corporation-4507310919) | Cowboy Space Corporation | Kent, Washington, United States | Full-time | Dec 30 |
-| [Intern, Supply Chain &amp; Operations - Brecksville, OH](https://www.linkedin.com/jobs/view/intern-supply-chain-operations-brecksville-oh-at-curtiss-wright-corporation-4497455553) | Curtiss-Wright Corporation | Cleveland, United States | Full-time | Dec 30 |
+| [Sales Engineering Co-Op](https://www.linkedin.com/jobs/view/sales-engineering-co-op-at-acceldata-4412445712) | Acceldata | Kitchener, Ontario, Canada | Internship | Dec 31 |
+| [Sales and Supply Chain Intern (Summer 2027)](https://www.linkedin.com/jobs/view/sales-and-supply-chain-intern-summer-2027-at-amrize-4473677545)<br><sub>$20-$26/hr</sub> | Amrize | Saint Paul, Minnesota, United States | Internship | Dec 31 |
+| [Construction Project Manager Intern or Co-Op (Summer 2027)](https://www.linkedin.com/jobs/view/construction-project-manager-intern-or-co-op-summer-2027-at-arco-design-build-4457146346) | ARCO Design/Build | Atlanta, Georgia, United States | Volunteer | Dec 31 |
+| [ECJV - Supply Chain Intern](https://www.linkedin.com/jobs/view/ecjv-supply-chain-intern-at-cummins-inc-4491896668) | Cummins Inc. | Galesburg, Michigan, United States | Volunteer | Dec 31 |
+| [2027 Summer Undergraduate Project Management Intern/Co-op (R20393)](https://www.linkedin.com/jobs/view/2027-summer-undergraduate-project-management-intern-co-op-r20393-at-mks-inc-4463882082)<br><sub>$25/hr</sub> | MKS Inc. | Irvine, California, United States | Volunteer | Dec 31 |
+| [Summer University Intern, Supply Chain](https://www.linkedin.com/jobs/view/summer-university-intern-supply-chain-at-parker-hannifin-4507567178) | Parker Hannifin | Devens, Massachusetts, United States | Full-time | Dec 31 |
+| [Supply Chain Planning Intern](https://www.linkedin.com/jobs/view/supply-chain-planning-intern-at-pim-brands-4500494267) | PIM Brands | Park Ridge, New Jersey, United States | Volunteer | Dec 31 |
+| [Supply Chain Intern 2027](https://www.linkedin.com/jobs/view/supply-chain-intern-2027-at-rehlko-4492209293) | Rehlko | Sheboygan, Wisconsin, United States | Full-time | Dec 31 |
 
-[See all 41 roles in Business, Sales and Operations](jobs/business-operations.md)
+[See all 51 roles in Business, Sales and Operations](jobs/business-operations.md)
 
 ### People and HR
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
-| [Corporate Intern - Human Resources - Talent Management](https://www.linkedin.com/jobs/view/corporate-intern-human-resources-talent-management-at-border-states-4490953651) | Border States | Fargo, North Dakota, United States | Volunteer | Dec 31 |
-| [Human Resources Internship](https://www.linkedin.com/jobs/view/human-resources-internship-at-molex-4498329546) | Molex | Lisle, Illinois, United States | Full-time | Dec 31 |
-| [Human Resources Intern](https://www.linkedin.com/jobs/view/human-resources-intern-at-oesl-automotive-4498712536) | OESL-Automotive | Delicias, Chihuahua, Mexico | Full-time | Dec 31 |
-| [Intern- Human Resources](https://www.linkedin.com/jobs/view/intern-human-resources-at-the-ritz-carlton-hotel-company-l-l-c-4506581401) | The Ritz-Carlton Hotel Company, L.L.C. | Abu Dhabi, United Arab Emirates | Full-time | Dec 31 |
-| [Human Resources Intern](https://www.linkedin.com/jobs/view/human-resources-intern-at-wuxi-xdc-4506585687) | WuXi XDC | Tuas, West Region, Singapore | Internship | Dec 31 |
-| [Talent Acquisition Co-op](https://www.linkedin.com/jobs/view/talent-acquisition-co-op-at-dana-incorporated-4499898814) | Dana Incorporated | Novi, Michigan, United States | Full-time | Dec 30 |
-| [Human Resources Intern](https://www.linkedin.com/jobs/view/human-resources-intern-at-motion-education-pvt-ltd-4506530344) | Motion Education Pvt Ltd | Kota, Rajasthan, India | Full-time | Dec 30 |
-| [Human Resources (HR) Internship in Mumbai](https://www.linkedin.com/jobs/view/human-resources-hr-internship-in-mumbai-at-reflex-realty-llp-4507317595) | Reflex Realty LLP | Mumbai, India | Internship | Dec 30 |
+| [Recruiting Intern](https://www.linkedin.com/jobs/view/recruiting-intern-at-career-launch-tech-initiative-4506598015) | Career Launch Tech Initiative | Los Angeles, California, United States | Volunteer | Dec 31 |
+| [Intern, Human Resources Services](https://www.linkedin.com/jobs/view/intern-human-resources-services-at-constellation-brands-4491102489) | Constellation Brands | Rochester, New York, United States | Full-time | Dec 31 |
+| [Thailand Campus Hiring - Human Resources Internship](https://www.linkedin.com/jobs/view/thailand-campus-hiring-human-resources-internship-at-exxonmobil-4479257961) | ExxonMobil | Bangkok, Thailand | Full-time | Dec 31 |
+| [Intern/Trainee - Human Resources](https://www.linkedin.com/jobs/view/intern-trainee-human-resources-at-hyatt-regency-4476327146) | Hyatt Regency | Hong Kong | Full-time | Dec 31 |
+| [Internship/Stage Human Resources](https://www.linkedin.com/jobs/view/internship-stage-human-resources-at-jde-peet-s-4480359312) | JDE Peet's | Brussels, Brussels Region, Belgium | Full-time | Dec 31 |
+| [HR Intern - Talent Acquisition](https://www.linkedin.com/jobs/view/hr-intern-talent-acquisition-at-nxp-semiconductors-4491191153) | NXP Semiconductors | Kuala Lumpur, Malaysia | Full-time | Dec 31 |
+| [EMEA People/HR Internship](https://www.linkedin.com/jobs/view/emea-people-hr-internship-at-oliver-the-brandtech-group-4474960696) | OLIVER \| The Brandtech Group | Durban, KwaZulu-Natal, South Africa | Volunteer | Dec 31 |
+| [People Services (HR Analytics) Intern](https://www.linkedin.com/jobs/view/people-services-hr-analytics-intern-at-simplot-company-4506564887) | Simplot Company | Boise, Idaho, United States | Volunteer | Dec 31 |
 
-[See all 49 roles in People and HR](jobs/people-hr.md)
+[See all 59 roles in People and HR](jobs/people-hr.md)
 
 ### Research and Science
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [2027 PDS&amp;T Bioassay Scientist Co-Op (June - Dec)](https://www.linkedin.com/jobs/view/2027-pds-t-bioassay-scientist-co-op-june-dec-at-abbvie-4483271213)<br><sub>$58.7k-$103.5k/yr</sub> | AbbVie | Irvine, California, United States | Full-time | Dec 31 |
+| [Data Scientist, Research Intern, PhD, Summer 2027](https://www.linkedin.com/jobs/view/data-scientist-research-intern-phd-summer-2027-at-google-4465768592) | Google | Boulder, Colorado, United States | Internship | Dec 31 |
+| [Research Internship — RL](https://www.linkedin.com/jobs/view/research-internship-%E2%80%94-rl-at-jobverse-io-4507550536) | Jobverse.io | New York, United States | Internship | Dec 31 |
+| [Intern- Data Scientist](https://www.linkedin.com/jobs/view/intern-data-scientist-at-micron-technology-4499353346) | Micron Technology | Singapore | Full-time | Dec 31 |
+| [Cleanliness laboratory engineer intern](https://www.linkedin.com/jobs/view/cleanliness-laboratory-engineer-intern-at-schaeffler-4484023917) | Schaeffler | Debrecen, Hajdú-Bihar, Hungary | Part-time | Dec 31 |
+| [Research Scientist Intern (Enterprise AI Agent) - 2027 Start](https://www.linkedin.com/jobs/view/research-scientist-intern-enterprise-ai-agent-2027-start-at-tiktok-usds-joint-venture-4474047193) | TikTok USDS Joint Venture | San Jose, California, United States | Internship | Dec 31 |
+| [Mechanical Laboratory Intern](https://www.linkedin.com/jobs/view/mechanical-laboratory-intern-at-ul-solutions-4417948556) | UL Solutions | Carugate, Lombardy, Italy | Volunteer | Dec 31 |
 | [Clinical &amp; Global Health Research Internship (Remote)](https://www.linkedin.com/jobs/view/clinical-global-health-research-internship-remote-at-international-health-alliance-4506544004) | International Health Alliance | United States | Internship | Dec 31 |
-| [Research Scientist Intern, Robotics](https://www.linkedin.com/jobs/view/research-scientist-intern-robotics-at-meta-4481869782) | Meta | Burlingame, California, United States | Full-time | Dec 31 |
-| [Research Scientist Intern, Search (PhD)](https://www.linkedin.com/jobs/view/research-scientist-intern-search-phd-at-meta-4482274552) | Meta | Menlo Park, California, United States | Full-time | Dec 31 |
-| [Working Student, Laboratory (m/f/d)](https://www.linkedin.com/jobs/view/working-student-laboratory-m-f-d-at-west-pharmaceutical-services-4500429192) | West Pharmaceutical Services | Stolberg, North Rhine-Westphalia, Germany | Full-time | Dec 31 |
-| [Process Scientist, Material and Analytical Sciences Co-Op](https://www.linkedin.com/jobs/view/process-scientist-material-and-analytical-sciences-co-op-at-boehringer-ingelheim-4490123690) | Boehringer Ingelheim | Ridgefield, Connecticut, United States | Full-time | Dec 30 |
-| [Clinical &amp; Global Health Research Internship Abroad](https://www.linkedin.com/jobs/view/clinical-global-health-research-internship-abroad-at-international-health-alliance-4506532636) | International Health Alliance | United States | Internship | Dec 30 |
-| [Computational Chemistry/Biophysics Internship](https://www.linkedin.com/jobs/view/computational-chemistry-biophysics-internship-at-boehringer-ingelheim-4490136251) | Boehringer Ingelheim | Ridgefield, Connecticut, United States | Full-time | Dec 30 |
-| [R&amp;D Process Research Co-Op (Spring-Summer 2027)](https://www.linkedin.com/jobs/view/r-d-process-research-co-op-spring-summer-2027-at-cytiva-4499488568) | Cytiva | Pensacola, Florida, United States | Full-time | Dec 30 |
 
-[See all 41 roles in Research and Science](jobs/research-science.md)
+[See all 48 roles in Research and Science](jobs/research-science.md)
 
 ### Legal and Policy
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
-| [Legal Intern](https://www.linkedin.com/jobs/view/legal-intern-at-fellowes-brands-4503221519) | Fellowes Brands | Itasca, Illinois, United States | Other | Dec 31 |
-| [Legal &amp; Compliance Intern (f/m/x)](https://www.linkedin.com/jobs/view/legal-compliance-intern-f-m-x-at-hellofresh-4471633281) | HelloFresh | Amsterdam, North Holland, Netherlands | Full-time | Dec 31 |
-| [Intern, Legal](https://www.linkedin.com/jobs/view/intern-legal-at-intuitive-machines-4500494087) | Intuitive Machines | Palo Alto, California, United States | Full-time | Dec 31 |
-| [Legal Intern](https://www.linkedin.com/jobs/view/legal-intern-at-minitab-4491795315) | Minitab | State College, Pennsylvania, United States | Internship | Dec 31 |
-| [Internship- Legal](https://www.linkedin.com/jobs/view/internship-legal-at-park-national-bank-4483271210) | Park National Bank | Newark, Ohio, United States | Part-time | Dec 31 |
-| [Legal &amp; Compliance Intern](https://www.linkedin.com/jobs/view/legal-compliance-intern-at-roche-4500663188) | Roche | Shanghai, China | Full-time | Dec 31 |
-| [Working Student (f/m/d) - SAP iXp Intern - Compliance Learning](https://www.linkedin.com/jobs/view/working-student-f-m-d-sap-ixp-intern-compliance-learning-at-sap-4499347135) | SAP | Walldorf, Baden-Württemberg, Germany | Part-time | Dec 31 |
-| [Legal Advisor Litigation Intern Legal Research Intern Legal Assistant Law Intern Junior Legal Associate](https://www.linkedin.com/jobs/view/legal-advisor-%0Alitigation-intern%0Alegal-research-intern%0Alegal-assistant%0Alaw-intern%0Ajunior-legal-associate-at-earners-comminity-4506531669) | Earners comminity | Motihari, Bihar, India | Full-time | Dec 30 |
+| [O&amp;M Regulatory Compliance Internship](https://www.linkedin.com/jobs/view/o-m-regulatory-compliance-internship-at-acciona-energ%C3%ADa-4499363894) | ACCIONA Energía | Illinois, United States | Internship | Dec 31 |
+| [2027 Summer Law Intern - R&amp;D, Regulatory &amp; Commercial Law](https://www.linkedin.com/jobs/view/2027-summer-law-intern-r-d-regulatory-commercial-law-at-biospace-4507581102) | BioSpace | Sleepy Hollow, New York, United States | Volunteer | Dec 31 |
+| [Compliance Analyst Intern](https://www.linkedin.com/jobs/view/compliance-analyst-intern-at-fair-grounds-race-course-slots-4492106850) | Fair Grounds Race Course &amp; Slots | New Orleans, Louisiana, United States | Internship | Dec 31 |
+| [Legal Intern- Summer 2027](https://www.linkedin.com/jobs/view/legal-intern-summer-2027-at-general-atomics-4476134380) | General Atomics | San Diego, California, United States | Full-time | Dec 31 |
+| [Release Compliance Intern](https://www.linkedin.com/jobs/view/release-compliance-intern-at-guidewire-software-4500280034) | Guidewire Software | Bengaluru, Karnataka, India | Full-time | Dec 31 |
+| [Education Policy Intern (Spring 2027)](https://www.linkedin.com/jobs/view/education-policy-intern-spring-2027-at-national-education-association-4500025872) | National Education Association | Washington, District of Columbia, United States | Part-time | Dec 31 |
+| [Summer Intern - Legal](https://www.linkedin.com/jobs/view/summer-intern-legal-at-westinghouse-electric-company-4491427987) | Westinghouse Electric Company | Cranberry Township, Pennsylvania, United States | Volunteer | Dec 31 |
+| [Privacy &amp; Compliance Intern](https://www.linkedin.com/jobs/view/privacy-compliance-intern-at-whitelab-4500406684) | Whitelab | Milan, Lombardy, Italy | Internship | Dec 31 |
 
-[See all 47 roles in Legal and Policy](jobs/legal-policy.md)
+[See all 57 roles in Legal and Policy](jobs/legal-policy.md)
 
 ### More Internships
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
-| [Co-op intern](https://www.linkedin.com/jobs/view/co-op-intern-at-apex-group-ltd-4455887764) | Apex Group Ltd | Riyadh, Saudi Arabia | Full-time | Dec 31 |
-| [Student Co-op or Intern](https://www.linkedin.com/jobs/view/student-co-op-or-intern-at-crown-equipment-corporation-4491599948) | Crown Equipment Corporation | Newnan, Georgia, United States | Full-time | Dec 31 |
-| [Working Student](https://www.linkedin.com/jobs/view/working-student-at-dla-piper-4447519646) | DLA Piper | Amsterdam, North Holland, Netherlands | Part-time | Dec 31 |
-| [Co-op/intern - Environmental Engineer](https://www.linkedin.com/jobs/view/co-op-intern-environmental-engineer-at-gerdau-north-america-4474409869) | Gerdau North America | Selkirk, Manitoba, Canada | Volunteer | Dec 31 |
-| [Food Safety &amp; Quality 2027 Intern/Co-Op](https://www.linkedin.com/jobs/view/food-safety-quality-2027-intern-co-op-at-hp-hood-llc-4491316535) | HP Hood LLC | Wilmington, Massachusetts, United States | Volunteer | Dec 31 |
-| [Architectural Co-op](https://www.linkedin.com/jobs/view/architectural-co-op-at-kzf-design-4491561150) | KZF Design | Cincinnati, Ohio, United States | Internship | Dec 31 |
-| [Process Engineering Co-op/Intern](https://www.linkedin.com/jobs/view/process-engineering-co-op-intern-at-lsb-industries-inc-4483240349) | LSB Industries, Inc. | Oklahoma City, Oklahoma, United States | Volunteer | Dec 31 |
-| [Summer 2027 Internship/Co-Op (Engineering) - 518918](https://www.linkedin.com/jobs/view/summer-2027-internship-co-op-engineering-518918-at-tennessee-valley-authority-4474245851) | Tennessee Valley Authority | Chattanooga, Tennessee, United States | Temporary | Dec 31 |
+| [Supplier Development Co-Op](https://www.linkedin.com/jobs/view/supplier-development-co-op-at-boston-dynamics-4500429245) | Boston Dynamics | Waltham, Massachusetts, United States | Volunteer | Dec 31 |
+| [Quality Engineering Co-op](https://www.linkedin.com/jobs/view/quality-engineering-co-op-at-crane-chempharma-energy-4506567706) | Crane ChemPharma &amp; Energy | Spartanburg, South Carolina, United States | Full-time | Dec 31 |
+| [Controls Engineer - Co-Op](https://www.linkedin.com/jobs/view/controls-engineer-co-op-at-dematic-4481470854) | Dematic | Grand Rapids, Michigan, United States | Full-time | Dec 31 |
+| [Water/Wastewater/Water Resources Intern/Co-Op](https://www.linkedin.com/jobs/view/water-wastewater-water-resources-intern-co-op-at-hdr-4473988574) | HDR | Asheville, North Carolina, United States <sub>+1 more</sub> | Full-time | Dec 31 |
+| [Production Engineering Co-op](https://www.linkedin.com/jobs/view/production-engineering-co-op-at-syensqo-4500464748) | Syensqo | West Deptford, New Jersey, United States | Full-time | Dec 31 |
+| [Co-op - Computational Lab](https://wd5.myworkdaysite.com/recruiting/vhr_unither/External/job/Silver-Spring-MD/Co-op---Computational-Lab_R04721/apply?source=LinkedIn) | United Therapeutics Corporation | Silver Spring, Maryland, United States | Part-time | Dec 31 |
+| [Co-op - Aquatics (Spring)](https://www.linkedin.com/jobs/view/co-op-aquatics-spring-at-weston-sampson-4482219366)<br><sub>$22-$26/hr</sub> | Weston &amp; Sampson | Wilmington, Massachusetts, United States | Internship | Dec 31 |
+| [Co-op - Aquatics (Summer)](https://www.linkedin.com/jobs/view/co-op-aquatics-summer-at-weston-sampson-4482204893)<br><sub>$22-$26/hr</sub> | Weston &amp; Sampson | Wilmington, Massachusetts, United States | Internship | Dec 31 |
 
-[See all 35 roles in More Internships](jobs/more-internships.md)
+[See all 43 roles in More Internships](jobs/more-internships.md)
 <!-- END:latest -->
 
 ## How it works

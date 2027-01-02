@@ -1,11 +1,19 @@
 # More Internships
 
-Open internships in this category: 35. Newest first. Updated January 1, 2027.
+Open internships in this category: 43. Newest first. Updated January 2, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Supplier Development Co-Op](https://www.linkedin.com/jobs/view/supplier-development-co-op-at-boston-dynamics-4500429245) | Boston Dynamics | Waltham, Massachusetts, United States | Volunteer | Dec 31 |
+| [Quality Engineering Co-op](https://www.linkedin.com/jobs/view/quality-engineering-co-op-at-crane-chempharma-energy-4506567706) | Crane ChemPharma &amp; Energy | Spartanburg, South Carolina, United States | Full-time | Dec 31 |
+| [Controls Engineer - Co-Op](https://www.linkedin.com/jobs/view/controls-engineer-co-op-at-dematic-4481470854) | Dematic | Grand Rapids, Michigan, United States | Full-time | Dec 31 |
+| [Water/Wastewater/Water Resources Intern/Co-Op](https://www.linkedin.com/jobs/view/water-wastewater-water-resources-intern-co-op-at-hdr-4473988574) | HDR | Asheville, North Carolina, United States <sub>+1 more</sub> | Full-time | Dec 31 |
+| [Production Engineering Co-op](https://www.linkedin.com/jobs/view/production-engineering-co-op-at-syensqo-4500464748) | Syensqo | West Deptford, New Jersey, United States | Full-time | Dec 31 |
+| [Co-op - Computational Lab](https://wd5.myworkdaysite.com/recruiting/vhr_unither/External/job/Silver-Spring-MD/Co-op---Computational-Lab_R04721/apply?source=LinkedIn) | United Therapeutics Corporation | Silver Spring, Maryland, United States | Part-time | Dec 31 |
+| [Co-op - Aquatics (Spring)](https://www.linkedin.com/jobs/view/co-op-aquatics-spring-at-weston-sampson-4482219366)<br><sub>$22-$26/hr</sub> | Weston &amp; Sampson | Wilmington, Massachusetts, United States | Internship | Dec 31 |
+| [Co-op - Aquatics (Summer)](https://www.linkedin.com/jobs/view/co-op-aquatics-summer-at-weston-sampson-4482204893)<br><sub>$22-$26/hr</sub> | Weston &amp; Sampson | Wilmington, Massachusetts, United States | Internship | Dec 31 |
 | [Co-op intern](https://www.linkedin.com/jobs/view/co-op-intern-at-apex-group-ltd-4455887764) | Apex Group Ltd | Riyadh, Saudi Arabia | Full-time | Dec 31 |
 | [Student Co-op or Intern](https://www.linkedin.com/jobs/view/student-co-op-or-intern-at-crown-equipment-corporation-4491599948) | Crown Equipment Corporation | Newnan, Georgia, United States | Full-time | Dec 31 |
 | [Working Student](https://www.linkedin.com/jobs/view/working-student-at-dla-piper-4447519646) | DLA Piper | Amsterdam, North Holland, Netherlands | Part-time | Dec 31 |

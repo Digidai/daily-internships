@@ -1,91 +1,91 @@
 {
   "topic": "Daily Internships",
   "source": "Metix AI (https://metix.ai)",
-  "updated": "2027-01-01",
-  "latest_batch": "2027-01-01",
-  "open_roles": 480,
-  "added_in_latest_batch": 94,
-  "companies": 386,
-  "countries": 39,
+  "updated": "2027-01-02",
+  "latest_batch": "2027-01-02",
+  "open_roles": 576,
+  "added_in_latest_batch": 96,
+  "companies": 451,
+  "countries": 41,
   "lookback_days": 2,
   "retention_days": 21,
   "categories": [
     {
       "slug": "data-ai",
       "name": "Data and AI",
-      "open_roles": 52,
-      "added_in_latest_batch": 10,
-      "market_postings": 310
+      "open_roles": 59,
+      "added_in_latest_batch": 7,
+      "market_postings": 142
     },
     {
       "slug": "software-engineering",
       "name": "Software Engineering",
-      "open_roles": 42,
-      "added_in_latest_batch": 6,
-      "market_postings": 281
+      "open_roles": 51,
+      "added_in_latest_batch": 9,
+      "market_postings": 134
     },
     {
       "slug": "hardware-engineering",
       "name": "Hardware and Engineering",
-      "open_roles": 28,
-      "added_in_latest_batch": 5,
-      "market_postings": 954
+      "open_roles": 36,
+      "added_in_latest_batch": 8,
+      "market_postings": 496
     },
     {
       "slug": "product-design",
       "name": "Product and Design",
-      "open_roles": 46,
+      "open_roles": 56,
       "added_in_latest_batch": 10,
-      "market_postings": 191
+      "market_postings": 90
     },
     {
       "slug": "marketing-communications",
       "name": "Marketing and Communications",
-      "open_roles": 54,
+      "open_roles": 64,
       "added_in_latest_batch": 10,
-      "market_postings": 210
+      "market_postings": 104
     },
     {
       "slug": "finance-accounting",
       "name": "Finance and Accounting",
-      "open_roles": 45,
-      "added_in_latest_batch": 10,
-      "market_postings": 293
+      "open_roles": 52,
+      "added_in_latest_batch": 7,
+      "market_postings": 154
     },
     {
       "slug": "business-operations",
       "name": "Business, Sales and Operations",
-      "open_roles": 41,
-      "added_in_latest_batch": 9,
-      "market_postings": 716
+      "open_roles": 51,
+      "added_in_latest_batch": 10,
+      "market_postings": 374
     },
     {
       "slug": "people-hr",
       "name": "People and HR",
-      "open_roles": 49,
-      "added_in_latest_batch": 9,
-      "market_postings": 115
+      "open_roles": 59,
+      "added_in_latest_batch": 10,
+      "market_postings": 54
     },
     {
       "slug": "research-science",
       "name": "Research and Science",
-      "open_roles": 41,
-      "added_in_latest_batch": 6,
-      "market_postings": 140
+      "open_roles": 48,
+      "added_in_latest_batch": 7,
+      "market_postings": 78
     },
     {
       "slug": "legal-policy",
       "name": "Legal and Policy",
-      "open_roles": 47,
-      "added_in_latest_batch": 9,
-      "market_postings": 71
+      "open_roles": 57,
+      "added_in_latest_batch": 10,
+      "market_postings": 38
     },
     {
       "slug": "more-internships",
       "name": "More Internships",
-      "open_roles": 35,
-      "added_in_latest_batch": 10,
-      "market_postings": 7759
+      "open_roles": 43,
+      "added_in_latest_batch": 8,
+      "market_postings": 4337
     }
   ]
 }

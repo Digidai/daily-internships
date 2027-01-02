@@ -1,11 +1,20 @@
 # Software Engineering
 
-Open internships in this category: 42. Newest first. Updated January 1, 2027.
+Open internships in this category: 51. Newest first. Updated January 2, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Working Student Software Engineer m/f/d](https://www.linkedin.com/jobs/view/working-student-software-engineer-m-f-d-at-atoss-software-se-4491185738) | ATOSS Software SE | Hamburg, Germany | Full-time | Dec 31 |
+| [Intern, DevOps - Stagiaire, DevOps](https://www.linkedin.com/jobs/view/intern-devops-stagiaire-devops-at-autodesk-4492853361) | Autodesk | Montreal, Quebec, Canada | Full-time | Dec 31 |
+| [Software Engineering Co-Op (Jan-Aug 2027)](https://www.linkedin.com/jobs/view/software-engineering-co-op-jan-aug-2027-at-emerson-4467099830) | Emerson | Eden Prairie, Minnesota, United States | Full-time | Dec 31 |
+| [Internship - Software Developer (f/m/x)](https://www.linkedin.com/jobs/view/internship-software-developer-f-m-x-at-ibm-4473654506) | IBM | Ehningen, Baden-Württemberg, Germany | Full-time | Dec 31 |
+| [Summer 2027: Software Engineering Intern - Cybersecurity](https://www.linkedin.com/jobs/view/summer-2027-software-engineering-intern-cybersecurity-at-intuit-4467715984) | Intuit | Mountain View, California, United States | Volunteer | Dec 31 |
+| [Summer 2027: Software Engineering Intern - Full Stack](https://www.linkedin.com/jobs/view/summer-2027-software-engineering-intern-full-stack-at-intuit-4467725071) | Intuit | Atlanta, Georgia, United States | Volunteer | Dec 31 |
+| [Backend Engineering Internship](https://www.linkedin.com/jobs/view/backend-engineering-internship-at-liablix-4506584095) | Liablix | Bologna, Emilia-Romagna, Italy | Volunteer | Dec 31 |
+| [Intern - Software Engineer, DevOps (NTD)](https://www.linkedin.com/jobs/view/intern-software-engineer-devops-ntd-at-nintendo-4484756950) | Nintendo | Redmond, Washington, United States | Internship | Dec 31 |
+| [Working student IT Communication &amp; Tech Enablement (m/f/d)](https://www.linkedin.com/jobs/view/working-student-it-communication-tech-enablement-m-f-d-at-sgb-smit-group-4490457953) | SGB-SMIT Group | Regensburg, Bavaria, Germany | Full-time | Dec 31 |
 | [Software Development Engineer Intern/Co-Op, ROBOTICS - 2027](https://www.linkedin.com/jobs/view/software-development-engineer-intern-co-op-robotics-2027-at-amazon-4463351089) | Amazon | Austin, Texas, United States <sub>+4 more</sub> | Full-time | Dec 31 |
 | [Backend Developer Intern](https://www.linkedin.com/jobs/view/backend-developer-intern-at-eulerity-4459902149) | Eulerity | New York City, New York, United States | Volunteer | Dec 31 |
 | [Working Student IT-On-Site Support Germany](https://www.linkedin.com/jobs/view/working-student-it-on-site-support-germany-at-lixil-4500681870) | LIXIL | Düsseldorf, North Rhine-Westphalia, Germany | Part-time | Dec 31 |

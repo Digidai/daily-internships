@@ -1,11 +1,21 @@
 # Legal and Policy
 
-Open internships in this category: 47. Newest first. Updated January 1, 2027.
+Open internships in this category: 57. Newest first. Updated January 2, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [O&amp;M Regulatory Compliance Internship](https://www.linkedin.com/jobs/view/o-m-regulatory-compliance-internship-at-acciona-energ%C3%ADa-4499363894) | ACCIONA Energía | Illinois, United States | Internship | Dec 31 |
+| [2027 Summer Law Intern - R&amp;D, Regulatory &amp; Commercial Law](https://www.linkedin.com/jobs/view/2027-summer-law-intern-r-d-regulatory-commercial-law-at-biospace-4507581102) | BioSpace | Sleepy Hollow, New York, United States | Volunteer | Dec 31 |
+| [Compliance Analyst Intern](https://www.linkedin.com/jobs/view/compliance-analyst-intern-at-fair-grounds-race-course-slots-4492106850) | Fair Grounds Race Course &amp; Slots | New Orleans, Louisiana, United States | Internship | Dec 31 |
+| [Legal Intern- Summer 2027](https://www.linkedin.com/jobs/view/legal-intern-summer-2027-at-general-atomics-4476134380) | General Atomics | San Diego, California, United States | Full-time | Dec 31 |
+| [Release Compliance Intern](https://www.linkedin.com/jobs/view/release-compliance-intern-at-guidewire-software-4500280034) | Guidewire Software | Bengaluru, Karnataka, India | Full-time | Dec 31 |
+| [Education Policy Intern (Spring 2027)](https://www.linkedin.com/jobs/view/education-policy-intern-spring-2027-at-national-education-association-4500025872) | National Education Association | Washington, District of Columbia, United States | Part-time | Dec 31 |
+| [Summer Intern - Legal](https://www.linkedin.com/jobs/view/summer-intern-legal-at-westinghouse-electric-company-4491427987) | Westinghouse Electric Company | Cranberry Township, Pennsylvania, United States | Volunteer | Dec 31 |
+| [Privacy &amp; Compliance Intern](https://www.linkedin.com/jobs/view/privacy-compliance-intern-at-whitelab-4500406684) | Whitelab | Milan, Lombardy, Italy | Internship | Dec 31 |
+| [Compliance Intern, KYC](https://www.linkedin.com/jobs/view/compliance-intern-kyc-at-youtrip-4484438440) | YouTrip | Singapore | Full-time | Dec 31 |
+| [Legal Summer Intern](https://www.linkedin.com/jobs/view/legal-summer-intern-at-yum%21-brands-4490817145) | Yum! Brands | Louisville, Kentucky, United States | Full-time | Dec 31 |
 | [Legal Intern](https://www.linkedin.com/jobs/view/legal-intern-at-fellowes-brands-4503221519) | Fellowes Brands | Itasca, Illinois, United States | Other | Dec 31 |
 | [Legal &amp; Compliance Intern (f/m/x)](https://www.linkedin.com/jobs/view/legal-compliance-intern-f-m-x-at-hellofresh-4471633281) | HelloFresh | Amsterdam, North Holland, Netherlands | Full-time | Dec 31 |
 | [Intern, Legal](https://www.linkedin.com/jobs/view/intern-legal-at-intuitive-machines-4500494087) | Intuitive Machines | Palo Alto, California, United States | Full-time | Dec 31 |

@@ -1,11 +1,21 @@
 # People and HR
 
-Open internships in this category: 49. Newest first. Updated January 1, 2027.
+Open internships in this category: 59. Newest first. Updated January 2, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Recruiting Intern](https://www.linkedin.com/jobs/view/recruiting-intern-at-career-launch-tech-initiative-4506598015) | Career Launch Tech Initiative | Los Angeles, California, United States | Volunteer | Dec 31 |
+| [Intern, Human Resources Services](https://www.linkedin.com/jobs/view/intern-human-resources-services-at-constellation-brands-4491102489) | Constellation Brands | Rochester, New York, United States | Full-time | Dec 31 |
+| [Thailand Campus Hiring - Human Resources Internship](https://www.linkedin.com/jobs/view/thailand-campus-hiring-human-resources-internship-at-exxonmobil-4479257961) | ExxonMobil | Bangkok, Thailand | Full-time | Dec 31 |
+| [Intern/Trainee - Human Resources](https://www.linkedin.com/jobs/view/intern-trainee-human-resources-at-hyatt-regency-4476327146) | Hyatt Regency | Hong Kong | Full-time | Dec 31 |
+| [Internship/Stage Human Resources](https://www.linkedin.com/jobs/view/internship-stage-human-resources-at-jde-peet-s-4480359312) | JDE Peet's | Brussels, Brussels Region, Belgium | Full-time | Dec 31 |
+| [HR Intern - Talent Acquisition](https://www.linkedin.com/jobs/view/hr-intern-talent-acquisition-at-nxp-semiconductors-4491191153) | NXP Semiconductors | Kuala Lumpur, Malaysia | Full-time | Dec 31 |
+| [EMEA People/HR Internship](https://www.linkedin.com/jobs/view/emea-people-hr-internship-at-oliver-the-brandtech-group-4474960696) | OLIVER \| The Brandtech Group | Durban, KwaZulu-Natal, South Africa | Volunteer | Dec 31 |
+| [People Services (HR Analytics) Intern](https://www.linkedin.com/jobs/view/people-services-hr-analytics-intern-at-simplot-company-4506564887) | Simplot Company | Boise, Idaho, United States | Volunteer | Dec 31 |
+| [SGE Executive Recruiting Co-op with Drexel University](https://www.linkedin.com/jobs/view/sge-executive-recruiting-co-op-with-drexel-university-at-susquehanna-international-group-4482268105) | Susquehanna International Group | Bala Cynwyd, Pennsylvania, United States | Full-time | Dec 31 |
+| [Human Resources Internship - Summer 2027](https://www.linkedin.com/jobs/view/human-resources-internship-summer-2027-at-uline-4506574782) | Uline | Pleasant Prairie, Wisconsin, United States | Internship | Dec 31 |
 | [Corporate Intern - Human Resources - Talent Management](https://www.linkedin.com/jobs/view/corporate-intern-human-resources-talent-management-at-border-states-4490953651) | Border States | Fargo, North Dakota, United States | Volunteer | Dec 31 |
 | [Human Resources Internship](https://www.linkedin.com/jobs/view/human-resources-internship-at-molex-4498329546) | Molex | Lisle, Illinois, United States | Full-time | Dec 31 |
 | [Human Resources Intern](https://www.linkedin.com/jobs/view/human-resources-intern-at-oesl-automotive-4498712536) | OESL-Automotive | Delicias, Chihuahua, Mexico | Full-time | Dec 31 |

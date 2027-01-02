@@ -1,11 +1,21 @@
 # Business, Sales and Operations
 
-Open internships in this category: 41. Newest first. Updated January 1, 2027.
+Open internships in this category: 51. Newest first. Updated January 2, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Sales Engineering Co-Op](https://www.linkedin.com/jobs/view/sales-engineering-co-op-at-acceldata-4412445712) | Acceldata | Kitchener, Ontario, Canada | Internship | Dec 31 |
+| [Sales and Supply Chain Intern (Summer 2027)](https://www.linkedin.com/jobs/view/sales-and-supply-chain-intern-summer-2027-at-amrize-4473677545)<br><sub>$20-$26/hr</sub> | Amrize | Saint Paul, Minnesota, United States | Internship | Dec 31 |
+| [Construction Project Manager Intern or Co-Op (Summer 2027)](https://www.linkedin.com/jobs/view/construction-project-manager-intern-or-co-op-summer-2027-at-arco-design-build-4457146346) | ARCO Design/Build | Atlanta, Georgia, United States | Volunteer | Dec 31 |
+| [ECJV - Supply Chain Intern](https://www.linkedin.com/jobs/view/ecjv-supply-chain-intern-at-cummins-inc-4491896668) | Cummins Inc. | Galesburg, Michigan, United States | Volunteer | Dec 31 |
+| [2027 Summer Undergraduate Project Management Intern/Co-op (R20393)](https://www.linkedin.com/jobs/view/2027-summer-undergraduate-project-management-intern-co-op-r20393-at-mks-inc-4463882082)<br><sub>$25/hr</sub> | MKS Inc. | Irvine, California, United States | Volunteer | Dec 31 |
+| [Summer University Intern, Supply Chain](https://www.linkedin.com/jobs/view/summer-university-intern-supply-chain-at-parker-hannifin-4507567178) | Parker Hannifin | Devens, Massachusetts, United States | Full-time | Dec 31 |
+| [Supply Chain Planning Intern](https://www.linkedin.com/jobs/view/supply-chain-planning-intern-at-pim-brands-4500494267) | PIM Brands | Park Ridge, New Jersey, United States | Volunteer | Dec 31 |
+| [Supply Chain Intern 2027](https://www.linkedin.com/jobs/view/supply-chain-intern-2027-at-rehlko-4492209293) | Rehlko | Sheboygan, Wisconsin, United States | Full-time | Dec 31 |
+| [Global Supply Chain Intern](https://www.linkedin.com/jobs/view/global-supply-chain-intern-at-relativity-space-4476340600)<br><sub>$34-$42/hr</sub> | Relativity Space | Long Beach, California, United States | Internship | Dec 31 |
+| [Supply Chain Operations Intern: Fulfillment, Inventory &amp; Logistics](https://www.linkedin.com/jobs/view/supply-chain-operations-intern-fulfillment-inventory-logistics-at-teaspressa-4506540295) | TEASPRESSA | Phoenix, Arizona, United States | Internship | Dec 31 |
 | [Supply Chain (Distribution) Internship](https://www.linkedin.com/jobs/view/supply-chain-distribution-internship-at-atlantic-health-4506575850)<br><sub>$18.50-$28.88/hr</sub> | Atlantic Health | Summit, New Jersey, United States | Volunteer | Dec 31 |
 | [Intern - Supply Chain](https://www.linkedin.com/jobs/view/intern-supply-chain-at-coherent-corp-4476162356) | Coherent Corp. | Singapore | Full-time | Dec 31 |
 | [Technology Strategy - Winter 2027 Co-op/Intern](https://www.linkedin.com/jobs/view/technology-strategy-winter-2027-co-op-intern-at-definity-financial-4492211274) | Definity Financial | Toronto, Ontario, Canada | Full-time | Dec 31 |

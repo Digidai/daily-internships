@@ -1,11 +1,18 @@
 # Research and Science
 
-Open internships in this category: 41. Newest first. Updated January 1, 2027.
+Open internships in this category: 48. Newest first. Updated January 2, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [2027 PDS&amp;T Bioassay Scientist Co-Op (June - Dec)](https://www.linkedin.com/jobs/view/2027-pds-t-bioassay-scientist-co-op-june-dec-at-abbvie-4483271213)<br><sub>$58.7k-$103.5k/yr</sub> | AbbVie | Irvine, California, United States | Full-time | Dec 31 |
+| [Data Scientist, Research Intern, PhD, Summer 2027](https://www.linkedin.com/jobs/view/data-scientist-research-intern-phd-summer-2027-at-google-4465768592) | Google | Boulder, Colorado, United States | Internship | Dec 31 |
+| [Research Internship — RL](https://www.linkedin.com/jobs/view/research-internship-%E2%80%94-rl-at-jobverse-io-4507550536) | Jobverse.io | New York, United States | Internship | Dec 31 |
+| [Intern- Data Scientist](https://www.linkedin.com/jobs/view/intern-data-scientist-at-micron-technology-4499353346) | Micron Technology | Singapore | Full-time | Dec 31 |
+| [Cleanliness laboratory engineer intern](https://www.linkedin.com/jobs/view/cleanliness-laboratory-engineer-intern-at-schaeffler-4484023917) | Schaeffler | Debrecen, Hajdú-Bihar, Hungary | Part-time | Dec 31 |
+| [Research Scientist Intern (Enterprise AI Agent) - 2027 Start](https://www.linkedin.com/jobs/view/research-scientist-intern-enterprise-ai-agent-2027-start-at-tiktok-usds-joint-venture-4474047193) | TikTok USDS Joint Venture | San Jose, California, United States | Internship | Dec 31 |
+| [Mechanical Laboratory Intern](https://www.linkedin.com/jobs/view/mechanical-laboratory-intern-at-ul-solutions-4417948556) | UL Solutions | Carugate, Lombardy, Italy | Volunteer | Dec 31 |
 | [Clinical &amp; Global Health Research Internship (Remote)](https://www.linkedin.com/jobs/view/clinical-global-health-research-internship-remote-at-international-health-alliance-4506544004) | International Health Alliance | United States | Internship | Dec 31 |
 | [Research Scientist Intern, Robotics](https://www.linkedin.com/jobs/view/research-scientist-intern-robotics-at-meta-4481869782) | Meta | Burlingame, California, United States | Full-time | Dec 31 |
 | [Research Scientist Intern, Search (PhD)](https://www.linkedin.com/jobs/view/research-scientist-intern-search-phd-at-meta-4482274552) | Meta | Menlo Park, California, United States | Full-time | Dec 31 |

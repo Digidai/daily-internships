@@ -1,12 +1,19 @@
 # Data and AI
 
-Open internships in this category: 52. Newest first. Updated January 1, 2027.
+Open internships in this category: 59. Newest first. Updated January 2, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
-| [Data Science Co-Op (NLP &amp; GenAI)](https://www.linkedin.com/jobs/view/data-science-co-op-nlp-genai-at-bose-corporation-4491783189) | Bose Corporation | Lisbon, Portugal | Full-time | Dec 31 |
+| [Audio Machine Learning Research Intern \| Summer 2027](https://www.linkedin.com/jobs/view/audio-machine-learning-research-intern-summer-2027-at-bose-corporation-4500499096) | Bose Corporation | Framingham, Massachusetts, United States | Full-time | Dec 31 |
+| [Software Development Intern, Analytics &amp; AI](https://www.linkedin.com/jobs/view/software-development-intern-analytics-ai-at-keyfactor-4501270699) | Keyfactor | United States | Internship | Dec 31 |
+| [Co-Op (Engineering, Data, &amp; Well Servicing)](https://www.linkedin.com/jobs/view/co-op-engineering-data-well-servicing-at-oxy-4491372310) | Oxy | Platteville, Colorado, United States | Part-time | Dec 31 |
+| [Data &amp; AI Engineering Internship](https://www.linkedin.com/jobs/view/data-ai-engineering-internship-at-procter-gamble-4456530061) | Procter &amp; Gamble | Cincinnati, Ohio, United States | Volunteer | Dec 31 |
+| [IT Data &amp; Analytics Engineering Internship - Interlomas](https://www.linkedin.com/jobs/view/it-data-analytics-engineering-internship-interlomas-at-procter-gamble-4449911720) | Procter &amp; Gamble | Huixquilucan, Mexico | Volunteer | Dec 31 |
+| [Working Student (f/m/d) – Retail Market Development &amp; AI](https://www.linkedin.com/jobs/view/working-student-f-m-d-%E2%80%93-retail-market-development-ai-at-sap-4498729277) | SAP | St. Ingbert, Saarland, Germany | Part-time | Dec 31 |
+| [Business Data Analytics Intern (WSD)](https://www.linkedin.com/jobs/view/business-data-analytics-intern-wsd-at-skills-workforce-development-agency-swda-4498372536) | Skills &amp; Workforce Development Agency (SWDA) | Singapore | Internship | Dec 31 |
+| [Data Science Co-Op (NLP &amp; GenAI)](https://www.linkedin.com/jobs/view/data-science-co-op-nlp-genai-at-bose-corporation-4491783189) | Bose Corporation | Lisbon, Portugal <sub>+1 more</sub> | Full-time | Dec 31 |
 | [Data Analytics Intern](https://www.linkedin.com/jobs/view/data-analytics-intern-at-intuitive-machines-4499635562) | Intuitive Machines | Phoenix, Arizona, United States | Internship | Dec 31 |
 | [Artificial Intelligence Governance Summer Intern](https://www.linkedin.com/jobs/view/artificial-intelligence-governance-summer-intern-at-new-york-state-department-of-financial-services-4499388350) | New York State Department of Financial Services | New York, United States | Full-time | Dec 31 |
 | [2026 Intern-Machine Learning/AI Engineer](https://careers.qualcomm.com/careers/job/446717251723?hl=en-US&utm_source=linkedin&domain=qualcomm.com&source=APPLICANT_SOURCE-6-2) | Qualcomm | Beijing, China | Full-time | Dec 31 |

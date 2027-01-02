@@ -1,11 +1,19 @@
 # Hardware and Engineering
 
-Open internships in this category: 28. Newest first. Updated January 1, 2027.
+Open internships in this category: 36. Newest first. Updated January 2, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-internships)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Spring 2027 Mechanical Engineering Co-op](https://www.linkedin.com/jobs/view/spring-2027-mechanical-engineering-co-op-at-berkshire-grey-4506577600) | Berkshire Grey | Bedford, Massachusetts, United States | Internship | Dec 31 |
+| [Manufacturing Quality Engineer Co-op](https://www.linkedin.com/jobs/view/manufacturing-quality-engineer-co-op-at-eaton-4497947767) | Eaton | Rumford, Rhode Island, United States | Full-time | Dec 31 |
+| [Civil or Mechanical Engineering Telecom Co-Op (Jan – Aug 2027)](https://www.linkedin.com/jobs/view/civil-or-mechanical-engineering-telecom-co-op-jan-%E2%80%93-aug-2027-at-farnsworth-group-inc-4475409875) | Farnsworth Group, Inc. | St Louis, Missouri, United States <sub>+1 more</sub> | Full-time | Dec 31 |
+| [2027 Co-op – Mechanical Engineer](https://www.linkedin.com/jobs/view/2027-co-op-%E2%80%93-mechanical-engineer-at-general-motors-4500480749) | General Motors | Buffalo, New York, United States <sub>+1 more</sub> | Full-time | Dec 31 |
+| [Electrical Engineering Co-op: Energy](https://www.linkedin.com/jobs/view/electrical-engineering-co-op-energy-at-gpd-group-4466148326) | GPD Group | Akron, Ohio, United States | Full-time | Dec 31 |
+| [Chemical Engineering Intern](https://www.linkedin.com/jobs/view/chemical-engineering-intern-at-imerys-4500612056) | Imerys | Johns Creek, Georgia, United States | Part-time | Dec 31 |
+| [2027 Summer Mechanical Engineering/Development Intern/Co-op (R24914)](https://www.linkedin.com/jobs/view/2027-summer-mechanical-engineering-development-intern-co-op-r24914-at-mks-inc-4499366855)<br><sub>$25/hr</sub> | MKS Inc. | Richmond, California, United States | Volunteer | Dec 31 |
+| [2027 Spring Co-Op, Surgical Development Engineer (Hardware/Electrical Engineering Focus)](https://www.linkedin.com/jobs/view/2027-spring-co-op-surgical-development-engineer-hardware-electrical-engineering-focus-at-zimmer-biomet-4499057545) | Zimmer Biomet | Broadview Heights, Ohio, United States | Full-time | Dec 31 |
 | [Engineering Intern/Co-Op](https://www.linkedin.com/jobs/view/engineering-intern-co-op-at-bw-papersystems-4467219608) | BW Papersystems | Phillips, Wisconsin, United States | Full-time | Dec 31 |
 | [2027 Co-Op - Civil Engineering](https://www.linkedin.com/jobs/view/2027-co-op-civil-engineering-at-ceso-inc-4467230208) | CESO, INC. | Orlando, Florida, United States <sub>+3 more</sub> | Internship | Dec 31 |
 | [Manufacturing Engineering Co-op](https://www.linkedin.com/jobs/view/manufacturing-engineering-co-op-at-crane-chempharma-energy-4506586092) | Crane ChemPharma &amp; Energy | Spartanburg, South Carolina, United States | Full-time | Dec 31 |
